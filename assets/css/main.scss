@@ -3336,3 +3336,10 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
   line-height: 1.2 !important;
   color: $navy !important;
 }
+
+
+/* ROUND 8: announcement badge on the internship callout */
+.avail{align-items:center;gap:14px}
+.avail__badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:$teal;color:#fff;box-shadow:0 1px 3px rgba(37,96,177,.35)}
+.avail__badge svg{display:block}
+@media (max-width:600px){.avail__badge{width:32px;height:32px}.avail__badge svg{width:17px;height:17px}}
