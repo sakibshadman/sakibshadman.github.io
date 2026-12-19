@@ -2639,3 +2639,255 @@ a, button, summary, .masthead__menu-item a {
 
 .upnext--past:hover { background: #f6f7f9; transform: none; }
 .upnext--past:hover .upnext__venue { color: $gray; }
+
+
+/* ==========================================================================
+   FEATURED PUBLICATIONS v2: serif titles, venue pill above title,
+   tinted co-authors, outlined icon links (Dipta-inspired, own palette)
+   ========================================================================== */
+
+/* drop the number disc from v1 */
+.paper-box { counter-increment: none; }
+.paper-box::before { content: none !important; }
+
+/* venue pill now lives above the title in the text column */
+.paper-box-text .pvenue {
+  display: inline-block;
+  width: -moz-fit-content;
+  width: fit-content;
+  max-width: 100%;
+  margin-bottom: 8px;
+  padding: 3px 12px;
+  background: $teal-light;
+  color: $teal-dark;
+  border: 1px solid #bfe2dd;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  line-height: 1.5;
+}
+
+/* serif title, like Dipta */
+.paper-box-text .ptitle {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.14rem;
+  font-weight: 700;
+  line-height: 1.34;
+  color: $navy;
+}
+
+/* authors: your name dark, co-authors in a muted slate */
+.paper-box-text .pauth { color: #6a7685; font-weight: 500; }
+.paper-box-text .pauth strong { color: $navy; font-weight: 700; }
+
+/* the venue-pill paragraph should not inherit the big first-line style */
+.paper-box-text p:first-child { font-size: inherit; }
+
+/* links: outlined icon buttons (override v1 text-links) */
+.paper-box-text a.pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  margin-right: 8px;
+  padding: 4px 12px;
+  background: #ffffff;
+  border: 1px solid #cfd8e3;
+  border-radius: 7px;
+  color: $navy !important;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.paper-box-text a.pdf-btn:hover {
+  background: $teal-light;
+  border-color: #bfe2dd;
+  color: $teal-dark !important;
+  text-decoration: none !important;
+}
+
+
+/* =========================================================================
+   PROFESSIONAL REDESIGN PASS
+   Editorial serif display type, consistent section rhythm, unified accents
+   ========================================================================= */
+
+$serif-ui: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
+
+/* --- Section headings: serif, navy, with a short teal accent underline --- */
+.page__content h1 {
+  font-family: $serif-ui;
+  font-weight: 700;
+  font-size: 1.68rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: $navy;
+  margin: 2.3em 0 0.95em;
+}
+.page__content h1::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 3px;
+  margin-top: 0.5em;
+  background: $teal;
+  border-radius: 2px;
+}
+/* a scholar button inline in a heading keeps its own look, no accent push */
+.page__content h1 .scholar-link { font-family: $sans-serif; }
+
+/* Sub-headings inside Selected Publications (Journal Articles, etc.) */
+.page__content h3 {
+  font-family: $serif-ui;
+  font-weight: 700;
+  font-size: 1.12rem;
+  color: $navy;
+  margin: 1.7em 0 0.7em;
+}
+
+/* --- Serif display type for names and section/card titles --- */
+.author__name,
+.ri-thrusts__title,
+.collab__title,
+.contact__title,
+.upcoming__title {
+  font-family: $serif-ui;
+}
+.author__name { font-size: 1.5rem; letter-spacing: -0.01em; }
+.ri-thrusts__title,
+.collab__title,
+.contact__title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: $navy;
+}
+
+/* --- Unify the "Upcoming" panel to the site's teal accent (was blue) --- */
+.upcoming__dot {
+  background: $teal;
+  box-shadow: 0 0 0 0 rgba(15, 118, 110, 0.5);
+  animation: up-pulse 2.4s ease-out infinite;
+}
+.upcoming__label {
+  background: $teal-light;
+  color: $teal-dark;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.upnext:not(.upnext--past) .upnext__when { background: $teal-light; }
+.upnext:not(.upnext--past) .upnext__mon,
+.upnext:not(.upnext--past) .upnext__yr { color: $teal-dark; }
+.upnext:not(.upnext--past):hover { background: #f6fbfa; }
+.upnext:not(.upnext--past):hover .upnext__venue { color: $teal-dark; }
+.upnext__where i { color: $teal; }
+.upnext__go { color: $teal; }
+.upnext__flag { background: $teal; }
+
+
+/* =========================================================================
+   REDESIGN v2 — premium type system, theme cards, news timeline
+   ========================================================================= */
+
+$sans-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$serif-display: "Lora", Georgia, "Times New Roman", serif;
+
+body,
+.page__content,
+.masthead,
+.greedy-nav,
+input, button, select, textarea { font-family: $sans-ui; }
+
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+
+/* serif display everywhere it counts */
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.author__name,
+.ri-thrusts__title,
+.ri-card__name,
+.collab__title,
+.contact__title,
+.upcoming__title,
+.paper-box-text .ptitle { font-family: $serif-display; }
+
+/* lead bio paragraphs: a touch larger and airier */
+.page__content > p {
+  font-size: 1.01rem;
+  line-height: 1.72;
+  color: #374151;
+}
+
+/* --- Research Interests: theme cards --------------------------------------- */
+.ri-thrusts__title { font-size: 1.2rem; font-weight: 600; color: $navy; margin-bottom: 2px; }
+
+.ri-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+@media (max-width: 700px) { .ri-grid { grid-template-columns: 1fr; } }
+
+.ri-card {
+  padding: 18px 18px 16px;
+  background: #ffffff;
+  border: 1px solid $border-color;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px rgba(23,50,77,.03), 0 6px 18px rgba(23,50,77,.05);
+  transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+}
+.ri-card:hover {
+  transform: translateY(-2px);
+  border-color: #bdd6dc;
+  box-shadow: 0 10px 26px rgba(23,50,77,.09);
+}
+.ri-card__head { display: flex; align-items: center; gap: 11px; margin-bottom: 10px; }
+.ri-card__icon {
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; flex: 0 0 34px;
+  border-radius: 9px; background: $teal-light; color: $teal-dark; font-size: 0.95rem;
+}
+.ri-card__name { margin: 0; font-size: 1.04rem; font-weight: 600; color: $navy; line-height: 1.28; }
+.ri-card__desc { margin: 0 0 13px; color: #4b5563; font-size: 0.9rem; line-height: 1.55; }
+.ri-card__tags { display: flex; flex-wrap: wrap; gap: 7px; }
+.ri-card__tags a,
+.ri-card__tag--plain {
+  display: inline-block; padding: 3px 10px; border-radius: 999px;
+  background: #f1f5f8; border: 1px solid #e3e9f0;
+  color: $teal-dark !important; font-size: 0.75rem; font-weight: 600;
+  text-decoration: none !important; transition: background .15s ease, border-color .15s ease;
+}
+.ri-card__tags a:hover { background: $teal-light; border-color: #bfe2dd; }
+.ri-card__tag--plain { color: #6b7280 !important; }
+
+/* --- News: vertical timeline ---------------------------------------------- */
+.news-list { list-style: none; margin: 16px 0 0; padding: 0; position: relative; }
+.news-list::before {
+  content: ""; position: absolute; left: 6px; top: 6px; bottom: 8px;
+  width: 2px; background: $border-color;
+}
+.news-item {
+  position: relative; margin: 0; padding: 0 0 20px 32px;
+  border: 0 !important;
+}
+.news-item:last-child { padding-bottom: 2px; }
+.news-item::before {
+  content: ""; position: absolute; left: 0; top: 4px;
+  width: 14px; height: 14px; border-radius: 50%;
+  background: #ffffff; border: 3px solid $teal; z-index: 1;
+}
+.news-meta { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; }
+.news-meta time { color: $gray; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; }
+.news-item .news-type {
+  padding: 1px 9px; border-radius: 999px;
+  background: $teal-light !important; color: $teal-dark !important;
+  font-size: 0.63rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+}
+.news-text { color: $text-color; font-size: 0.93rem; line-height: 1.58; }
+.news-text strong { color: $navy; font-weight: 600; }
+
+/* news timeline: beat the earlier .news-inline padding so items clear the rail */
+.news-inline .news-item,
+.news-rail .news-item { padding: 0 0 20px 32px; }
+.news-inline .news-item:last-child { padding-bottom: 2px; }
