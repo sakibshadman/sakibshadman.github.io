@@ -1,6 +1,6 @@
 # Featured Publications
 
-<p class="hl-sub">A few papers that best represent my work. <a href="#publications">See all publications</a></p>
+<p class="hl-sub">Selected work on reliable, evidence-grounded AI for physiological sensing and health. <a href="#publications">Full publication list</a></p>
 
 <div class="hl-tabs" role="tablist" aria-label="Filter featured publications by area">
   <button class="hl-tab is-active" type="button" data-filter="all" aria-selected="true">All <span class="hl-tab__n">11</span></button>
@@ -8,6 +8,8 @@
   <button class="hl-tab" type="button" data-filter="sense" aria-selected="false">Contactless Sensing <span class="hl-tab__n">5</span></button>
   <button class="hl-tab" type="button" data-filter="vlm" aria-selected="false">Vision-Language Reasoning <span class="hl-tab__n">5</span></button>
 </div>
+
+<p class="hl-hint">Click any figure to enlarge it.</p>
 
 <div class='paper-box' data-cat='sense'>
 <div class='paper-box-image'>
@@ -21,8 +23,7 @@
 <span class="pvenue v-wacv">WACV 2027</span>
 
 <span class="ptitle">Pixels-to-Phase: Reliability-Aware Latent State-Space Modeling for Contactless Respiratory Estimation</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <!-- Final PDF not yet available; add a PDF button here once it is released. -->
 <a class="pdf-btn" href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Project Page</a>
@@ -42,8 +43,7 @@
 <span class="pvenue v-neurips">NeurIPS 2026 @Med-Reasoner</span>
 
 <span class="ptitle">Measure What Matters: Active Evidence Acquisition for Reliable Physiological Reasoning</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*NeurIPS 2026 Workshop on Medical Reasoning with Vision Language Foundation Models (Med-Reasoner)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -62,8 +62,7 @@
 <span class="pvenue v-neurips">NeurIPS 2026 @Med-Reasoner</span>
 
 <span class="ptitle">Can VLMs Keep Time? Probing Quantitative Temporal Reasoning in Physiological Videos</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*NeurIPS 2026 Workshop on Medical Reasoning with Vision Language Foundation Models (Med-Reasoner)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -82,8 +81,7 @@
 <span class="pvenue v-aaai">AAAI FSS 2026 @TAS</span>
 
 <span class="ptitle">Does the Agent Follow the Evidence? Counterfactual Auditing for Trustworthy Multimodal Health Agents</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*AAAI 2026 Fall Symposium on Trustworthy Agentic Systems (TAS 2026)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -102,8 +100,7 @@
 <span class="pvenue v-miccai">MICCAI 2026 @SAFER</span>
 
 <span class="ptitle">EviCal-RR: Evidence-Calibrated Reasoning for Contactless Respiratory Monitoring</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*MICCAI 2026 Workshop on Stable Adaptation and Faithful Evaluation of Reasoning in Medical Foundation Models (SAFER)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -122,8 +119,7 @@
 <span class="pvenue v-chase">CHASE 2026</span>
 
 <span class="ptitle">Decoupling Perception and Reasoning for Contactless Respiratory Rate with Vision Language and Small Language Models</span> \\
-<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span> \\
-*IEEE/ACM International Conference on Connected Health: Applications, Systems and Engineering Technologies (CHASE 2026)*
+<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -142,8 +138,7 @@
 <span class="pvenue v-cvpr">CVPR 2026 @GRAIL-V</span>
 
 <span class="ptitle">CALIBRA: Calibration-Aware Multi-Agent Verification for Contactless Physiological Monitoring</span> \\
-<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span> \\
-*CVPR 2026 Workshop on Grounded Retrieval and Agentic Intelligence for Vision-Language (GRAIL-V)*
+<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -162,8 +157,7 @@
 <span class="pvenue v-cikm">CIKM 2026</span>
 
 <span class="ptitle">Reliability-Guided Video Token Learning for Contactless Vital Sign Estimation</span> \\
-<span class="pauth">**Shadman Sakib**, Haley Patel, Nirmalya Roy</span> \\
-*35th ACM International Conference on Information and Knowledge Management (CIKM 2026)*
+<span class="pauth">**Shadman Sakib**, Haley Patel, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -182,8 +176,7 @@
 <span class="pvenue v-icml">ICML 2026 @SD4H</span>
 
 <span class="ptitle">ViTaL-Diff: Video-Token Latent Diffusion for Contactless Respiratory Monitoring</span> \\
-<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span> \\
-*ICML 2026 Workshop on Structured Data for Health (SD4H)*
+<span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -202,8 +195,7 @@
 <span class="pvenue v-ieee">ICMLA 2025</span>
 
 <span class="ptitle">RespFormer: A Motion-Guided Temporal-Frequency Multimodal Fusion Transformer for Contactless Respiratory Monitoring</span> \\
-<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Snehalraj Chugh, Mohammad Saeid Anwar, Nirmalya Roy</span> \\
-*IEEE International Conference on Machine Learning and Applications (ICMLA 2025)*
+<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Snehalraj Chugh, Mohammad Saeid Anwar, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
@@ -222,8 +214,7 @@
 <span class="pvenue v-ieee">SmartComp 2025</span>
 
 <span class="ptitle">E2RespUNet: End-to-End Respiratory Signal Reconstruction and Rate Prediction Using a Unified Attention-Enhanced U-Net</span> \\
-<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Emon Dey, Nirmalya Roy</span> \\
-*IEEE International Conference on Smart Computing (SmartComp 2025)*
+<span class="pauth">**Shadman Sakib**, Gaurav Shinde, Emon Dey, Nirmalya Roy</span>
 
 <a class="pdf-btn" href="https://drive.google.com/file/d/1Uj1cqX2En70U0-jYV-REJU3qre2rQDnV/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
 
