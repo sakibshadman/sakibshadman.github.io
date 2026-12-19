@@ -3,10 +3,11 @@
 <p class="hl-sub">Selected work on reliable, evidence-grounded AI for physiological sensing and health. <a href="#publications">Full publication list</a></p>
 
 <div class="hl-tabs" role="tablist" aria-label="Filter featured publications by area">
-  <button class="hl-tab is-active" type="button" data-filter="all" aria-selected="true">All <span class="hl-tab__n">11</span></button>
-  <button class="hl-tab" type="button" data-filter="trust" aria-selected="false">Trustworthy &amp; Agentic AI <span class="hl-tab__n">6</span></button>
+  <button class="hl-tab is-active" type="button" data-filter="all" aria-selected="true">All <span class="hl-tab__n">15</span></button>
+  <button class="hl-tab" type="button" data-filter="trust" aria-selected="false">Trustworthy &amp; Agentic AI <span class="hl-tab__n">7</span></button>
   <button class="hl-tab" type="button" data-filter="sense" aria-selected="false">Contactless Sensing <span class="hl-tab__n">5</span></button>
   <button class="hl-tab" type="button" data-filter="vlm" aria-selected="false">Vision-Language Reasoning <span class="hl-tab__n">5</span></button>
+  <button class="hl-tab" type="button" data-filter="med" aria-selected="false">Medical Imaging <span class="hl-tab__n">3</span></button>
 </div>
 
 <p class="hl-hint">Click any figure to enlarge it.</p>
@@ -25,9 +26,9 @@
 <span class="ptitle">Pixels-to-Phase: Reliability-Aware Latent State-Space Modeling for Contactless Respiratory Estimation</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<!-- Final PDF not yet available; add a PDF button here once it is released. -->
-<a class="pdf-btn" href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Project Page</a>
+<span class="pdesc">A reliability-gated latent state-space model that estimates respiratory phase from video and flags its own low-confidence predictions.</span>
 
+<a class="pdf-btn" href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Project Page</a>
 </div>
 </div>
 
@@ -45,8 +46,9 @@
 <span class="ptitle">Measure What Matters: Active Evidence Acquisition for Reliable Physiological Reasoning</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">An agent that actively decides which physiological evidence to acquire before committing to an answer.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -64,8 +66,9 @@
 <span class="ptitle">Can VLMs Keep Time? Probing Quantitative Temporal Reasoning in Physiological Videos</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">A benchmark exposing where vision-language models fail at quantitative temporal reasoning over physiological video.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -83,8 +86,9 @@
 <span class="ptitle">Does the Agent Follow the Evidence? Counterfactual Auditing for Trustworthy Multimodal Health Agents</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">Counterfactual tests that check whether a health agent's decision actually follows the evidence it was given.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -102,8 +106,9 @@
 <span class="ptitle">EviCal-RR: Evidence-Calibrated Reasoning for Contactless Respiratory Monitoring</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">Evidence-calibrated reasoning that aligns a model's confidence with the quality of the physiological signal.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -121,8 +126,9 @@
 <span class="ptitle">Decoupling Perception and Reasoning for Contactless Respiratory Rate with Vision Language and Small Language Models</span> \\
 <span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">Separates perception from reasoning, pairing vision-language and small language models for contactless respiratory rate.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -140,8 +146,9 @@
 <span class="ptitle">CALIBRA: Calibration-Aware Multi-Agent Verification for Contactless Physiological Monitoring</span> \\
 <span class="pauth">**Shadman Sakib**, Gaurav Shinde, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">A calibration-aware multi-agent verification loop for trustworthy contactless physiological monitoring.</span>
 
+<a class="pdf-btn" href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -159,8 +166,9 @@
 <span class="ptitle">Reliability-Guided Video Token Learning for Contactless Vital Sign Estimation</span> \\
 <span class="pauth">**Shadman Sakib**, Haley Patel, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">Reliability-guided token selection that keeps only the informative video regions for vital-sign estimation.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -178,8 +186,9 @@
 <span class="ptitle">ViTaL-Diff: Video-Token Latent Diffusion for Contactless Respiratory Monitoring</span> \\
 <span class="pauth">**Shadman Sakib**, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">A video-token latent diffusion model that reconstructs respiratory waveforms with uncertainty-aware inference.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -197,8 +206,9 @@
 <span class="ptitle">RespFormer: A Motion-Guided Temporal-Frequency Multimodal Fusion Transformer for Contactless Respiratory Monitoring</span> \\
 <span class="pauth">**Shadman Sakib**, Gaurav Shinde, Snehalraj Chugh, Mohammad Saeid Anwar, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">A motion-guided temporal-frequency transformer that fuses multimodal cues for contactless respiration.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
 </div>
 </div>
 
@@ -216,8 +226,85 @@
 <span class="ptitle">E2RespUNet: End-to-End Respiratory Signal Reconstruction and Rate Prediction Using a Unified Attention-Enhanced U-Net</span> \\
 <span class="pauth">**Shadman Sakib**, Gaurav Shinde, Emon Dey, Nirmalya Roy</span>
 
-<a class="pdf-btn" href="https://drive.google.com/file/d/1Uj1cqX2En70U0-jYV-REJU3qre2rQDnV/view?usp=sharing"><i class="fas fa-file-pdf"></i> PDF</a>
+<span class="pdesc">An attention-enhanced U-Net that reconstructs the respiratory signal and predicts rate end-to-end on edge hardware.</span>
 
+<a class="pdf-btn" href="https://drive.google.com/file/d/1Uj1cqX2En70U0-jYV-REJU3qre2rQDnV/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+</div>
+</div>
+
+<div class='paper-box' data-cat='trust'>
+<div class='paper-box-image'>
+<div>
+<img src='images/therapeutic_boundaries.png' alt="Therapeutic Boundaries" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+<span class="pvenue v-aaai">AAAI FSS 2026</span>
+
+<span class="ptitle">Do LLM Agents Follow Therapeutic Boundaries? Evaluating Cross-System Drug Substitution Hallucination</span> \\
+<span class="pauth">Aftar Ahmad Sami, Shakib Absar, **Shadman Sakib**, Iftekhar Ahmed, Zahid Hassan Tushar</span>
+
+<span class="pdesc">A 1,200-case benchmark testing whether LLM agents respect therapeutic boundaries in cross-system drug substitution.</span>
+
+<a class="pdf-btn" href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/43554" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+</div>
+</div>
+
+<div class='paper-box' data-cat='med'>
+<div class='paper-box-image'>
+<div>
+<img src='images/av_topology.png' alt="Retinal AV Segmentation" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+<span class="pvenue v-bmvc">BMVC 2026 @BD-MedVis · Oral</span>
+
+<span class="ptitle">Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning</span> \\
+<span class="pauth">Iftekhar Ahmed, Aftar Ahmad Sami, Shakib Absar, **Shadman Sakib**, et al.</span>
+
+<span class="pdesc">Spatially-aware differentiable graph pruning that preserves vascular topology in artery-vein segmentation.</span>
+</div>
+</div>
+
+<div class='paper-box' data-cat='med'>
+<div class='paper-box-image'>
+<div>
+<img src='images/tffm_retvessel.png' alt="TFFM" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+<span class="pvenue v-wacv">WACV 2026 Workshops</span>
+
+<span class="ptitle">TFFM: Topology-Aware Feature Fusion Module via Latent Graph Reasoning for Retinal Vessel Segmentation</span> \\
+<span class="pauth">Iftekhar Ahmed, Shakib Absar, Aftar Ahmad Sami, **Shadman Sakib**, Debojyoti Biswas, Seraj Al Mahmud Mostafa</span>
+
+<span class="pdesc">Topology-aware feature fusion via latent graph reasoning for more connected retinal vessel segmentation.</span>
+
+<a class="pdf-btn" href="https://arxiv.org/abs/2601.19136" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+</div>
+</div>
+
+<div class='paper-box' data-cat='med'>
+<div class='paper-box-image'>
+<div>
+<img src='images/dental_opg.png' alt="Dental OPG Segmentation" width="100%">
+</div>
+</div>
+
+<div class='paper-box-text' markdown="1">
+
+<span class="pvenue v-ieee">BECITHCON 2025</span>
+
+<span class="ptitle">Multi-Strategy Optimization of U-Net Variants for Orthopantomogram Segmentation</span> \\
+<span class="pauth">Shakib Absar, Iftekhar Ahmed, **Shadman Sakib**, et al.</span>
+
+<span class="pdesc">A multi-strategy optimization pipeline benchmarking U-Net variants for panoramic dental radiograph segmentation.</span>
 </div>
 </div>
 
