@@ -15,37 +15,61 @@ Previously, I was a [HUMAP Fellow](https://hyogo-humap.jp/en/search/203) at the 
 
   <p class="ri-thrusts__title">Research Interests</p>
 
-  <ul class="ri-list">
+  <div class="ri-grid">
 
-    <li>
-      <span class="ri-list__cat">Trustworthy &amp; Agentic Health AI:</span>
-      <span class="ti"><a href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V" target="_blank" rel="noopener">CALIBRA</a> <span class="tv">CVPR 2026 @GRAIL-V</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view" target="_blank" rel="noopener">Counterfactual Auditing</a> <span class="tv">AAAI 2026 @TAS</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view" target="_blank" rel="noopener">EviCal-RR</a> <span class="tv">MICCAI 2026 @SAFER</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view" target="_blank" rel="noopener">Measure What Matters</a> <span class="tv">NeurIPS 2026 @Med-Reasoner</span></span>
-    </li>
+    <div class="ri-card">
+      <div class="ri-card__head">
+        <span class="ri-card__icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
+        <h3 class="ri-card__name">Trustworthy &amp; Agentic Health AI</h3>
+      </div>
+      <p class="ri-card__desc">Calibration, evidence-grounded reasoning, and counterfactual auditing that make multimodal health agents reliable and verifiable.</p>
+      <div class="ri-card__tags">
+        <a href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V" target="_blank" rel="noopener">CALIBRA</a>
+        <a href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view" target="_blank" rel="noopener">Counterfactual Auditing</a>
+        <a href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view" target="_blank" rel="noopener">EviCal-RR</a>
+        <a href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view" target="_blank" rel="noopener">Measure What Matters</a>
+      </div>
+    </div>
 
-    <li>
-      <span class="ri-list__cat">Contactless Physiological Sensing:</span>
-      <span class="ti"><a href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener">Pixels-to-Phase</a> <span class="tv">WACV 2027</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view" target="_blank" rel="noopener">ViTaL-Diff</a> <span class="tv">ICML 2026 @SD4H</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view" target="_blank" rel="noopener">RespFormer</a> <span class="tv">ICMLA 2025</span></span>
-      <span class="ti"><a href="https://dl.acm.org/doi/10.1145/3721201.3721366" target="_blank" rel="noopener">RRPIPS</a> <span class="tv">ACM CHASE 2025</span></span>
-    </li>
+    <div class="ri-card">
+      <div class="ri-card__head">
+        <span class="ri-card__icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></span>
+        <h3 class="ri-card__name">Contactless Physiological Sensing</h3>
+      </div>
+      <p class="ri-card__desc">Estimating respiration and vital signs from ordinary video and multimodal sensors with reliability-aware, deployable models.</p>
+      <div class="ri-card__tags">
+        <a href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener">Pixels-to-Phase</a>
+        <a href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view" target="_blank" rel="noopener">ViTaL-Diff</a>
+        <a href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view" target="_blank" rel="noopener">RespFormer</a>
+        <a href="https://dl.acm.org/doi/10.1145/3721201.3721366" target="_blank" rel="noopener">RRPIPS</a>
+      </div>
+    </div>
 
-    <li>
-      <span class="ri-list__cat">Multimodal &amp; Vision-Language Reasoning:</span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view" target="_blank" rel="noopener">Can VLMs Keep Time?</a> <span class="tv">NeurIPS 2026 @Med-Reasoner</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view" target="_blank" rel="noopener">Reliability-Guided Tokens</a> <span class="tv">CIKM 2026</span></span>
-      <span class="ti"><a href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view" target="_blank" rel="noopener">VLS-RR</a> <span class="tv">ACM CHASE 2026</span></span>
-    </li>
+    <div class="ri-card">
+      <div class="ri-card__head">
+        <span class="ri-card__icon"><i class="fas fa-brain" aria-hidden="true"></i></span>
+        <h3 class="ri-card__name">Multimodal &amp; Vision-Language Reasoning</h3>
+      </div>
+      <p class="ri-card__desc">Probing how and why vision-language models fail, and strengthening their quantitative and temporal reasoning on physiological data.</p>
+      <div class="ri-card__tags">
+        <a href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view" target="_blank" rel="noopener">Can VLMs Keep Time?</a>
+        <a href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view" target="_blank" rel="noopener">Reliability-Guided Tokens</a>
+        <a href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view" target="_blank" rel="noopener">VLS-RR</a>
+      </div>
+    </div>
 
-    <li>
-      <span class="ri-list__cat">Medical Imaging:</span>
-      <span class="ti"><span class="tn">Retinal AV Segmentation</span> <span class="tv">BMVC 2026 @BD-MedVis</span></span>
-      <span class="ti"><a href="https://arxiv.org/abs/2601.19136" target="_blank" rel="noopener">TFFM</a> <span class="tv">WACV 2026</span></span>
-    </li>
+    <div class="ri-card">
+      <div class="ri-card__head">
+        <span class="ri-card__icon"><i class="fas fa-x-ray" aria-hidden="true"></i></span>
+        <h3 class="ri-card__name">Medical Imaging</h3>
+      </div>
+      <p class="ri-card__desc">Topology- and structure-aware models for medical image and surgical-video analysis.</p>
+      <div class="ri-card__tags">
+        <span class="ri-card__tag--plain">Retinal AV Segmentation</span>
+        <a href="https://arxiv.org/abs/2601.19136" target="_blank" rel="noopener">TFFM</a>
+      </div>
+    </div>
 
-  </ul>
+  </div>
 
 </div>
