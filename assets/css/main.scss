@@ -2534,3 +2534,108 @@ a, button, summary, .masthead__menu-item a {
 }
 
 /* CV and Resume share the same filled style */
+
+
+/* ==========================================================================
+   FEATURED PUBLICATIONS: numbered cards + cleaner surface (Dipta-style)
+   ========================================================================== */
+
+/* number the highlight cards 1..N */
+.page__content { counter-reset: featpub; }
+
+.paper-box {
+  counter-increment: featpub;
+  position: relative;
+  background: #ffffff;                    /* flat surface, no gradient */
+  border-left: 1px solid $border-color;   /* drop the heavy teal left bar */
+  overflow: visible;
+}
+
+.paper-box::before {
+  content: counter(featpub);
+  position: absolute;
+  top: -11px;
+  left: -11px;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  background: $teal;
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  border-radius: 50%;
+  font-size: 0.78rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  box-shadow: 0 2px 7px rgba(15, 118, 110, 0.32);
+}
+
+/* venue tag: lighter, label-like instead of a heavy filled pill */
+.paper-box .badge {
+  background: $teal-light !important;
+  color: $teal-dark !important;
+  border: 1px solid #bfe2dd !important;
+  box-shadow: none !important;
+  letter-spacing: 0.02em;
+}
+
+/* link row: understated text links (PDF, Project Page, ...) */
+.paper-box-text a.pdf-btn {
+  margin-top: 9px;
+  margin-right: 16px;
+  padding: 2px 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  color: $teal-dark !important;
+  font-weight: 650;
+}
+.paper-box-text a.pdf-btn:hover {
+  background: none;
+  border: none;
+  color: $teal !important;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+
+
+/* ==========================================================================
+   UPCOMING TRAVEL: "Next up" flag + past (presented) entries struck through
+   ========================================================================== */
+
+.upnext__flag {
+  display: inline-block;
+  margin-bottom: 3px;
+  padding: 1px 7px;
+  border-radius: 4px;
+  background: $upcoming;
+  color: #ffffff;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.upnext__flag--done {
+  background: #eef2f6;
+  color: $gray;
+}
+
+.upnext--past { opacity: 0.72; }
+
+.upnext--past .upnext__venue,
+.upnext--past .upnext__what {
+  text-decoration: line-through;
+  text-decoration-color: rgba(107, 114, 128, 0.75);
+  text-decoration-thickness: 1px;
+}
+
+.upnext--past .upnext__when { background: #eef2f6; }
+.upnext--past .upnext__mon,
+.upnext--past .upnext__yr { color: $gray; }
+
+.upnext--past:hover { background: #f6f7f9; transform: none; }
+.upnext--past:hover .upnext__venue { color: $gray; }
