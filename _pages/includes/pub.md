@@ -55,7 +55,7 @@
 <div class='paper-box' data-cat='trust vlm'>
 <div class='paper-box-image'>
 <div>
-<img src='images/keeptime26.jpg' alt="Can VLMs Keep Time?" width="100%">
+<img src='images/keeptime26.png' alt="Can VLMs Keep Time?" width="100%">
 </div>
 </div>
 
@@ -261,7 +261,7 @@
 
 <div class='paper-box-text' markdown="1">
 
-<span class="pvenue v-bmvc">BMVC 2026 @BD-MedVis · Oral</span>
+<span class="pvenue v-bmvc">BMVC 2026 @BD-MedVis</span>
 
 <span class="ptitle">Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning</span> \\
 <span class="pauth">Iftekhar Ahmed, Aftar Ahmad Sami, Shakib Absar, **Shadman Sakib**, et al.</span>
@@ -279,7 +279,7 @@
 
 <div class='paper-box-text' markdown="1">
 
-<span class="pvenue v-wacv">WACV 2026 Workshops</span>
+<span class="pvenue v-wacv">WACV 2026 @P2P</span>
 
 <span class="ptitle">TFFM: Topology-Aware Feature Fusion Module via Latent Graph Reasoning for Retinal Vessel Segmentation</span> \\
 <span class="pauth">Iftekhar Ahmed, Shakib Absar, Aftar Ahmad Sami, **Shadman Sakib**, Debojyoti Biswas, Seraj Al Mahmud Mostafa</span>
