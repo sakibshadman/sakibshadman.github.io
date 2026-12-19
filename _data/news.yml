@@ -7,6 +7,10 @@
 #   older: true  -> moves the item under "Older news"
 
 - date: "2026-12"
+  type: Milestone
+  text: "Submitted a paper on **reliability-aware predictive world modeling for contactless respiratory dynamics** to **CVPR 2027**."
+
+- date: "2026-12"
   type: Paper
   text: "A paper I supervised, *How Many Small Models Does It Take to Predict a Big One? Pre-Registered Tests and Identifiability Limits for Architecture-Effect Extrapolation*, was accepted to **EACL 2027** as a **Findings** paper."
 
@@ -14,9 +18,9 @@
   type: Award
   text: "Received a **Financial Grant** to attend the **NeurIPS 2026 Med-Reasoner Workshop**."
 
-- date: "2026-11"
+- date: "2026-12"
   type: Milestone
-  text: "Submitted a paper on **reliability-aware predictive world modeling for contactless respiratory dynamics** to **CVPR 2027**."
+  text: "Defended my **Ph.D. proposal** on December 2 and advanced to **Ph.D. candidacy**."
 
 - date: "2026-10"
   type: Paper
