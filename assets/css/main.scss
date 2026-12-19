@@ -3165,11 +3165,22 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
 /* --- Research Interests: plain two-column list, no cards --- */
 .ri2 { margin: 0.4em 0 0.6em; }
 .ri2__title {
-  margin: 0 0 1em;
-  font-family: $serif-display;
-  font-size: 1.12rem;
+  margin: 0.2em 0 1em;
+  font-family: $serif-ui;
+  font-size: 1.68rem;
   font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
   color: $navy;
+}
+.ri2__title::after {
+  content: "";
+  display: block;
+  width: 52px;
+  height: 3px;
+  margin-top: 0.5em;
+  background: $teal;
+  border-radius: 2px;
 }
 .ri2__grid {
   display: grid;
@@ -3256,3 +3267,19 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
   .paper-box { grid-template-columns: 1fr !important; gap: 12px !important; }
   .paper-box-image img { max-height: 220px !important; object-fit: contain; }
 }
+
+/* --- Visitor counter under the sidebar clock --- */
+.sidebar .visits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin: 7px 0 0;
+  color: $gray;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.sidebar .visits i { color: $navy-light; font-size: 0.72rem; }
+.sidebar .visits strong { color: $text-color; font-weight: 600; }
