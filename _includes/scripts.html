@@ -71,7 +71,7 @@ document.addEventListener("DOMContentLoaded", function () {
         t.setAttribute("aria-selected", on ? "true" : "false");
       });
       cards.forEach(function (c) {
-        var show = (f === "all") || (c.getAttribute("data-cat") === f);
+        var show = (f === "all") || (c.getAttribute("data-cat").split(" ").indexOf(f) !== -1);
         c.style.display = show ? "" : "none";
       });
     });
