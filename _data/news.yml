@@ -23,6 +23,10 @@
   text: "A paper I supervised, *How Many Small Models Does It Take to Predict a Big One? Pre-Registered Tests and Identifiability Limits for Architecture-Effect Extrapolation*, was accepted to **EACL 2027** as a **Findings** paper."
 
 - date: "2026-10"
+  type: Milestone
+  text: "Crossed **1,200 citations** on Google Scholar. Grateful to my collaborators, students, and mentors."
+
+- date: "2026-10"
   type: Paper
   text: "**Pixels-to-Phase** accepted at **WACV 2027** (IEEE/CVF Winter Conference on Applications of Computer Vision), Buena Vista, Florida, on reliability-aware latent state-space modeling for contactless respiratory estimation."
 
