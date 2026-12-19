@@ -2,7 +2,9 @@
 
 <ul class="honors-list">
   <li><span class="hy">2025, 2026</span><span><strong>Doctoral Research Poster Award</strong>, COEIT Research Day, UMBC</span></li>
+  <li><span class="hy">2026</span><span><strong>Financial Grant</strong>, NeurIPS 2026 Med-Reasoner Workshop</span></li>
   <li><span class="hy">2026</span><span><strong>NSF Student Travel Grant</strong>, IEEE/ACM CHASE 2026</span></li>
+  <li><span class="hy">2026</span><span><strong>GSA Professional Development Grant</strong>, UMBC (IEEE/CVF WACV 2027)</span></li>
   <li><span class="hy">2025</span><span><strong>Student Travel Grant</strong>, Department of Information Systems, UMBC (IEEE ICMLA 2025)</span></li>
   <li><span class="hy">2021</span><span><strong>Best Paper Award</strong>, Signal Processing Track, IEEE IEMCON 2021</span></li>
   <li><span class="hy">2021</span><span><strong>Best Paper Award</strong>, Biomedical Engineering Track, IEEE R10 HTC 2021</span></li>
