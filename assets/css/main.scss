@@ -3072,3 +3072,88 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
 .ri-card__tags a.rv-tag:hover { border-color: $teal; background: #ffffff; }
 .ri-card__tags .rv-tag .rv-name { color: $navy; }
 .ri-card__tags .rv-tag .rv { margin: 0; }
+
+
+/* =========================================================================
+   FEATURED PUBLICATIONS: equal cards, enlarge hint
+   ========================================================================= */
+.hl-hint { margin: -0.6em 0 1.1em; color: $gray; font-size: 0.86rem; font-style: italic; }
+
+@media (min-width: 800px) {
+  .paper-box {
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 22px;
+    align-items: stretch;
+    min-height: 236px;
+    padding: 16px;
+  }
+  .paper-box-image { height: 204px; }
+  .paper-box-image > div {
+    height: 100%;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    background: #fbfcfd;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  .paper-box-image img {
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    padding: 6px;
+    object-fit: contain;
+  }
+  .paper-box-text { min-height: 204px; }
+  .paper-box-text .pdf-btn:last-child,
+  .paper-box-text p:last-child { margin-top: auto; }
+}
+.paper-box-text { justify-content: flex-start; }
+.paper-box-text .ptitle { font-size: 1.12rem; }
+.paper-box-text > p:last-of-type { margin-top: auto; padding-top: 10px; }
+
+/* =========================================================================
+   RESEARCH EXPERIENCE: location on the right under the date
+   ========================================================================= */
+.xp__org--loc { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; }
+.xp__org--loc .xp__loc { flex: none; color: $gray; font-style: normal; font-size: 0.92em; white-space: nowrap; }
+.xp ul { margin-top: 0.45em; }
+.xp > ul > li { margin-bottom: 0.5em; }
+@media (max-width: 600px) {
+  .xp__org--loc { flex-direction: column; gap: 0; }
+}
+
+/* =========================================================================
+   SUPERVISION, COLLABORATION, CONTACT: plain rows, same type as the page
+   ========================================================================= */
+.sup-rows .svc__row {
+  grid-template-columns: 190px 1fr;
+  padding: 0.7em 0;
+  border-top: 1px solid $border-color;
+}
+.sup-rows .svc__row:first-child { border-top: 0; }
+.sup-rows .svc__label a { color: $navy; text-decoration: none; }
+.sup-rows .svc__label a::after { content: " \2197"; color: $gray; font-weight: 400; font-size: 0.85em; }
+.sup-rows .svc__label a:hover { color: $teal; }
+.sup-rows .sup__list { margin: 0; padding-left: 1.1em; }
+.sup-rows .sup__list li { margin: 0 0 0.4em; font-size: 0.97rem; line-height: 1.55; }
+.sup-rows .sup__list li:last-child { margin-bottom: 0; }
+
+.engage-lede { margin: 0.2em 0 2.2em; line-height: 1.7; }
+.page__content .svc a { color: $teal; }
+.contact__logos { margin-top: 1.4em; padding-top: 1.1em; }
+
+.paper-box-text a.pdf-btn { align-self: flex-start; }
+.paper-box-text > a.pdf-btn { margin-top: auto; }
+
+.page__content .sup-rows .svc__label a { color: $navy; }
+.page__content .sup-rows .svc__label a:hover { color: $teal; }
+.page__content .sup-rows .sup__list a {
+  color: $text-color;
+  text-decoration: underline;
+  text-decoration-color: #b9c6d8;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+}
+.page__content .sup-rows .sup__list a:hover { color: $teal; text-decoration-color: $teal; }
