@@ -169,35 +169,3 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 });
 </script>
-
-<script>
-/* Visitor counter (free, no-signup service; hidden if unreachable) */
-document.addEventListener("DOMContentLoaded", function () {
-  var wrap = document.getElementById("visits");
-  var out  = document.getElementById("visits-n");
-  if (!wrap || !out) { return; }
-
-  var BASE = "https://api.counterapi.dev/v1/sakibshadman-github-io/site-visits";
-  var counted = (sessionStorage.getItem("sv_counted") === "1");
-  var url = counted ? BASE : (BASE + "/up");
-
-  function show(v) {
-    v = Number(v);
-    if (!isFinite(v)) { return; }
-    out.textContent = v.toLocaleString();
-    wrap.hidden = false;
-  }
-
-  var ctrl = new AbortController();
-  var timer = setTimeout(function () { ctrl.abort(); }, 6000);
-
-  fetch(url, { signal: ctrl.signal })
-    .then(function (r) { return r.ok ? r.json() : Promise.reject(); })
-    .then(function (d) {
-      clearTimeout(timer);
-      var v = (d && d.count != null) ? d.count : (d && d.value != null ? d.value : null);
-      if (v != null) { show(v); sessionStorage.setItem("sv_counted", "1"); }
-    })
-    .catch(function () { clearTimeout(timer); /* leave the counter hidden */ });
-});
-</script>
