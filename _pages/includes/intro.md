@@ -1,5 +1,4 @@
 <div class="avail">
-  <i class="fas fa-bullhorn avail__icon" aria-hidden="true"></i>
   <span class="avail__text"><strong>Open to Summer 2027 research internships</strong> in multimodal and vision-language modeling, computer vision, and trustworthy health AI. My background fits Research Scientist, Applied Scientist, and ML Research Intern positions, and I would be glad to discuss how I can contribute to your team. <a href="mailto:ssakib1@umbc.edu?subject=Summer%202027%20Research%20Internship">Email me</a>.</span>
 </div>
 
@@ -19,7 +18,6 @@ Previously, I was a [HUMAP Fellow](https://hyogo-humap.jp/en/search/203) at the 
 
     <div class="ri-card">
       <div class="ri-card__head">
-        <span class="ri-card__icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></span>
         <h3 class="ri-card__name">Trustworthy &amp; Agentic Health AI</h3>
       </div>
       <p class="ri-card__desc">Calibration, evidence-grounded reasoning, and counterfactual auditing that make multimodal health agents reliable and verifiable.</p>
@@ -33,7 +31,6 @@ Previously, I was a [HUMAP Fellow](https://hyogo-humap.jp/en/search/203) at the 
 
     <div class="ri-card">
       <div class="ri-card__head">
-        <span class="ri-card__icon"><i class="fas fa-heartbeat" aria-hidden="true"></i></span>
         <h3 class="ri-card__name">Contactless Physiological Sensing</h3>
       </div>
       <p class="ri-card__desc">Estimating respiration and vital signs from ordinary video and multimodal sensors with reliability-aware, deployable models.</p>
@@ -47,7 +44,6 @@ Previously, I was a [HUMAP Fellow](https://hyogo-humap.jp/en/search/203) at the 
 
     <div class="ri-card">
       <div class="ri-card__head">
-        <span class="ri-card__icon"><i class="fas fa-brain" aria-hidden="true"></i></span>
         <h3 class="ri-card__name">Multimodal &amp; Vision-Language Reasoning</h3>
       </div>
       <p class="ri-card__desc">Probing how and why vision-language models fail, and strengthening their quantitative and temporal reasoning on physiological data.</p>
@@ -60,7 +56,6 @@ Previously, I was a [HUMAP Fellow](https://hyogo-humap.jp/en/search/203) at the 
 
     <div class="ri-card">
       <div class="ri-card__head">
-        <span class="ri-card__icon"><i class="fas fa-x-ray" aria-hidden="true"></i></span>
         <h3 class="ri-card__name">Medical Imaging</h3>
       </div>
       <p class="ri-card__desc">Topology- and structure-aware models for medical image and surgical-video analysis.</p>
