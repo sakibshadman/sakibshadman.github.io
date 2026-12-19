@@ -2872,14 +2872,14 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
   width: 2px; background: $border-color;
 }
 .news-item {
-  position: relative; margin: 0; padding: 0 0 20px 32px;
+  position: relative; margin: 0; padding: 0 0 11px 30px;
   border: 0 !important;
 }
 .news-item:last-child { padding-bottom: 2px; }
 .news-item::before {
-  content: ""; position: absolute; left: 0; top: 4px;
-  width: 14px; height: 14px; border-radius: 50%;
-  background: #ffffff; border: 3px solid $teal; z-index: 1;
+  content: ""; position: absolute; left: 2px; top: 6px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: #ffffff; border: 2.5px solid $teal; z-index: 1;
 }
 .news-meta { display: flex; align-items: center; gap: 9px; margin-bottom: 4px; }
 .news-meta time { color: $gray; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.02em; }
@@ -2893,7 +2893,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 
 /* news timeline: beat the earlier .news-inline padding so items clear the rail */
 .news-inline .news-item,
-.news-rail .news-item { padding: 0 0 20px 32px; }
+.news-rail .news-item { padding: 0 0 11px 30px; }
 .news-inline .news-item:last-child { padding-bottom: 2px; }
 
 
@@ -3268,18 +3268,59 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
   .paper-box-image img { max-height: 220px !important; object-fit: contain; }
 }
 
-/* --- Visitor counter under the sidebar clock --- */
-.sidebar .visits {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 6px;
-  margin: 7px 0 0;
-  color: $gray;
-  font-size: 0.75rem;
-  line-height: 1.4;
-  white-space: nowrap;
-  font-variant-numeric: tabular-nums;
+
+/* =========================================================================
+   ROUND 5 — drop heading accent bars, bluish text selection, solid Scholar button
+   ========================================================================= */
+
+/* No teal underline bar beneath any heading */
+.page__content h1::after,
+.ri2__title::after { display: none !important; }
+
+/* Text selection: soft blue instead of browser default black */
+::selection       { background: rgba(37, 96, 177, 0.22); color: $navy; }
+::-moz-selection  { background: rgba(37, 96, 177, 0.22); color: $navy; }
+
+/* Google Scholar button: solid, matching the CV / Resume buttons */
+.scholar-link,
+.page__content h1 .scholar-link {
+  color: #ffffff !important;
+  background: $teal;
+  border: 1px solid $teal;
 }
-.sidebar .visits i { color: $navy-light; font-size: 0.72rem; }
-.sidebar .visits strong { color: $text-color; font-weight: 600; }
+.scholar-link:hover,
+.page__content h1 .scholar-link:hover {
+  color: #ffffff !important;
+  background: $teal-dark;
+  border-color: $teal-dark;
+}
+
+/* =========================================================================
+   ROUND 6 — clean outlined CV / Resume / Scholar buttons
+   ========================================================================= */
+.sidebar .cv-button {
+  color: $teal !important;
+  background: #ffffff;
+  border: 1.5px solid $teal;
+  box-shadow: none;
+}
+.sidebar .cv-button:hover {
+  color: #ffffff !important;
+  background: $teal;
+  border-color: $teal;
+  box-shadow: 0 3px 10px rgba(37, 96, 177, 0.18);
+}
+
+/* Google Scholar button kept in the same outlined style for consistency */
+.scholar-link,
+.page__content h1 .scholar-link {
+  color: $teal !important;
+  background: #ffffff;
+  border: 1.5px solid $teal;
+}
+.scholar-link:hover,
+.page__content h1 .scholar-link:hover {
+  color: #ffffff !important;
+  background: $teal;
+  border-color: $teal;
+}
