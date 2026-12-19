@@ -323,7 +323,7 @@
     linear-gradient(
       135deg,
       #ffffff 0%,
-      #f8fbfd 100%
+      #f5f8fc 100%
     );
 
   border: 1px solid $border-color;
@@ -345,7 +345,7 @@
 .paper-box:hover {
   transform: translateY(-2px);
 
-  border-color: #bdd6dc;
+  border-color: #c6d6ec;
   border-left-color: $teal-dark;
 
   box-shadow:
@@ -478,7 +478,7 @@
 
   background: $teal-light;
 
-  border: 1px solid #bfe2dd;
+  border: 1px solid #c6d6ec;
   border-radius: 5px;
 
   font-size: 0.78rem;
