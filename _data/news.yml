@@ -8,7 +8,7 @@
 
 - date: "2026-12"
   type: Milestone
-  text: "Submitted a paper on **reliability-aware predictive world modeling for contactless respiratory dynamics** to **CVPR 2027**."
+  text: "Submitted a paper on **Respiratory World Model** to **CVPR 2027**."
 
 - date: "2026-12"
   type: Award
@@ -28,11 +28,11 @@
 
 - date: "2026-10"
   type: Paper
-  text: "**Pixels-to-Phase** accepted at **WACV 2027** (IEEE/CVF Winter Conference on Applications of Computer Vision), Buena Vista, Florida, on reliability-aware latent state-space modeling for contactless respiratory estimation."
+  text: "**Pixels-to-Phase** accepted at **WACV 2027**, Buena Vista, Florida, on reliability-aware latent state-space modeling for contactless respiratory estimation."
 
 - date: "2026-10"
   type: Paper
-  text: "Selected for an **oral** at the **BMVC 2026 BD-MedVis Workshop**: *Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning*."
+  text: "Paper accepted at the **BMVC 2026 BD-MedVis Workshop**: *Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning*."
 
 - date: "2026-09"
   type: Paper
@@ -52,15 +52,19 @@
 
 - date: "2026-07"
   type: Paper
+  text: "Two papers accepted at **IEEE/ACM CHASE 2026**, at the main conference and the SCH Workshop, on contactless respiratory rate with vision-language and small language models."
+
+- date: "2026-07"
+  type: Paper
   text: "**EviCal-RR** accepted at the MICCAI 2026 SAFER Workshop."
 
 - date: "2026-07"
-  type: Talk
-  text: "Presented **ViTaL-Diff** at the ICML 2026 Structured Data for Health (SD4H) Workshop."
+  type: Paper
+  text: "**ViTaL-Diff** accepted at the ICML 2026 SD4H Workshop."
 
 - date: "2026-06"
-  type: Talk
-  text: "Presented **CALIBRA** at the CVPR 2026 GRAIL-V Workshop."
+  type: Paper
+  text: "**CALIBRA** accepted at the CVPR 2026 GRAIL-V Workshop."
 
 - date: "2026-04"
   type: Demo
