@@ -1,6 +1,6 @@
-# Research Highlights
+# Featured Publications
 
-<p class="hl-sub">Selected highlights across contactless physiological sensing and trustworthy multimodal AI. <a href="#publications">Browse all publications</a></p>
+<p class="hl-sub">A selection of work across contactless physiological sensing and trustworthy multimodal AI. <a href="#publications">Browse all publications</a></p>
 
 <div class="hl-tabs" role="tablist" aria-label="Filter highlights by area">
   <button class="hl-tab is-active" type="button" data-filter="all" aria-selected="true">All <span class="hl-tab__n">11</span></button>
