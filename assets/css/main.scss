@@ -3324,3 +3324,15 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
   background: $teal;
   border-color: $teal;
 }
+
+/* =========================================================================
+   ROUND 7 — force Research Interests heading to match section headings
+   ========================================================================= */
+.ri2 .ri2__title,
+.page__content .ri2 .ri2__title {
+  font-family: $serif-ui !important;
+  font-size: 1.68rem !important;
+  font-weight: 700 !important;
+  line-height: 1.2 !important;
+  color: $navy !important;
+}
