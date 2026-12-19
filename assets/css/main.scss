@@ -3157,3 +3157,102 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
   text-decoration-thickness: 1px;
 }
 .page__content .sup-rows .sup__list a:hover { color: $teal; text-decoration-color: $teal; }
+
+/* =========================================================================
+   ROUND 4 — box-free Research Interests, cleaner Featured cards
+   ========================================================================= */
+
+/* --- Research Interests: plain two-column list, no cards --- */
+.ri2 { margin: 0.4em 0 0.6em; }
+.ri2__title {
+  margin: 0 0 1em;
+  font-family: $serif-display;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: $navy;
+}
+.ri2__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5em 2.8em;
+}
+@media (max-width: 720px) { .ri2__grid { grid-template-columns: 1fr; gap: 1.4em; } }
+.ri2__item { }
+.ri2__name {
+  margin: 0 0 0.28em;
+  padding: 0;
+  font-family: $serif-display;
+  font-size: 1.01rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: $navy;
+}
+.ri2__desc {
+  margin: 0 0 0.6em;
+  color: $text-color;
+  font-size: 0.92rem;
+  line-height: 1.55;
+}
+.ri2__tags { display: flex; flex-wrap: wrap; gap: 6px; }
+.rvt {
+  display: inline-block;
+  padding: 1px 9px;
+  border-radius: 5px;
+  font-family: $serif-display;
+  font-size: 0.72rem;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: nowrap;
+}
+@each $name, $c in $venues {
+  .rvt.v-#{$name} { background: nth($c, 1); color: nth($c, 2); border: 1px solid nth($c, 3); }
+}
+
+/* --- Featured Publications: consistent cards, no forced whitespace --- */
+.paper-box-text .pdesc {
+  display: block;
+  margin: 0.45em 0 0.1em;
+  color: $gray;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 800px) {
+  .paper-box {
+    grid-template-columns: 290px minmax(0, 1fr) !important;
+    gap: 22px !important;
+    align-items: stretch !important;
+    min-height: 0 !important;
+    padding: 18px !important;
+  }
+  .paper-box-image { height: auto !important; display: flex; align-items: center; }
+  .paper-box-image > div {
+    width: 100%;
+    height: auto !important;
+    background: #ffffff;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .paper-box-image img {
+    width: 100% !important;
+    height: auto !important;
+    max-height: 190px !important;
+    object-fit: contain;
+    padding: 6px;
+  }
+  .paper-box-text {
+    min-height: 0 !important;
+    justify-content: center !important;
+  }
+  .paper-box-text > p:last-of-type { margin-top: 0.2em !important; padding-top: 0 !important; }
+  .paper-box-text a.pdf-btn:last-child { margin-top: 0.6em !important; }
+}
+
+@media (max-width: 799px) {
+  .paper-box { grid-template-columns: 1fr !important; gap: 12px !important; }
+  .paper-box-image img { max-height: 220px !important; object-fit: contain; }
+}
