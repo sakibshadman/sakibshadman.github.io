@@ -46,6 +46,12 @@
 
 @import "print";
 
+/* Type: Lora for reading text and headings, Inter for interface text */
+$serif-display: "Lora", Georgia, "Times New Roman", serif;
+$serif-ui: $serif-display;
+$sans-ui: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+
 
 /* ==========================================================================
    PUBLICATION CARDS
@@ -68,7 +74,7 @@
     linear-gradient(
       135deg,
       #ffffff 0%,
-      #f8fbfd 100%
+      #f5f8fc 100%
     );
 
   border: 1px solid $border-color;
@@ -90,7 +96,7 @@
 .paper-box:hover {
   transform: translateY(-2px);
 
-  border-color: #bdd6dc;
+  border-color: #c6d6ec;
   border-left-color: $teal-dark;
 
   box-shadow:
@@ -260,7 +266,7 @@
 
   background: $teal-light;
 
-  border: 1px solid #bfe2dd;
+  border: 1px solid #c6d6ec;
   border-radius: 5px;
 
   font-size: 0.78rem;
@@ -428,7 +434,7 @@ details > summary {
 details > summary:hover {
   color: $teal;
 
-  background: #f3f8f8;
+  background: #f3f6fb;
 }
 
 
@@ -829,7 +835,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   text-transform: uppercase;
 
   /* one colour per kind of news */
-  &[data-type="Paper"]     { background: #0f766e; }   // teal
+  &[data-type="Paper"]     { background: #2560b1; }   // teal
   &[data-type="Talk"]      { background: #1d4e89; }   // blue
   &[data-type="Award"]     { background: #b7791f; }   // gold
   &[data-type="Demo"]      { background: #7c3aed; }   // purple
@@ -940,9 +946,9 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   text-transform: uppercase;
   vertical-align: 0.15em;
 
-  &.journal    { background: #7c3aed; }   // journals: purple
-  &.conference { background: #16a34a; }   // conferences: green
-  &.workshop   { background: #d97706; }   // workshops and symposia: amber
+  &.journal    { background: #1b4a8c; }   // journals: deep blue
+  &.conference { background: #2560b1; }   // conferences: blue
+  &.workshop   { background: #5b8fd1; }   // workshops and symposia: light blue
   &.review     { background: #be123c; }   // under review: red
   &.preprint   { background: #64748b; }   // preprints (arXiv): slate
 }
@@ -964,7 +970,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
 
 /* Venue badge on every card image: one colour for all cards */
 .paper-box .badge {
-  background: #0f766e !important;   // change this one value to recolour all card badges
+  background: #2560b1 !important;   // change this one value to recolour all card badges
   box-shadow: none !important;
 }
 
@@ -1001,7 +1007,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
 .ri-thrusts {
   margin: 1.6em 0 1.8em;
   padding: 1.3em 1.5em 1.4em;
-  background: linear-gradient(180deg, #ffffff 0%, #f8fbfa 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fc 100%);
   border: 1px solid $border-color;
   border-radius: 12px;
   box-shadow: 0 2px 12px rgba(23, 50, 77, 0.05);
@@ -1220,8 +1226,8 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   border-left: 1px solid $border-color;
 }
 .paper-box:hover {
-  border-color: #bdd6dc;
-  border-left-color: #bdd6dc;
+  border-color: #c6d6ec;
+  border-left-color: #c6d6ec;
 }
 
 /* Research-thread headings: slate band, kept clear of the teal venue badges */
@@ -1256,7 +1262,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   padding: 4px 11px;
   color: $teal-dark !important;
   background: #ffffff;
-  border: 1px solid #bfe2dd;
+  border: 1px solid #c6d6ec;
   border-radius: 5px;
   font-size: 0.78rem;
   font-weight: 650;
@@ -1340,7 +1346,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   & + .upnext { border-top: 1px solid #eef2f6; }
 
   &:hover {
-    background: #f6fbfa;
+    background: #f5f8fc;
     transform: translateX(2px);
   }
   &:hover .upnext__venue { color: $teal-dark; }
@@ -1452,8 +1458,8 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   margin: 14px auto;
   padding: 7px 16px;
   color: #ffffff !important;
-  background: $navy-light;
-  border: 1px solid $navy-light;
+  background: $teal;
+  border: 1px solid $teal;
   border-radius: 7px;
   font-size: 0.76em;
   font-weight: 650;
@@ -1499,7 +1505,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   a:hover {
     color: $teal-dark;
     background: $teal-light;
-    border-color: #bfe2dd;
+    border-color: #c6d6ec;
     transform: translateY(-2px);
   }
 
@@ -1512,7 +1518,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
     transform: translateX(-50%);
     padding: 2px 7px;
     border-radius: 4px;
-    background: $navy;
+    background: $teal-dark;
     color: #ffffff;
     font-size: 0.64rem;
     font-weight: 600;
@@ -1574,7 +1580,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: radial-gradient(circle at 34% 30%, #ffffff 0%, #eaf6f4 42%, #cfe8e4 100%);
+  background: radial-gradient(circle at 34% 30%, #ffffff 0%, #ebf0f8 42%, #d3def0 100%);
   box-shadow:
     inset -3px -3px 8px rgba(23, 50, 77, 0.1),
     0 0 0 1px $border-color;
@@ -1879,7 +1885,7 @@ $upcoming-light  : #dbeafe;
   height: 100%;
   margin: 0;
   padding: 1.3em 1.5em 1.4em;
-  background: linear-gradient(180deg, #ffffff 0%, #f8fbfa 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #f5f8fc 100%);
   border: 1px solid $border-color;
   border-radius: 12px;
   box-shadow: 0 2px 12px rgba(23, 50, 77, 0.05);
@@ -1918,7 +1924,7 @@ $upcoming-light  : #dbeafe;
   line-height: 1.4;
 
   /* one soft shade per area */
-  &--a { background: #dff4f1; color: #0b5f59; }   // teal
+  &--a { background: #ebf0f8; color: #1b4a8c; }   // teal
   &--b { background: #dbeafe; color: #1d4ed8; }   // blue
   &--c { background: #ede9fe; color: #6d28d9; }   // violet
   &--d { background: #ffe4e6; color: #be123c; }   // rose
@@ -1962,7 +1968,7 @@ $upcoming-light  : #dbeafe;
   height: 42px;
 
   color: #ffffff !important;
-  background: $navy-light;
+  background: $teal;
   border-radius: 50%;
   box-shadow: 0 3px 12px rgba(23, 50, 77, 0.28);
 
@@ -1981,7 +1987,7 @@ $upcoming-light  : #dbeafe;
   }
 
   &:hover {
-    background: $navy;
+    background: $teal-dark;
     box-shadow: 0 5px 16px rgba(23, 50, 77, 0.34);
   }
 }
@@ -2293,18 +2299,18 @@ a, button, summary, .masthead__menu-item a {
 
 /* The next trip: tinted row, accent bar, filled date chip */
 .upnext--next {
-  background: #fff3e9;
-  box-shadow: inset 3px 0 0 #c2410c;
+  background: #f0f5fc;
+  box-shadow: inset 3px 0 0 #2560b1;
 }
-.upnext--next:hover { background: #ffe9d6; }
+.upnext--next:hover { background: #e6eef9; }
 
-.upnext--next .upnext__when { background: #c2410c; }
+.upnext--next .upnext__when { background: #2560b1; }
 .upnext--next .upnext__mon { color: #ffffff; }
 .upnext--next .upnext__yr  { color: #ffffff; opacity: 0.85; }
 
-.upnext--next .upnext__venue { color: #c2410c; font-weight: 700; }
-.upnext--next:hover .upnext__venue { color: #7c2d12; }
-.upnext--next .upnext__go { opacity: 1; transform: translateX(0); color: #c2410c; }
+.upnext--next .upnext__venue { color: #2560b1; font-weight: 700; }
+.upnext--next:hover .upnext__venue { color: #1b4a8c; }
+.upnext--next .upnext__go { opacity: 1; transform: translateX(0); color: #2560b1; }
 
 /* "Next up" eyebrow tag above the venue */
 .upnext__flag {
@@ -2312,7 +2318,7 @@ a, button, summary, .masthead__menu-item a {
   margin-bottom: 4px;
   padding: 1px 8px;
   border-radius: 999px;
-  background: #c2410c;
+  background: #2560b1;
   color: #ffffff;
   font-size: 0.58rem;
   font-weight: 700;
@@ -2321,7 +2327,7 @@ a, button, summary, .masthead__menu-item a {
   line-height: 1.5;
 }
 
-.upnext--next .upnext__where i { color: #ea580c; }
+.upnext--next .upnext__where i { color: #2560b1; }
 
 
 /* ==========================================================================
@@ -2467,8 +2473,8 @@ a, button, summary, .masthead__menu-item a {
   gap: 12px;
   margin: 0 0 1.6em;
   padding: 0.85em 1.15em;
-  background: linear-gradient(180deg, #f2fbf9 0%, #e9f6f3 100%);
-  border: 1px solid #bfe2dd;
+  background: linear-gradient(180deg, #f3f6fb 0%, #ebf0f8 100%);
+  border: 1px solid #c6d6ec;
   border-left: 4px solid $teal;
   border-radius: 10px;
   color: $text-color;
@@ -2502,7 +2508,7 @@ a, button, summary, .masthead__menu-item a {
    ========================================================================== */
 
 .page__content > p a {
-  color: #0b5f59;
+  color: #1b4a8c;
   text-decoration: underline;
   text-decoration-color: rgba(15, 118, 110, 0.32);
   text-underline-offset: 2px;
@@ -2510,8 +2516,8 @@ a, button, summary, .masthead__menu-item a {
   transition: color 0.15s ease, text-decoration-color 0.15s ease;
 }
 .page__content > p a:hover {
-  color: #0f766e;
-  text-decoration-color: #0f766e;
+  color: #2560b1;
+  text-decoration-color: #2560b1;
 }
 
 
@@ -2576,7 +2582,7 @@ a, button, summary, .masthead__menu-item a {
 .paper-box .badge {
   background: $teal-light !important;
   color: $teal-dark !important;
-  border: 1px solid #bfe2dd !important;
+  border: 1px solid #c6d6ec !important;
   box-shadow: none !important;
   letter-spacing: 0.02em;
 }
@@ -2660,7 +2666,7 @@ a, button, summary, .masthead__menu-item a {
   padding: 3px 12px;
   background: $teal-light;
   color: $teal-dark;
-  border: 1px solid #bfe2dd;
+  border: 1px solid #c6d6ec;
   border-radius: 999px;
   font-size: 0.72rem;
   font-weight: 700;
@@ -2670,7 +2676,7 @@ a, button, summary, .masthead__menu-item a {
 
 /* serif title, like Dipta */
 .paper-box-text .ptitle {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: $serif-display;
   font-size: 1.14rem;
   font-weight: 700;
   line-height: 1.34;
@@ -2701,7 +2707,7 @@ a, button, summary, .masthead__menu-item a {
 }
 .paper-box-text a.pdf-btn:hover {
   background: $teal-light;
-  border-color: #bfe2dd;
+  border-color: #c6d6ec;
   color: $teal-dark !important;
   text-decoration: none !important;
 }
@@ -2712,7 +2718,6 @@ a, button, summary, .masthead__menu-item a {
    Editorial serif display type, consistent section rhythm, unified accents
    ========================================================================= */
 
-$serif-ui: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino, "Times New Roman", serif;
 
 /* --- Section headings: serif, navy, with a short teal accent underline --- */
 .page__content h1 {
@@ -2734,7 +2739,7 @@ $serif-ui: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Pala
   border-radius: 2px;
 }
 /* a scholar button inline in a heading keeps its own look, no accent push */
-.page__content h1 .scholar-link { font-family: $sans-serif; }
+.page__content h1 .scholar-link { font-family: $sans-ui; }
 
 /* Sub-headings inside Selected Publications (Journal Articles, etc.) */
 .page__content h3 {
@@ -2777,7 +2782,7 @@ $serif-ui: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Pala
 .upnext:not(.upnext--past) .upnext__when { background: $teal-light; }
 .upnext:not(.upnext--past) .upnext__mon,
 .upnext:not(.upnext--past) .upnext__yr { color: $teal-dark; }
-.upnext:not(.upnext--past):hover { background: #f6fbfa; }
+.upnext:not(.upnext--past):hover { background: #f5f8fc; }
 .upnext:not(.upnext--past):hover .upnext__venue { color: $teal-dark; }
 .upnext__where i { color: $teal; }
 .upnext__go { color: $teal; }
@@ -2788,14 +2793,20 @@ $serif-ui: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Pala
    REDESIGN v2 — premium type system, theme cards, news timeline
    ========================================================================= */
 
-$sans-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-$serif-display: "Lora", Georgia, "Times New Roman", serif;
 
 body,
-.page__content,
+.page__content { font-family: $serif-display; }
+
+/* UI text (navigation, sidebar, tags, buttons, dates) in Inter */
 .masthead,
 .greedy-nav,
-input, button, select, textarea { font-family: $sans-ui; }
+.sidebar,
+.author__bio, .author__content, .author__urls-wrapper, .author__urls,
+.pdf-btn, .btn, .scholar-link,
+.ri-card__tags, .news-meta, .upcoming, .upnext,
+.paper-box-text .pvenue, .page__content h1 .scholar-link,
+.site-foot, .footer,
+input, button, select, textarea { font-family: $sans-ui !important; }
 
 body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
 
@@ -2839,26 +2850,21 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 }
 .ri-card:hover {
   transform: translateY(-2px);
-  border-color: #bdd6dc;
+  border-color: #c6d6ec;
   box-shadow: 0 10px 26px rgba(23,50,77,.09);
 }
-.ri-card__head { display: flex; align-items: center; gap: 11px; margin-bottom: 10px; }
-.ri-card__icon {
-  display: flex; align-items: center; justify-content: center;
-  width: 34px; height: 34px; flex: 0 0 34px;
-  border-radius: 9px; background: $teal-light; color: $teal-dark; font-size: 0.95rem;
-}
-.ri-card__name { margin: 0; font-size: 1.04rem; font-weight: 600; color: $navy; line-height: 1.28; }
+.ri-card__head { display: block; margin-bottom: 8px; }
+.ri-card .ri-card__name { margin: 0 !important; padding: 0; font-size: 1.04rem; font-weight: 600; color: $navy; line-height: 1.28; }
 .ri-card__desc { margin: 0 0 13px; color: #4b5563; font-size: 0.9rem; line-height: 1.55; }
 .ri-card__tags { display: flex; flex-wrap: wrap; gap: 7px; }
 .ri-card__tags a,
 .ri-card__tag--plain {
   display: inline-block; padding: 3px 10px; border-radius: 999px;
-  background: #f1f5f8; border: 1px solid #e3e9f0;
+  background: #f1f4f8; border: 1px solid #e2e5e9;
   color: $teal-dark !important; font-size: 0.75rem; font-weight: 600;
   text-decoration: none !important; transition: background .15s ease, border-color .15s ease;
 }
-.ri-card__tags a:hover { background: $teal-light; border-color: #bfe2dd; }
+.ri-card__tags a:hover { background: $teal-light; border-color: #c6d6ec; }
 .ri-card__tag--plain { color: #6b7280 !important; }
 
 /* --- News: vertical timeline ---------------------------------------------- */
@@ -2891,3 +2897,36 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 .news-inline .news-item,
 .news-rail .news-item { padding: 0 0 20px 32px; }
 .news-inline .news-item:last-child { padding-bottom: 2px; }
+
+
+/* =========================================================================
+   LIGHT / DARK THEME TOGGLE
+   ========================================================================= */
+.masthead__inner-wrap { position: relative; padding-right: 64px; }
+
+.theme-toggle {
+  position: absolute; top: 50%; right: 14px; transform: translateY(-50%);
+  display: flex; align-items: center; justify-content: center;
+  width: 36px; height: 36px; padding: 0;
+  background: transparent; color: $dark-gray;
+  border: 1px solid $border-color; border-radius: 10px;
+  cursor: pointer; z-index: 20;
+  transition: background .15s ease, border-color .15s ease, color .15s ease;
+}
+.theme-toggle:hover { background: $teal-light; border-color: #c6d6ec; color: $teal; }
+.theme-toggle__sun { display: none; }
+html[data-theme="dark"] .theme-toggle__sun  { display: block; }
+html[data-theme="dark"] .theme-toggle__moon { display: none; }
+
+/* Dark theme: the whole page is inverted once, and pictures are inverted back
+   so photos, figures and logos keep their true colours. */
+html[data-theme="dark"] {
+  background: #ffffff;
+  filter: invert(0.9) hue-rotate(180deg);
+}
+html[data-theme="dark"] img,
+html[data-theme="dark"] video,
+html[data-theme="dark"] iframe {
+  filter: invert(1) hue-rotate(180deg) brightness(1.08) contrast(1.05);
+}
+html[data-theme="dark"] .masthead__logo img { filter: none; }
