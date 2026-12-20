@@ -12,7 +12,7 @@
 
 - date: "2026-12"
   type: Award
-  text: "Earned the **CIRTL Associate Certification** (Center for the Integration of Research, Teaching, and Learning) after completing the UMBC Graduate School's Teaching Assistant Skills series."
+  text: "Earned the **CIRTL Associate Certification** (Center for the Integration of Research, Teaching, and Learning) after completing the UMBC Graduate School's Teaching Assistant Skills series!"
 
 - date: "2026-12"
   type: Milestone
@@ -20,27 +20,35 @@
 
 - date: "2026-12"
   type: Award
-  text: "Awarded a financial grant to attend the **NeurIPS 2026 Med-Reasoner Workshop**."
+  text: "Awarded a financial grant from **Amazon Health** to attend the **NeurIPS 2026 Med-Reasoner Workshop**!"
 
 - date: "2026-12"
   type: Milestone
-  text: "Successfully defended my Ph.D. proposal and advanced to **Ph.D. candidacy**."
+  text: "Successfully defended my Ph.D. proposal and advanced to **Ph.D. candidacy**!"
 
 - date: "2026-11"
   type: Paper
-  text: "A study I supervised on extrapolating architecture effects from small to large models was accepted to **EACL 2027** (**Findings**)."
+  text: "A study I supervised on extrapolating architecture effects from small to large models was accepted to **EACL 2027** (**Findings**)!"
+
+- date: "2026-11"
+  type: Service
+  text: "Invited to serve as a reviewer for the **IEEE/CVF WACV 2027 Data4VFM Workshop**."
 
 - date: "2026-10"
   type: Milestone
-  text: "Crossed **1,200 citations** on Google Scholar. Grateful to my collaborators, students, and mentors."
+  text: "Crossed **1,200 citations** on Google Scholar! Grateful to my collaborators, students, and mentors."
 
 - date: "2026-10"
   type: Paper
-  text: "**Pixels-to-Phase**, a reliability-aware state-space model for contactless respiratory estimation, accepted at **WACV 2027**."
+  text: "**Pixels-to-Phase**, a reliability-aware state-space model for contactless respiratory estimation, accepted at **WACV 2027**!"
 
 - date: "2026-10"
   type: Paper
   text: "Retinal artery-vein segmentation work under my supervision was accepted at the **BMVC 2026 BD-MedVis Workshop**."
+
+- date: "2026-10"
+  type: Service
+  text: "Invited to review for **Biomedical Signal Processing and Control** and for the **IEEE/CVF WACV 2027 Workshop on Real-World Surveillance (RWS)**."
 
 - date: "2026-09"
   type: Paper
@@ -50,13 +58,21 @@
   type: Paper
   text: "Two contributions accepted to the **AAAI 2026 Fall Symposium Series**, on counterfactual auditing of multimodal health agents and therapeutic-boundary failures in LLM agents."
 
+- date: "2026-09"
+  type: Service
+  text: "Invited to serve as a reviewer for **ISBI 2027**, the **AAAI 2026 Fall Symposium Series**, and **MusIML@NeurIPS 2026**!"
+
 - date: "2026-08"
   type: Award
-  text: "Awarded an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026**, with papers at both the main conference and the SCH Workshop."
+  text: "Awarded an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026**, with papers at both the main conference and the SCH Workshop!"
 
 - date: "2026-08"
   type: Paper
   text: "Reliability-guided video token learning for contactless vital sign estimation accepted at **ACM CIKM 2026**."
+
+- date: "2026-08"
+  type: Service
+  text: "Invited to review for **ICVGIP 2026**, **IEEE BigData 2026**, and three **NeurIPS 2026** workshops: **Med-Reasoner**, **JUDGe**, and **SocialAgent**!"
 
 - date: "2026-07"
   type: Paper
@@ -74,10 +90,34 @@
   type: Paper
   text: "**CALIBRA** accepted at the **CVPR 2026 GRAIL-V Workshop**, introducing calibration-aware multi-agent verification for contactless physiological monitoring."
 
+- date: "2026-06"
+  type: Service
+  text: "Invited to serve as a reviewer for the 3rd Human-inspired Computer Vision (**HCV 2026**) Workshop."
+
 - date: "2026-04"
   type: Demo
   older: true
   text: "Field experiments and research demonstrations at the **NSF TRACE Testbed Workshop**, CYPRESS, UMBC. [Gallery](https://cypress.umbc.edu/testbed/trace/gallery/)"
+
+- date: "2026-04"
+  type: Service
+  older: true
+  text: "Invited to review for the **SD4H** and **FMSD** workshops at **ICML 2026**."
+
+- date: "2026-03"
+  type: Service
+  older: true
+  text: "Nominated by the program chairs to serve as a reviewer for the **Med-Reasoner Workshop at CVPR 2026**."
+
+- date: "2026-02"
+  type: Service
+  older: true
+  text: "Invited to serve as a reviewer for **MICCAI 2026**."
+
+- date: "2026-01"
+  type: Service
+  older: true
+  text: "Accepted an invitation to review for the **ICLR 2026 TSALM Workshop**."
 
 - date: "2025-08"
   type: Demo
@@ -97,7 +137,7 @@
 - date: "2025-08"
   type: Milestone
   older: true
-  text: "Completed my **M.Sc. in Information Systems (AI/ML Track)** at UMBC with a 4.00/4.00 CGPA."
+  text: "Completed my **M.Sc. in Information Systems (AI/ML Track)** at UMBC with a 4.00/4.00 CGPA!"
 
 - date: "2025-05"
   type: Milestone
