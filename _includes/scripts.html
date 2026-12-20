@@ -4,14 +4,13 @@
 {% include fetch_google_scholar_stats.html %}
 
 <script>
-/* Date and Eastern Time in the sidebar */
+/* Date in the sidebar */
 document.addEventListener("DOMContentLoaded", function () {
 
   var dateEl = document.getElementById("dclock-date");
-  var timeEl = document.getElementById("dclock-time");
 
   function tick() {
-    if (!dateEl && !timeEl) { return; }
+    if (!dateEl) { return; }
     var now = new Date();
 
     if (dateEl) {
@@ -22,14 +21,6 @@ document.addEventListener("DOMContentLoaded", function () {
       }).format(now);
     }
 
-    if (timeEl) {
-      timeEl.textContent = new Intl.DateTimeFormat("en-US", {
-        timeZone: "America/New_York",
-        hour: "numeric",
-        minute: "2-digit",
-        hour12: true
-      }).format(now) + " EST";
-    }
   }
 
   tick();
@@ -166,6 +157,91 @@ document.addEventListener("DOMContentLoaded", function () {
         details.setAttribute("open", "");
       }
     });
+  });
+});
+</script>
+
+<script>
+/* News: "See all news" toggle */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("news-inline");
+  var btn = document.getElementById("news-more");
+  if (!box || !btn) { return; }
+  if (!box.querySelector(".news-item--more")) { btn.style.display = "none"; return; }
+  btn.addEventListener("click", function () {
+    var on = box.classList.toggle("is-expanded");
+    btn.setAttribute("aria-expanded", on ? "true" : "false");
+  });
+});
+</script>
+
+<script>
+/* Top bar: highlight the section being read, and the link just clicked */
+document.addEventListener("DOMContentLoaded", function () {
+  var nav = document.getElementById("site-nav");
+  if (!nav) { return; }
+
+  function links() { return nav.querySelectorAll('a[href^="#"]:not(.masthead__logo)'); }
+  var targets = [];
+  links().forEach(function (a) {
+    var el = document.getElementById(a.getAttribute("href").slice(1));
+    if (el) { targets.push({ id: a.getAttribute("href"), el: el }); }
+  });
+  if (!targets.length) { return; }
+
+  var locking = false, lockTimer = null;
+
+  function setActive(href) {
+    links().forEach(function (a) {
+      a.classList.toggle("is-active", a.getAttribute("href") === href);
+    });
+  }
+
+  function update() {
+    var mast = document.querySelector(".masthead");
+    var line = (mast ? mast.offsetHeight : 60) + 70;
+    var current = targets[0].id;
+    for (var i = 0; i < targets.length; i++) {
+      if (targets[i].el.getBoundingClientRect().top <= line) { current = targets[i].id; }
+    }
+    if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+      current = targets[targets.length - 1].id;
+    }
+    setActive(current);
+  }
+
+  function endLock() { locking = false; update(); }
+
+  /* a click lights the link at once and keeps it lit until the smooth scroll stops */
+  nav.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+    if (!a || a.classList.contains("masthead__logo")) { return; }
+    setActive(a.getAttribute("href"));
+    locking = true;
+    clearTimeout(lockTimer);
+    lockTimer = setTimeout(endLock, 1500);
+  });
+
+  window.addEventListener("scroll", function () {
+    if (locking) { clearTimeout(lockTimer); lockTimer = setTimeout(endLock, 160); return; }
+    update();
+  }, { passive: true });
+  window.addEventListener("resize", update);
+  /* re-fit the links once the web fonts have loaded, so none run under the toggle */
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(function () { window.dispatchEvent(new Event("resize")); });
+  }
+  update();
+});
+</script>
+
+<script>
+/* Poster / slides / paper buttons only appear once the file exists in /files */
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll("a[data-optional]").forEach(function (a) {
+    fetch(a.getAttribute("href"), { method: "HEAD" }).then(function (r) {
+      if (r.ok) { a.hidden = false; }
+    }).catch(function () {});
   });
 });
 </script>

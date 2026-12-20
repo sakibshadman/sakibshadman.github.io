@@ -30,8 +30,10 @@
     </h3>
 
     {% if author.bio %}
+      {% assign bio_parts = author.bio | split: " · " %}
       <p class="author__bio">
-        {{ author.bio }}
+        <span class="author__role">{{ bio_parts[0] }}</span>
+        {% if bio_parts[1] %}<span class="author__kw">{{ bio_parts[1] }}</span>{% endif %}
       </p>
     {% endif %}
 
@@ -145,18 +147,13 @@
 
 
     <!-- =====================================================
-         DATE AND EASTERN TIME
+         TODAY'S DATE
          ===================================================== -->
 
     <div class="dclock">
       <span class="dclock__item">
         <i class="fas fa-calendar-alt" aria-hidden="true"></i>
         <span id="dclock-date">&mdash;</span>
-      </span>
-      <span class="dclock__dot" aria-hidden="true">&middot;</span>
-      <span class="dclock__item">
-        <i class="fas fa-clock" aria-hidden="true"></i>
-        <span id="dclock-time">&mdash;</span>
       </span>
     </div>
 
