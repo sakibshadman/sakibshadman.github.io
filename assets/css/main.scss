@@ -2972,6 +2972,11 @@ $venues: (
   eacl:     (#e0f0fa, #17658f, #b9dcf0),
   ieee:     (#eceff3, #46515f, #d5dbe3),
   preprint: (#eef0f3, #5b6470, #d9dde3),
+  steel:    (#e6edf3, #2f5a7a, #c6d6e3),
+  mint:     (#e3f5ee, #16765c, #bde3d4),
+  plum:     (#f4e6f1, #8a2f78, #e5c6de),
+  sand:     (#f5eee2, #7a5b1c, #e4d6b8),
+  rose:     (#fbe8ea, #a1273b, #f2c7cd),
   review:   (#ffffff, #6b7280, #c3cad4)
 );
 .pvenue, .rv {
@@ -3536,3 +3541,33 @@ details.pubyear > ul.pub-list{margin:.1em 0 1.3em;padding-left:1.2em}
 
 /* scroll boxes hand the wheel back to the page at the end */
 .news-inline .news-scroll { overscroll-behavior: auto; }
+
+
+/* ==========================================================================
+   ROUND 12
+   ========================================================================== */
+
+/* Featured cards: every figure sits in the same fixed box */
+@media (min-width: 800px) {
+  .paper-box-image > div { height: 192px !important; }
+  .paper-box-image img {
+    height: 100% !important;
+    width: 100% !important;
+    max-height: none !important;
+    object-fit: contain;
+  }
+}
+@media (max-width: 799px) {
+  .paper-box-image > div { height: 200px; }
+  .paper-box-image img { height: 100% !important; width: 100% !important; max-height: none !important; object-fit: contain; }
+}
+
+/* Publication list tags: the same soft venue colours as the Featured cards */
+.pub-tag { border: 1px solid transparent; font-family: $sans-ui; letter-spacing: .03em; }
+@each $name, $c in $venues {
+  .pub-tag.v-#{$name} { background: nth($c, 1); color: nth($c, 2); border-color: nth($c, 3); }
+}
+.pub-tag.v-review { border-style: dashed; }
+
+/* Hugging Face badge in the profile icon row */
+.sidebar .prof-links .prof-emoji { font-size: 1.05rem; line-height: 1; filter: grayscale(1); opacity: .85; }
