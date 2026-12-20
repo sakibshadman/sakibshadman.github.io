@@ -229,6 +229,42 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
+/* Publications box: scroll, expand all / collapse all, fade while more is below */
+document.addEventListener("DOMContentLoaded", function () {
+  var box = document.getElementById("pubyears");
+  var tg = document.getElementById("pub-toggle");
+  if (!box || !tg) { return; }
+  var groups = box.querySelectorAll("details.pubyear");
+
+  function mark() {
+    box.classList.toggle("is-end", box.scrollTop + box.clientHeight >= box.scrollHeight - 4);
+  }
+  function sync() {
+    var allOpen = Array.prototype.every.call(groups, function (d) { return d.hasAttribute("open"); });
+    tg.textContent = allOpen ? "Collapse all" : "Expand all";
+    tg.setAttribute("aria-expanded", allOpen ? "true" : "false");
+    mark();
+  }
+
+  tg.addEventListener("click", function () {
+    var collapse = tg.getAttribute("aria-expanded") === "true";
+    groups.forEach(function (d) {
+      if (collapse) { d.removeAttribute("open"); } else { d.setAttribute("open", ""); }
+    });
+    if (collapse) { box.scrollTop = 0; }
+    sync();
+  });
+  groups.forEach(function (d) {
+    d.addEventListener("toggle", sync);
+    d.querySelector("summary").addEventListener("click", function () { setTimeout(sync, 0); });
+  });
+  box.addEventListener("scroll", mark, { passive: true });
+  window.addEventListener("resize", mark);
+  sync();
+});
+</script>
+
+<script>
 /* Poster / slides / paper buttons only appear once the file exists in /files */
 document.addEventListener("DOMContentLoaded", function () {
   function exists(url) {
