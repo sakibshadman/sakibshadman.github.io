@@ -3882,3 +3882,125 @@ html[data-theme="dark"] #{$d-x3} details.pubyear[open] > summary { border-color:
     margin-top: 18px;
   }
 }
+
+
+/* ==========================================================================
+   ROUND 17: places map, highlighted footer line, Upcoming under the name card on phones
+   ========================================================================== */
+
+/* Upcoming: on phones and tablets it sits right under the name card (as on desktop),
+   not after Research Interests. Only 925 to 1199px keeps the in-page copy. */
+@media (max-width: 924px) {
+  .upcoming-inline { display: none; }
+  .upcoming-rail {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    margin: 16px auto 0;
+  }
+  .upcoming-rail .upcoming { margin: 0; }
+}
+
+/* footer line: same text as before, set in the body serif font */
+.site-foot, .site-foot p { font-family: $serif-ui !important; }
+.site-foot p { font-size: 0.88rem; }
+
+/* places map */
+.places {
+  max-width: 740px;
+  margin: 2.2rem 0 0;
+  padding: 12px 14px 12px;
+  background: #ffffff;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(23, 50, 77, .07);
+}
+.places__head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 6px 16px; margin-bottom: 9px;
+}
+.places__title {
+  font-family: $serif-display; font-weight: 700; font-size: .95rem; color: $navy;
+}
+.places__legend {
+  display: flex; flex-wrap: wrap; gap: 4px 16px;
+  margin: 0; padding: 0 !important; list-style: none;
+  font-family: $sans-ui; font-size: .72rem; color: $gray;
+}
+.places__legend li { display: flex; align-items: center; gap: 6px; margin: 0; padding: 0; }
+.pm-key { display: inline-block; width: 9px; height: 9px; border-radius: 50%; box-sizing: border-box; }
+.pm-key--home { background: $teal; box-shadow: 0 0 0 3px rgba($teal, .2); }
+.pm-key--conf { background: #5b8fd9; }
+.pm-key--next { background: #ffffff; border: 2px solid #5b8fd9; }
+.pm-key--past { background: #9aa6b6; }
+.pm-key--visitor { background: #e8743b; }
+.pm-key--you { background: #ffffff; border: 2px solid #2fa36b; }
+.places__live { display: none !important; }
+.places--live .places__live { display: flex !important; }
+.places--live p.places__live { display: block !important; }
+.places .places__note { margin: 8px 0 0 !important; font-family: $sans-ui; font-size: .7rem !important; line-height: 1.4 !important; color: $gray; }
+.pm-visitor { fill: #e8743b; fill-opacity: .82; stroke: #ffffff; stroke-width: 1; }
+.pm-you-ring { fill: none; stroke: #2fa36b; stroke-width: 2.6; }
+.pm-you-dot { fill: #2fa36b; }
+
+.places__maps {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+.places__maps svg {
+  display: block; width: 100%; height: auto;
+  background: #f3f6fa;
+  border: 1px solid #e6ebf2;
+  border-radius: 10px;
+}
+.pm-land { fill: #d9e2ee; stroke: none; }
+.pm-states { fill: none; stroke: #ffffff; stroke-width: .8; stroke-linejoin: round; }
+
+.pm-pin { cursor: default; outline: none; }
+.pm-dot { stroke: #ffffff; stroke-width: 1.4; transition: r .15s ease; }
+.pm-pin--home .pm-dot { fill: $teal; }
+.pm-pin--conf .pm-dot { fill: #5b8fd9; }
+.pm-pin--next .pm-dot { fill: #ffffff; stroke: #5b8fd9; stroke-width: 2; }
+.pm-pin--past .pm-dot { fill: #9aa6b6; }
+.places__world .pm-label { font-size: 15px; }
+.pm-pin:hover .pm-dot, .pm-pin:focus .pm-dot { stroke: $navy; }
+.pm-pulse { fill: rgba($teal, .35); transform-box: fill-box; transform-origin: center; animation: pm-pulse 2.6s ease-out infinite; }
+@keyframes pm-pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(4.2); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .pm-pulse { animation: none; opacity: 0; } }
+.pm-label {
+  font-family: $sans-ui; font-size: 13.5px; font-weight: 600; fill: $navy-light;
+  paint-order: stroke; stroke: rgba(243, 246, 250, .9); stroke-width: 3px; stroke-linejoin: round;
+}
+
+@media (max-width: 760px) {
+  .places { padding: 14px 12px 14px; }
+  .places__maps { grid-template-columns: 1fr; }
+  .places__world .pm-label { display: none; }
+  .places__world .pm-dot { r: 8px; }
+  .places__world .pm-pin--home .pm-dot { r: 10px; }
+  .places__world .pm-visitor { r: 6px; }
+}
+
+/* dark theme */
+html[data-theme="dark"] .places { background: $d-surface; border-color: $d-border; box-shadow: 0 10px 30px rgba(0,0,0,.4); }
+html[data-theme="dark"] .places__title { color: $d-strong; }
+html[data-theme="dark"] .places__legend { color: $d-muted; }
+html[data-theme="dark"] .places__maps svg { background: $d-bg; border-color: $d-border; }
+html[data-theme="dark"] .pm-land { fill: #1f2b3a; }
+html[data-theme="dark"] .pm-states { stroke: #0d1219; }
+html[data-theme="dark"] .pm-dot { stroke: #0d1219; }
+html[data-theme="dark"] .pm-pin--home .pm-dot, html[data-theme="dark"] .pm-key--home { fill: #5b9cf0; background: #5b9cf0; }
+html[data-theme="dark"] .pm-pulse { fill: rgba(91,156,240,.4); }
+html[data-theme="dark"] .pm-pin--conf .pm-dot, html[data-theme="dark"] .pm-key--conf { fill: #82b4f6; background: #82b4f6; }
+html[data-theme="dark"] .pm-pin--next .pm-dot { fill: $d-bg; stroke: #82b4f6; }
+html[data-theme="dark"] .pm-key--next { background: $d-bg; border-color: #82b4f6; }
+html[data-theme="dark"] .pm-pin--past .pm-dot, html[data-theme="dark"] .pm-key--past { fill: #8493a8; background: #8493a8; }
+html[data-theme="dark"] .pm-visitor { fill: #f08a55; stroke: #0d1219; }
+html[data-theme="dark"] .pm-you-ring { stroke: #4cc38a; }
+html[data-theme="dark"] .pm-you-dot { fill: #4cc38a; }
+html[data-theme="dark"] .pm-key--visitor { background: #f08a55; }
+html[data-theme="dark"] .pm-key--you { background: $d-bg; border-color: #4cc38a; }
+html[data-theme="dark"] .places__note { color: $d-muted; }
+html[data-theme="dark"] .pm-label { fill: $d-text; stroke: rgba(13,18,25,.9); }
