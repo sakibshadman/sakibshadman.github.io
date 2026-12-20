@@ -101,7 +101,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/counterfactual-auditing.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/counterfactual-auditing.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -124,7 +124,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/evical-rr.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/evical-rr.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 <a class="pdf-btn" href="/files/posters/evical-rr.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
 </div>
 </div>
@@ -148,7 +148,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/decoupling-perception-reasoning.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/decoupling-perception-reasoning.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -240,7 +240,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/respformer.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/respformer.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -263,7 +263,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1Uj1cqX2En70U0-jYV-REJU3qre2rQDnV/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/e2respunet.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/e2respunet.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -286,7 +286,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/43554" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/therapeutic-boundaries.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/therapeutic-boundaries.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -308,7 +308,7 @@
 <span class="pdesc">Spatially-aware differentiable graph pruning that preserves vascular topology in artery-vein segmentation.</span>
 <div class="pbtns">
 <a class="pdf-btn" href="/files/papers/retinal-av-bmvc.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/retinal-av-bmvc.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/retinal-av-bmvc.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -331,7 +331,7 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://arxiv.org/abs/2601.19136" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/tffm.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/tffm.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
@@ -353,7 +353,7 @@
 <span class="pdesc">A multi-strategy optimization pipeline benchmarking U-Net variants for panoramic dental radiograph segmentation.</span>
 <div class="pbtns">
 <a class="pdf-btn" href="/files/papers/dental-opg.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
-<a class="pdf-btn" href="/files/slides/dental-opg.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/slides/dental-opg.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
 </div>
 </div>
 </div>
