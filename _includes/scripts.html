@@ -229,6 +229,22 @@ document.addEventListener("DOMContentLoaded", function () {
 </script>
 
 <script>
+/* Left column: if it is taller than the window, stick its bottom edge instead of its top */
+(function () {
+  function fit() {
+    var s = document.querySelector("#main > .sidebar");
+    if (!s) { return; }
+    if (window.innerWidth < 925) { s.style.top = ""; return; }
+    var top = Math.min(80, window.innerHeight - s.offsetHeight - 24);
+    s.style.top = top + "px";
+  }
+  window.addEventListener("load", fit);
+  window.addEventListener("resize", fit);
+  document.addEventListener("DOMContentLoaded", fit);
+})();
+</script>
+
+<script>
 /* Publications box: scroll, expand all / collapse all, fade while more is below */
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("pubyears");
