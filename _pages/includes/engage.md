@@ -1,6 +1,6 @@
 # Open to Research Collaboration
 
-<p class="engage-lede">I am open to research collaboration with academic groups, industry labs, and clinical partners. I welcome opportunities to co-author studies, build shared datasets and benchmarks, prepare joint proposals, and mentor student projects. My interests center on AI that stays reliable in practice, including contactless physiological sensing, multimodal and vision-language reasoning for healthcare, trustworthy and calibrated AI, multimodal sensor fusion, edge AI and on-device inference, computer vision and video analysis, smart health and remote monitoring, and medical imaging. If your work overlaps, please <a href="mailto:ssakib1@umbc.edu?subject=Research%20Collaboration">get in touch</a>.</p>
+<p class="engage-lede">I am open to research collaboration with academic groups, industry labs, and clinical partners. I welcome opportunities to co-author studies, build shared datasets and benchmarks, prepare joint proposals, and mentor student projects. My interests center on AI that stays reliable in practice, including contactless physiological sensing, multimodal and vision-language reasoning for healthcare, trustworthy and calibrated AI, multimodal sensor fusion, edge AI and on-device inference, computer vision and video analysis, smart health and remote monitoring, and medical imaging. If your work overlaps with these areas, please reach out at <a href="mailto:ssakib1@umbc.edu">ssakib1@umbc.edu</a> or through the contact details below.</p>
 
 # Contact
 
