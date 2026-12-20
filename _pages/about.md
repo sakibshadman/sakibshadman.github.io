@@ -30,3 +30,5 @@ redirect_from:
 {% include_relative includes/service.md %}
 
 {% include_relative includes/engage.md %}
+
+{% include places-map.html %}
