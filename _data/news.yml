@@ -8,19 +8,19 @@
 
 - date: "2026-12"
   type: Milestone
-  text: "Submitted a paper on Respiratory World Model to **CVPR 2027**."
+  text: "Submitted new work on respiratory world modeling to **CVPR 2027**."
 
 - date: "2026-12"
   type: Award
-  text: "Received a Financial Grant to attend the **NeurIPS 2026 Med-Reasoner Workshop**."
+  text: "Awarded a financial grant to attend the **NeurIPS 2026 Med-Reasoner Workshop**."
 
 - date: "2026-12"
   type: Milestone
-  text: "Defended my Ph.D. proposal and advanced to **Ph.D. candidacy**."
+  text: "Successfully defended my Ph.D. proposal and advanced to **Ph.D. candidacy**."
 
 - date: "2026-11"
   type: Paper
-  text: "A paper I supervised was accepted to **EACL 2027** as a **Findings** paper."
+  text: "A study I supervised on extrapolating architecture effects from small to large models was accepted to **EACL 2027** (**Findings**)."
 
 - date: "2026-10"
   type: Milestone
@@ -28,43 +28,43 @@
 
 - date: "2026-10"
   type: Paper
-  text: "**Pixels-to-Phase** accepted at **WACV 2027**."
+  text: "**Pixels-to-Phase**, a reliability-aware state-space model for contactless respiratory estimation, accepted at **WACV 2027**."
 
 - date: "2026-10"
   type: Paper
-  text: "A paper I supervised was accepted at the **BMVC 2026 BD-MedVis Workshop**."
+  text: "Retinal artery-vein segmentation work under my supervision was accepted at the **BMVC 2026 BD-MedVis Workshop**."
 
 - date: "2026-09"
   type: Paper
-  text: "Two papers accepted at the **NeurIPS 2026 Med-Reasoner Workshop** on medical reasoning with vision-language foundation models."
+  text: "Two papers accepted at the **NeurIPS 2026 Med-Reasoner Workshop**, on active evidence acquisition and temporal reasoning in physiological videos."
 
 - date: "2026-09"
   type: Paper
-  text: "Two papers accepted at the **AAAI 2026 Fall Symposium Series**, on counterfactual auditing for multimodal health agents and therapeutic-boundary failures in LLM agents."
+  text: "Two contributions accepted to the **AAAI 2026 Fall Symposium Series**, on counterfactual auditing of multimodal health agents and therapeutic-boundary failures in LLM agents."
 
 - date: "2026-08"
   type: Award
-  text: "Received an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026** in Pittsburgh, with work at both the main conference and the SCH Workshop."
+  text: "Awarded an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026**, with papers at both the main conference and the SCH Workshop."
 
 - date: "2026-08"
   type: Paper
-  text: "Paper accepted at **ACM CIKM 2026**."
+  text: "Reliability-guided video token learning for contactless vital sign estimation accepted at **ACM CIKM 2026**."
 
 - date: "2026-07"
   type: Paper
-  text: "Two papers accepted at **IEEE/ACM CHASE 2026**, at the main conference and the SCH Workshop, on contactless respiratory rate with vision-language and small language models."
+  text: "Two papers on contactless respiratory rate with vision-language and small language models accepted at **IEEE/ACM CHASE 2026**, spanning the main conference and the SCH Workshop."
 
 - date: "2026-07"
   type: Paper
-  text: "**EviCal-RR** accepted at the **MICCAI 2026 SAFER Workshop**."
+  text: "**EviCal-RR**, on evidence-calibrated reasoning for contactless respiratory monitoring, accepted at the **MICCAI 2026 SAFER Workshop**."
 
 - date: "2026-07"
   type: Paper
-  text: "**ViTaL-Diff** accepted at the **ICML 2026 SD4H Workshop**."
+  text: "Video-token latent diffusion for contactless respiratory monitoring (**ViTaL-Diff**) accepted at the **ICML 2026 SD4H Workshop**."
 
 - date: "2026-06"
   type: Paper
-  text: "**CALIBRA** accepted at the **CVPR 2026 GRAIL-V Workshop**."
+  text: "**CALIBRA** accepted at the **CVPR 2026 GRAIL-V Workshop**, introducing calibration-aware multi-agent verification for contactless physiological monitoring."
 
 - date: "2026-04"
   type: Demo
