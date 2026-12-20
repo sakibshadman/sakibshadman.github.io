@@ -4,7 +4,7 @@
 #   type:  short label shown next to the date (Paper, Talk, Award, Demo, Milestone)
 #   text:  one or two sentences; **bold** and [links](https://...) work
 #   older: true  -> hidden until the "See all news" button is clicked
-#          (the newest 8 items are always visible)
+#          (items down to the CVPR 2026 one are always shown in the scroll box)
 
 - date: "2026-12"
   type: Milestone
@@ -40,37 +40,30 @@
 
 - date: "2026-09"
   type: Paper
-  older: true
   text: "Two papers accepted at the **AAAI 2026 Fall Symposium Series**, on counterfactual auditing for multimodal health agents and therapeutic-boundary failures in LLM agents."
 
 - date: "2026-08"
   type: Award
-  older: true
   text: "Received an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026** in Pittsburgh, with work at both the main conference and the SCH Workshop."
 
 - date: "2026-08"
   type: Paper
-  older: true
   text: "Paper accepted at **ACM CIKM 2026**."
 
 - date: "2026-07"
   type: Paper
-  older: true
   text: "Two papers accepted at **IEEE/ACM CHASE 2026**, at the main conference and the SCH Workshop, on contactless respiratory rate with vision-language and small language models."
 
 - date: "2026-07"
   type: Paper
-  older: true
   text: "**EviCal-RR** accepted at the **MICCAI 2026 SAFER Workshop**."
 
 - date: "2026-07"
   type: Paper
-  older: true
   text: "**ViTaL-Diff** accepted at the **ICML 2026 SD4H Workshop**."
 
 - date: "2026-06"
   type: Paper
-  older: true
   text: "**CALIBRA** accepted at the **CVPR 2026 GRAIL-V Workshop**."
 
 - date: "2026-04"
