@@ -1,0 +1,272 @@
+<div class="ask" id="ask" hidden>
+  <div class="ask__panel" id="ask-panel" role="dialog" aria-label="Ask about Shadman" hidden>
+    <div class="ask__head">
+      <span class="ask__title"><svg class="ask__icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2v2.6"/><circle cx="12" cy="2.9" r="1" fill="currentColor" stroke="none"/><rect x="4.5" y="5.8" width="15" height="11.4" rx="3.4"/><circle cx="9.2" cy="11.2" r="1.3" fill="currentColor" stroke="none"/><circle cx="14.8" cy="11.2" r="1.3" fill="currentColor" stroke="none"/><path d="M9.4 14.3c1.5 1 3.7 1 5.2 0"/><path d="M4.5 10.2H3M19.5 10.2H21"/><path d="M9.5 17.2l-1 3.3 3.5-2.4 3.5 2.4-1-3.3"/></svg>Ask about Shadman</span>
+      <button type="button" class="ask__close" id="ask-close" aria-label="Close">&times;</button>
+    </div>
+    <div class="ask__log" id="ask-log" aria-live="polite"></div>
+    <div class="ask__chips" id="ask-chips">
+      <button type="button">What is his research about?</button>
+      <button type="button">Is he open to internships?</button>
+      <button type="button">What is his latest news?</button>
+    </div>
+    <form class="ask__form" id="ask-form" autocomplete="off">
+      <input type="text" id="ask-input" maxlength="300" placeholder="Ask about research, papers, news..." aria-label="Your question">
+      <button type="submit" id="ask-send">Send</button>
+    </form>
+    <p class="ask__note">Answers are taken directly from this page.</p>
+  </div>
+  <button type="button" class="ask__open" id="ask-open" aria-label="Ask about Shadman" title="Ask about Shadman"><svg class="ask__icon" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2v2.6"/><circle cx="12" cy="2.9" r="1" fill="currentColor" stroke="none"/><rect x="4.5" y="5.8" width="15" height="11.4" rx="3.4"/><circle cx="9.2" cy="11.2" r="1.3" fill="currentColor" stroke="none"/><circle cx="14.8" cy="11.2" r="1.3" fill="currentColor" stroke="none"/><path d="M9.4 14.3c1.5 1 3.7 1 5.2 0"/><path d="M4.5 10.2H3M19.5 10.2H21"/><path d="M9.5 17.2l-1 3.3 3.5-2.4 3.5 2.4-1-3.3"/></svg></button>
+</div>
+<script>
+(function () {
+  var root = document.getElementById("ask"); if (!root) return;
+  root.hidden = false;
+  var panel = document.getElementById("ask-panel"), log = document.getElementById("ask-log"),
+      form = document.getElementById("ask-form"), input = document.getElementById("ask-input"),
+      chips = document.getElementById("ask-chips");
+  var units = null, heads = {};
+
+  /* ---------- helpers ---------- */
+  var STOP = {};
+  ("a an the and for are was were what who how does did has have with about from that this his him her she can you your tell me any which when where why into than then them they their there been being also just only some more most very will would could should shadman sakib please show give where while is of in at to on do it as be by or he we i my us if so no not has had get got")
+    .split(" ").forEach(function (w) { STOP[w] = 1; });
+  var SYN = {
+    paper: ["publication", "accepted", "published"], publication: ["paper", "accepted"], intern: ["internship", "open"], job: ["internship", "position", "open"],
+    hire: ["internship", "open"], contact: ["email", "reach"], advisor: ["advised", "prof"], supervisor: ["advised", "prof"], mentor: ["advised"],
+    teach: ["teaching", "lecturer", "assistant"], award: ["honor", "awarded", "grant", "scholarship", "fellowship"], talk: ["presented", "presentation"],
+    review: ["reviewer"], reviewer: ["review"], phd: ["ph.d", "candidate"], master: ["m.sc", "msc", "education"], masters: ["m.sc", "msc", "education"],
+    bachelor: ["b.sc", "bsc", "education"], degree: ["education", "m.sc", "b.sc"], study: ["education", "degree"], school: ["university", "education"],
+    collaborate: ["collaboration"], lab: ["mpsc", "cypress"], live: ["baltimore", "based"], based: ["baltimore"], robot: ["spot", "boston"], code: ["github"]
+  };
+  var SECS = [
+    [/collaborat/, "Open to Research Collaboration"],
+    [/education|degree|master|bachelor|studied|graduat|gpa|dissertation|thesis|alma|where did he (study|go)|college/, "Education"],
+    [/award|honou?r|scholarship|fellowship|prize|grant/, "Honors and Awards"],
+    [/teach|lectur|taught|courses?\b/, "Teaching"],
+    [/experience|career|previous|worked|work history|employ/, "Research Experience"],
+    [/review|referee|service|committee/, "Peer Review and Professional Service"],
+    [/supervis|mentee|his students|student researchers/, "Research Supervision"],
+    [/demonstration|testbed|demos?\b|field (work|experiment)/, "Field Demonstrations"]
+  ];
+  function clean(t) { return (t || "").replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); }
+  function stem(w) { return w.length > 4 ? w.replace(/(ing|ed|es|s)$/, "") : w.replace(/s$/, ""); }
+  function toks(t) {
+    return (t.toLowerCase().match(/[a-z0-9][a-z0-9.\-]*/g) || []).map(function (w) { return w.replace(/[.\-]+$/, ""); })
+      .filter(function (w) { return w.length > 1 && !STOP[w]; }).map(stem);
+  }
+  function expand(q) { var o = q.slice(); q.forEach(function (w) { (SYN[w] || []).forEach(function (x) { o.push(stem(x)); }); }); return o; }
+  var ABBR = [/Ph\.D\./g, /M\.Sc\./g, /B\.Sc\./g, /Prof\./g, /Dr\./g, /e\.g\./g, /i\.e\./g, /vs\./g, /et al\./g, /U\.S\./g];
+  function prot(t) { ABBR.forEach(function (r) { t = t.replace(r, function (m) { return m.replace(/\./g, "\u2024"); }); }); return t; }
+  function unprot(t) { return t.replace(/\u2024/g, "."); }
+  function sents(t) { return (prot(t).match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [t]).map(function (x) { return clean(unprot(x)); }); }
+  function firstSents(t, n) { return sents(t).slice(0, n).join(" "); }
+  function linksOf(el) {
+    var out = [];
+    el.querySelectorAll("a[href]").forEach(function (a) {
+      var h = a.getAttribute("href"); if (!h || h.charAt(0) === "#" || /^javascript:/i.test(h) || a.hidden) return;
+      var t = clean(a.textContent); if (!t || t.length > 36) return;
+      if (!out.some(function (o) { return o.href === a.href; })) out.push({ href: a.href, label: t });
+    });
+    return out.slice(0, 3);
+  }
+  function tx(el) {
+    var w = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null), parts = [], n;
+    while ((n = w.nextNode())) { var v = n.nodeValue; if (v && v.trim()) parts.push(v.trim()); }
+    return clean(parts.join(" ")).replace(/\s+([,.;:!?)])/g, "$1").replace(/\(\s+/g, "(").replace(/\s+\u00b7\s+/g, " \u00b7 ");
+  }
+  function txt(el, sel) { var e = el.querySelector(sel); return e ? tx(e) : ""; }
+
+  /* ---------- read the page ---------- */
+  function build() {
+    if (units) return units; units = [];
+    var sec = "Introduction", box = ".xp, .svc__row";
+    var side = document.querySelector(".sidebar .author__content");
+    if (side) units.push({ sec: "About", kind: "about", text: tx(side), el: side, links: [] });
+    document.querySelectorAll(".sidebar .upnext").forEach(function (a) {
+      units.push({ sec: "Upcoming", kind: "upcoming", next: a.classList.contains("upnext--next"), el: a,
+        text: txt(a, ".upnext__mon") + " " + txt(a, ".upnext__yr") + ": " + txt(a, ".upnext__venue") + ", " + txt(a, ".upnext__what") + " (" + txt(a, ".upnext__where") + ")",
+        links: [{ href: a.href, label: "Event page" }] });
+    });
+    var nodes = document.querySelectorAll(".page__content h1, .page__content p, .page__content li, .page__content .paper-box, .page__content .avail, .page__content .xp, .page__content .svc__row");
+    nodes.forEach(function (el) {
+      if (el.matches("h1")) { sec = clean(el.textContent).replace(/Google Scholar/, "").trim(); heads[sec] = el; return; }
+      if (el.closest(".places, .ask, .upcoming-inline, .site-foot")) return;
+      if (!el.matches(".paper-box") && el.closest(".paper-box")) return;
+      if (!el.matches(".avail") && el.closest(".avail")) return;
+      var cont = el.closest(box), text, kind = "text", prefix = "";
+      if (cont && cont !== el && !el.matches("li")) return;
+      if (el.matches("p") && el.closest("li")) return;
+      if (el.matches("li") && el.querySelector("li")) return;
+      if (cont && cont !== el) prefix = (txt(cont, ".svc__label") || txt(cont, ".xp__role")) + ": ";
+      if (el.matches(".paper-box")) {
+        var c = el.cloneNode(true); var b = c.querySelector(".pbtns"); if (b) b.remove();
+        text = txt(c, ".ptitle") + ". " + txt(c, ".pauth") + ". " + txt(c, ".pvenue") + ". " + txt(c, ".pdesc"); kind = "paper";
+      } else if (el.matches(box)) {
+        var k = el.cloneNode(true); k.querySelectorAll("ul").forEach(function (u) { u.remove(); });
+        var lab = txt(k, ".svc__label"), body = txt(k, ".svc__body");
+        text = lab ? (body ? lab + ": " + body : lab) : tx(k); kind = "row";
+      } else if (el.matches(".news-item")) { text = txt(el, "time") + ": " + txt(el, ".news-text"); kind = "news"; }
+      else text = prefix + tx(el);
+      if (el.matches(".avail")) kind = "avail";
+      if (text.length < 12) return;
+      units.push({ sec: sec, kind: kind, text: text, el: el, links: linksOf(el), idx: units.length });
+    });
+    var df = {}, total = 0;
+    units.forEach(function (u) {
+      u.t = toks(u.sec + " " + u.text); u.f = {}; u.t.forEach(function (w) { u.f[w] = (u.f[w] || 0) + 1; }); total += u.t.length;
+      Object.keys(u.f).forEach(function (w) { df[w] = (df[w] || 0) + 1; });
+    });
+    units.df = df; units.avg = total / units.length;
+    return units;
+  }
+
+  /* ---------- search ---------- */
+  function score(u, q, boostSec) {
+    var s = 0, N = units.length, k = 1.2, b = 0.75, secT = toks(u.sec), m = 0;
+    q.forEach(function (w) {
+      var f = u.f[w]; if (!f) return; m++;
+      var idf = Math.log(1 + (N - units.df[w] + 0.5) / (units.df[w] + 0.5));
+      s += idf * (f * (k + 1)) / (f + k * (1 - b + b * u.t.length / units.avg));
+      if (secT.indexOf(w) > -1) s += 0.8;
+    });
+    if (!m) return 0;
+    if (u.kind === "paper") s += 1.0; if (u.kind === "avail") s += 0.3;
+    if (boostSec && u.sec === boostSec) s += 1.2;
+    return s;
+  }
+  function search(qtext, n, boostSec) {
+    var own = toks(qtext), q = expand(own); if (!q.length) return { res: [], cover: 0 };
+    var seen = {}, res = units.map(function (u) { return { u: u, s: score(u, q, boostSec), q: q }; })
+      .filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; })
+      .filter(function (x) { var k = x.u.text.slice(0, 60); if (seen[k]) return false; seen[k] = 1; return true; }).slice(0, n);
+    var cover = 0; if (res.length) own.forEach(function (w) { if (res[0].u.f[w]) cover++; });
+    return { res: res, cover: own.length ? cover / own.length : 0 };
+  }
+  function snippet(u, q, limit) {
+    var t = u.text; limit = limit || 330; if (t.length <= limit) return t;
+    var ss = sents(t), best = 0, bi = 0;
+    ss.forEach(function (x, i) { var sc = 0; toks(x).forEach(function (w) { if (q.indexOf(w) > -1) sc++; }); if (sc > best) { best = sc; bi = i; } });
+    var out = ss[bi]; if (out.length < 140 && ss[bi + 1]) out += " " + ss[bi + 1];
+    return (bi > 0 ? "... " : "") + (out.length > limit + 30 ? out.slice(0, limit + 27) + "..." : out);
+  }
+
+  /* ---------- answers ---------- */
+  function byKind(k) { return units.filter(function (u) { return u.kind === k; }); }
+  function starts(p) { return units.filter(function (u) { return u.text.indexOf(p) === 0; })[0]; }
+  function hit(u, text) { return { u: u, text: text || snippet(u, []) }; }
+  function emailOf() {
+    var a = document.querySelector('a[href^="mailto:"]'); if (a) return a.getAttribute("href").replace(/^mailto:/, "").split("?")[0];
+    var m = (document.querySelector(".sidebar") || document.body).textContent.match(/[\w.+-]+@[\w-]+\.[\w.]+/); return m ? m[0] : "";
+  }
+  function sectionAnswer(name, n, rankText) {
+    var us = units.filter(function (u) { return u.sec === name && u.kind !== "about"; }); if (!us.length) return null;
+    if (name === "Research Supervision") {
+      var rows = us.filter(function (u) { return u.kind === "row" && u.links.length >= 0 && !/^I actively/.test(u.text); });
+      var intro = us.filter(function (u) { return /^I actively/.test(u.text); })[0], names = rows.map(function (u) { return u.text.split(": ")[0]; });
+      var hits = []; if (intro) hits.push({ u: intro, text: intro.text, notag: true });
+      if (names.length) hits.push({ u: rows[0], text: "Students: " + names.join(", ") + ".", notag: true, nolinks: true });
+      return { lead: "", hits: hits, moreSec: name };
+    }
+    var sn = toks(name), q = expand(toks(rankText || "").filter(function (w) { return sn.indexOf(w) < 0; })), pos = [], rest = [];
+    us.forEach(function (u) { (q.length && score(u, q, "") > 0 ? pos : rest).push(u); });
+    var ordered = pos.sort(function (a, b) { return score(b, q, "") - score(a, q, ""); }).concat(rest);
+    return { lead: "", hits: ordered.slice(0, n).map(function (u) { return hit(u, snippet(u, q, u.kind === "row" ? 700 : 400)); }), moreSec: us.length > n ? name : "" };
+  }
+  function answer(text) {
+    build();
+    var l = text.toLowerCase(), own = toks(text);
+    if (/^\s*(hi|hello|hey|good (morning|afternoon|evening)|thanks|thank you)\b/.test(l) && own.length < 2)
+      return { lead: /thank/.test(l) ? "You are welcome! Ask me anything else about Shadman's work." : "Hi! I can answer questions about Shadman's research, papers, news, travel and collaboration, using the text of this page.", hits: [] };
+    if (/intern|hiring|hire|\bjob|position|opportunit|open to work|available/.test(l)) {
+      var a = byKind("avail")[0]; if (a) return { lead: "Yes, from his homepage:", hits: [{ u: a, text: a.text, notag: true }], email: true };
+    }
+    if (/contact|e-?mail|reach (him|out)|get in touch|linkedin|github|scholar|orcid|hugging ?face/.test(l)) {
+      var em = emailOf(), ls = [], seen = {};
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        var m = a.href.match(/scholar\.google|linkedin\.com\/in|orcid\.org|github\.com\/sakibshadman|huggingface\.co\/shadman/); if (!m) return;
+        var lab = /scholar/.test(m[0]) ? "Google Scholar" : /linkedin/.test(m[0]) ? "LinkedIn" : /orcid/.test(m[0]) ? "ORCID" : /github/.test(m[0]) ? "GitHub" : "Hugging Face";
+        if (!seen[lab]) { seen[lab] = 1; ls.push({ href: a.href, label: lab }); }
+      });
+      return { lead: em ? "You can email Shadman at " + em + ", or find him here:" : "You can find Shadman here:", hits: [], links: ls, mail: true };
+    }
+    if (/upcoming|next (conference|talk|event|trip)|travel|conference|presentation|\btalks?\b|presenting/.test(l) && !/review/.test(l)) {
+      var up = byKind("upcoming"); if (up.length) return { lead: "His recent and upcoming presentations:", hits: up.slice(0, 4).map(function (u) { return hit(u, (u.next ? "Next up, " : "") + u.text); }) };
+    }
+    if (/\b(news|latest|recent|updates?|lately)\b/.test(l)) {
+      var nw = units.filter(function (u) { return u.kind === "news"; }).slice(0, 4);
+      if (nw.length) return { lead: "The latest news from the page:", hits: nw.map(function (u) { return hit(u, u.text); }), moreSec: "News" };
+    }
+    if (/advis|who (does|is) he work (with|under)|supervisor/.test(l) && !/student/.test(l)) {
+      var ad = units.filter(function (u) { return /advised by/i.test(u.text); })[0];
+      if (ad) { var sn = sents(ad.text).filter(function (x) { return /advised by/i.test(x); })[0]; return { lead: "", hits: [hit(ad, sn)] }; }
+    }
+    if (/^(who (is|are)|introduce|tell me about (him|shadman)|about (him|shadman))/.test(l.trim())) {
+      var i1 = starts("I am a Ph.D."); if (i1) return { lead: "", hits: [hit(i1, firstSents(i1.text, 2))] };
+    }
+    if (/research (about|interest|focus|area|topic)|what (does|do) he (do|research|study|work on)|work on|researches|his research/.test(l) && own.length < 5) {
+      var r1 = starts("My research"), r2 = starts("I am a Ph.D."), arr = [];
+      if (r2) arr.push(hit(r2, firstSents(r2.text, 2))); if (r1) arr.push(hit(r1, firstSents(r1.text, 2)));
+      if (arr.length) return { lead: "", hits: arr };
+    }
+    var boostSec = "", secWords = "";
+    for (var i = 0; i < SECS.length; i++) { var m = l.match(SECS[i][0]); if (m) { boostSec = SECS[i][1]; secWords = m[0]; break; } }
+    var rest = toks(text.replace(new RegExp(secWords ? secWords.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") : "$^", "i"), " ").replace(/publications?|papers?|featured|list|experience|has|have/gi, " "));
+    if (boostSec && rest.length <= 1) { var sa = sectionAnswer(boostSec, boostSec === "Honors and Awards" ? 6 : 4, (rest.length ? rest.join(" ") : secWords)); if (sa) return sa; }
+    if (/publication|paper|publish/.test(l) && !rest.length) {
+      var pp = byKind("paper"); if (pp.length) return { lead: "Featured papers:", hits: pp.slice(0, 5).map(function (u) { return hit(u, firstSents(u.text.replace(/\.\s+/g, ". "), 99).split(". ").slice(0, 3).join(". ").replace(/\.?$/, ".")); }), moreSec: "Publications" };
+    }
+    var r = search(text, 3, boostSec), res = r.res;
+    if (!res.length || res[0].s < 1.4 || r.cover < 0.34) return { lead: "I could not find that on this page. You can ask about his research, papers, news, upcoming talks, education, teaching, reviewing or collaboration" + (emailOf() ? ", or email " + emailOf() + "." : "."), hits: [] };
+    var top = res[0].s;
+    return { lead: "From the page:", hits: res.filter(function (x) { return x.s > top * 0.55; }).map(function (x) { return hit(x.u, snippet(x.u, x.q)); }) };
+  }
+
+  /* ---------- UI ---------- */
+  function msg(role) { var d = document.createElement("div"); d.className = "ask__msg ask__msg--" + role; log.appendChild(d); return d; }
+  function node(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function show(el) {
+    el.style.scrollMarginTop = "90px"; el.scrollIntoView({ behavior: "smooth", block: "center" });
+    el.classList.add("ask-flash"); setTimeout(function () { el.classList.remove("ask-flash"); }, 2200);
+  }
+  function mklink(l) { var x = node("a", "", l.label); x.href = l.href; x.target = "_blank"; x.rel = "noopener"; return x; }
+  function renderAnswer(box, a) {
+    if (a.lead) box.appendChild(node("p", "", a.lead));
+    a.hits.forEach(function (h) {
+      var d = node("div", "ask__hit"); if (!h.notag && h.u.kind !== "about") d.appendChild(node("span", "ask__tag", h.u.sec));
+      d.appendChild(node("p", "", h.text));
+      var row = node("div", "ask__links");
+      if (!h.nolinks) h.u.links.forEach(function (l) { row.appendChild(mklink(l)); });
+      if (h.u.el && h.u.el.offsetParent !== null && h.u.kind !== "about" && !h.nolinks) { var b = node("button", "ask__show", "Show on page"); b.type = "button"; b.addEventListener("click", function () { show(h.u.el); }); row.appendChild(b); }
+      if (row.children.length) d.appendChild(row);
+      box.appendChild(d);
+    });
+    var extra = node("div", "ask__links");
+    (a.links || []).forEach(function (l) { extra.appendChild(mklink(l)); });
+    if ((a.email || a.mail) && emailOf()) { var x = node("a", "", "Email"); x.href = "mailto:" + emailOf(); extra.appendChild(x); }
+    if (a.moreSec && heads[a.moreSec]) { var mb = node("button", "ask__show", "More in " + a.moreSec); mb.type = "button"; mb.addEventListener("click", function () { show(heads[a.moreSec]); }); extra.appendChild(mb); }
+    if (extra.children.length) box.appendChild(extra);
+  }
+  function ask(q) {
+    q = clean(q); if (!q) return;
+    chips.hidden = true; input.value = ""; msg("user").textContent = q;
+    var b = msg("bot"); var dots = node("p", "ask__dots"); dots.innerHTML = "<span></span><span></span><span></span>"; b.appendChild(dots);
+    log.scrollTop = log.scrollHeight;
+    setTimeout(function () {
+      b.innerHTML = ""; try { renderAnswer(b, answer(q)); } catch (e) { b.appendChild(node("p", "", "Sorry, something went wrong. Please try another question.")); }
+      log.scrollTop = log.scrollHeight;
+    }, 250);
+  }
+  function open() {
+    panel.hidden = false; root.classList.add("ask--open");
+    if (!log.children.length) msg("bot").appendChild(node("p", "", "Hi! I can answer questions about Shadman's research, papers, news and collaboration, using the text of this page."));
+    setTimeout(function () { input.focus(); }, 50);
+  }
+  function close() { panel.hidden = true; root.classList.remove("ask--open"); }
+  document.getElementById("ask-open").addEventListener("click", function () { panel.hidden ? open() : close(); });
+  document.getElementById("ask-close").addEventListener("click", close);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) close(); });
+  form.addEventListener("submit", function (e) { e.preventDefault(); ask(input.value); });
+  chips.addEventListener("click", function (e) { if (e.target.tagName === "BUTTON") ask(e.target.textContent); });
+})();
+</script>
