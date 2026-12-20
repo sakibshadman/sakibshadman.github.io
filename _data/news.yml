@@ -1,10 +1,10 @@
-# News items, newest first. Edit ONLY this file: it feeds both the right-hand
-# news panel (wide screens) and the News section in the page (laptops, phones).
+# News items, newest first. Edit ONLY this file.
 #
 #   date:  "YYYY-MM", or "YYYY" if you don't know the month
 #   type:  short label shown next to the date (Paper, Talk, Award, Demo, Milestone)
 #   text:  one or two sentences; **bold** and [links](https://...) work
-#   older: true  -> moves the item under "Older news"
+#   older: true  -> hidden until the "See all news" button is clicked
+#          (the newest 8 items are always visible)
 
 - date: "2026-12"
   type: Milestone
@@ -20,7 +20,7 @@
 
 - date: "2026-11"
   type: Paper
-  text: "A paper I supervised, *How Many Small Models Does It Take to Predict a Big One? Pre-Registered Tests and Identifiability Limits for Architecture-Effect Extrapolation*, was accepted to **EACL 2027** as a Findings paper."
+  text: "A paper I supervised was accepted to **EACL 2027** as a **Findings** paper."
 
 - date: "2026-10"
   type: Milestone
@@ -28,11 +28,11 @@
 
 - date: "2026-10"
   type: Paper
-  text: "Pixels-to-Phase accepted at **WACV 2027**, Buena Vista, Florida, on reliability-aware latent state-space modeling for contactless respiratory estimation."
+  text: "**Pixels-to-Phase** accepted at **WACV 2027**, Buena Vista, Florida, on reliability-aware latent state-space modeling for contactless respiratory estimation."
 
 - date: "2026-10"
   type: Paper
-  text: "Paper accepted at the **BMVC 2026 BD-MedVis Workshop**: *Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning*."
+  text: "Paper accepted at the **BMVC 2026 BD-MedVis Workshop**."
 
 - date: "2026-09"
   type: Paper
@@ -40,44 +40,53 @@
 
 - date: "2026-09"
   type: Paper
+  older: true
   text: "Two papers accepted at the **AAAI 2026 Fall Symposium Series**, on counterfactual auditing for multimodal health agents and therapeutic-boundary failures in LLM agents."
 
 - date: "2026-08"
   type: Award
-  text: "Received an NSF Student Travel Grant to attend **IEEE/ACM CHASE 2026** in Pittsburgh, with work at both the main conference and the SCH Workshop."
+  older: true
+  text: "Received an **NSF Student Travel Grant** to attend **IEEE/ACM CHASE 2026** in Pittsburgh, with work at both the main conference and the SCH Workshop."
 
 - date: "2026-08"
   type: Paper
-  text: "Paper accepted at **ACM CIKM 2026**: *Reliability-Guided Video Token Learning for Contactless Vital Sign Estimation*."
+  older: true
+  text: "Paper accepted at **ACM CIKM 2026**."
 
 - date: "2026-07"
   type: Paper
+  older: true
   text: "Two papers accepted at **IEEE/ACM CHASE 2026**, at the main conference and the SCH Workshop, on contactless respiratory rate with vision-language and small language models."
 
 - date: "2026-07"
   type: Paper
-  text: "**EviCal-RR** accepted at the MICCAI 2026 SAFER Workshop."
+  older: true
+  text: "**EviCal-RR** accepted at the **MICCAI 2026 SAFER Workshop**."
 
 - date: "2026-07"
   type: Paper
-  text: "**ViTaL-Diff** accepted at the ICML 2026 SD4H Workshop."
+  older: true
+  text: "**ViTaL-Diff** accepted at the **ICML 2026 SD4H Workshop**."
 
 - date: "2026-06"
   type: Paper
-  text: "**CALIBRA** accepted at the CVPR 2026 GRAIL-V Workshop."
+  older: true
+  text: "**CALIBRA** accepted at the **CVPR 2026 GRAIL-V Workshop**."
 
 - date: "2026-04"
   type: Demo
+  older: true
   text: "Field experiments and research demonstrations at the **NSF TRACE Testbed Workshop**, CYPRESS, UMBC. [Gallery](https://cypress.umbc.edu/testbed/trace/gallery/)"
 
 - date: "2025-08"
   type: Demo
+  older: true
   text: "Demonstrated **on-device contactless respiratory sensing on a Boston Dynamics Spot robot** at DEVCOM ARL R2C2 during the ArtIAMAS University Experimentation Event. [Event](https://artiamas.umd.edu/2137-2/)"
 
 - date: "2025"
   type: Paper
   older: true
-  text: "Published work at IEEE ICMLA 2025 (RespFormer), IEEE SmartComp 2025 (E2RespUNet), and IEEE/ACM CHASE 2025 (RRPIPS)."
+  text: "Published work at **IEEE ICMLA 2025** (RespFormer), **IEEE SmartComp 2025** (E2RespUNet), and **IEEE/ACM CHASE 2025** (RRPIPS)."
 
 - date: "2025"
   type: Paper
