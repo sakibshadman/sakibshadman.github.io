@@ -8,6 +8,14 @@
 
 - date: "2026-12"
   type: Milestone
+  text: "Serving as a reviewer for **CVPR 2027**."
+
+- date: "2026-12"
+  type: Award
+  text: "Earned the **CIRTL Associate Certification** (Center for the Integration of Research, Teaching, and Learning) after completing the UMBC Graduate School's Teaching Assistant Skills series."
+
+- date: "2026-12"
+  type: Milestone
   text: "Submitted new work on respiratory world modeling to **CVPR 2027**."
 
 - date: "2026-12"
