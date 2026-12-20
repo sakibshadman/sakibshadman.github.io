@@ -376,7 +376,9 @@
      Entries are grouped by year. To add a paper, put its <li> at the top of the
      matching year (or start a new year block above the others). -->
 
-<div class="pubyears">
+<div class="pubbox">
+<div class="pubbox__bar"><span class="pubbox__note">Newest first. Click a year to expand it.</span><button type="button" class="pubbox__toggle" id="pub-toggle" aria-expanded="false">Expand all</button></div>
+<div class="pubyears" id="pubyears">
 
 <details class="pubyear">
 <summary><span class="pubyear__label">Under Review</span><span class="pubyear__count">3 papers</span></summary>
@@ -814,5 +816,7 @@ Mohammad Mahmudur Rahman Khan, <strong>Shadman Sakib</strong>, Rezoana Bente Ari
 </ul>
 
 </details>
+
+</div>
 
 </div>
