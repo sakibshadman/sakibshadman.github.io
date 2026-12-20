@@ -120,6 +120,9 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
+  /* year groups marked pubyear--open start open (the class survives Jekyll's HTML handling) */
+  document.querySelectorAll("details.pubyear--open").forEach(function (d) { d.setAttribute("open", ""); });
+
   var summaries = document.querySelectorAll("details > summary");
 
   summaries.forEach(function (summary) {
