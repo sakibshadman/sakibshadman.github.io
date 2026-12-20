@@ -4076,3 +4076,10 @@ html[data-theme="dark"] .ask__hit { background: $d-bg; border-color: $d-border; 
 html[data-theme="dark"] .ask__tag, html[data-theme="dark"] .ask__show { color: $d-link; }
 html[data-theme="dark"] .ask .ask__more { color: $d-muted; }
 html[data-theme="dark"] .ask-flash { outline-color: #5b9cf0; }
+
+/* ROUND 20: assistant follow-up suggestions */
+.ask__sug { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.ask__sug button { border: 1px solid #c7d3e2; background: #fff; color: #2560B1; border-radius: 999px; padding: 5px 10px; font: .74rem/1.2 $sans-ui; cursor: pointer; }
+.ask__sug button:hover { background: #eef2f7; }
+html[data-theme="dark"] .ask__sug button { background: $d-surface; border-color: $d-border; color: $d-link; }
+html[data-theme="dark"] .ask__sug button:hover { background: $d-raise; }
