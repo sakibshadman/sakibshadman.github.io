@@ -258,6 +258,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var vb = svg.viewBox.baseVal, k = parseFloat(svg.getAttribute("data-k")) || 1;
     var layer = svg.querySelector(".pm-visitors");
     if (!layer) { return; }
+    svg.appendChild(layer); /* draw visitors above the place markers */
     function at(lat, lon) {
       var q = project(cfg[0], +cfg[1], +cfg[2], +cfg[3], lat, lon);
       return (q[0] >= 0 && q[0] <= vb.width && q[1] >= 0 && q[1] <= vb.height) ? q : null;
@@ -269,7 +270,7 @@ document.addEventListener("DOMContentLoaded", function () {
       c.setAttribute("class", "pm-visitor");
       c.setAttribute("cx", q[0].toFixed(1));
       c.setAttribute("cy", q[1].toFixed(1));
-      c.setAttribute("r", ((3 + Math.min(3, Math.log(d.n + 1) / Math.LN2)) * k).toFixed(1));
+      c.setAttribute("r", ((2.6 + Math.min(2.4, Math.log(d.n + 1) / Math.LN2)) * k).toFixed(1));
       var t = document.createElementNS(NS, "title");
       t.textContent = d.n + (d.n === 1 ? " visit" : " visits") + " from this area";
       c.appendChild(t);
@@ -280,7 +281,7 @@ document.addEventListener("DOMContentLoaded", function () {
       if (y) {
         var g = document.createElementNS(NS, "g");
         g.setAttribute("transform", "translate(" + y[0].toFixed(1) + " " + y[1].toFixed(1) + ")");
-        g.innerHTML = '<title>You (approximate)</title><circle class="pm-you-ring" r="' + (9 * k) + '"/><circle class="pm-you-dot" r="' + (3.2 * k) + '"/>';
+        g.innerHTML = '<title>You (approximate)</title><circle class="pm-you-ring" r="' + (9 * k) + '"/>';
         svg.appendChild(g);
       }
     }
