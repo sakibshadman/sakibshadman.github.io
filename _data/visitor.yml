@@ -1,5 +1,3 @@
 # Visitor map settings.
 # Leave api empty to hide the visitor dots (the map of places still shows).
-# After setting up the Cloudflare Worker, paste its address here, for example:
-#   api: "https://visitor-map.your-account.workers.dev"
-api: ""
+api: "https://visitor-map.sakibshadman15.workers.dev"
