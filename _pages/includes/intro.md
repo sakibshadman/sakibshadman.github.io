@@ -1,5 +1,5 @@
 <div class="avail">
-  <span class="avail__badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></span>
+  <span class="avail__badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span>
   <span class="avail__text"><strong>Open to Summer 2027 research internships</strong> in multimodal and vision-language modeling, computer vision, medical imaging, digital health, and agentic AI systems. My background fits Research Scientist, Applied Scientist, and ML Research Intern positions, and I would be glad to discuss how I can contribute to your team. <a href="mailto:ssakib1@umbc.edu?subject=Summer%202027%20Research%20Internship">Email me</a>.</span>
 </div>
 

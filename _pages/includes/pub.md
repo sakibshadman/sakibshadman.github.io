@@ -400,7 +400,7 @@ Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <stro
 
 </details>
 
-<details class="pubyear" open>
+<details class="pubyear pubyear--open" open>
 <summary><span class="pubyear__label">2027</span><span class="pubyear__count">1 paper</span></summary>
 
 <ul class="pub-list">
@@ -413,7 +413,7 @@ Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <stro
 
 </details>
 
-<details class="pubyear" open>
+<details class="pubyear pubyear--open" open>
 <summary><span class="pubyear__label">2026</span><span class="pubyear__count">15 papers</span></summary>
 
 <ul class="pub-list">

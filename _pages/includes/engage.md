@@ -1,6 +1,6 @@
 # Open to Research Collaboration
 
-<p class="engage-lede">I am always glad to hear from researchers, students, and clinical partners working on related problems, particularly in contactless physiological sensing, multimodal reasoning for healthcare, vision-language models for health, trustworthy and calibrated AI, multimodal sensor fusion, edge AI and on-device inference, computer vision and video analysis, smart health and remote monitoring, and medical imaging.</p>
+<p class="engage-lede">I am open to research collaboration and always glad to hear from researchers, students, and clinical partners working on related problems, particularly in contactless physiological sensing, multimodal reasoning for healthcare, vision-language models for health, trustworthy and calibrated AI, multimodal sensor fusion, edge AI and on-device inference, computer vision and video analysis, smart health and remote monitoring, and medical imaging.</p>
 
 # Contact
 
