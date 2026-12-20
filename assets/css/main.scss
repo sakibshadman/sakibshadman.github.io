@@ -881,7 +881,7 @@ $news-rail-from : 1200px;   // screens at least this wide get the right-hand pan
 
   #main {
     display: grid;
-    grid-template-columns: 280px minmax(0, 1120px);
+    grid-template-columns: 320px minmax(0, 1100px);
     column-gap: 3rem;
     align-items: start;
     max-width: 1680px;
@@ -3865,4 +3865,20 @@ html[data-theme="dark"] #{$d-x3} details.pubyear[open] > summary { border-color:
   #main { margin-left: auto; margin-right: auto; }
   .sidebar .upcoming-rail { margin-top: 18px; }
   .sidebar .upcoming-rail .upcoming { width: 100%; box-sizing: border-box; }
+}
+
+
+/* ROUND 16: two separate cards in a wider left column.
+   The column scrolls up with the page; the Upcoming card then stays pinned
+   under the top bar, so nothing is ever half-hidden at the top. */
+@media (min-width: 1200px) {
+  #main > .sidebar.sticky {
+    position: static !important;
+    align-self: stretch;
+  }
+  #main .sidebar .upcoming-rail {
+    position: sticky;
+    top: 76px;
+    margin-top: 18px;
+  }
 }
