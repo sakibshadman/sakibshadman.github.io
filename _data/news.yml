@@ -35,6 +35,10 @@
   text: "Invited to serve as a reviewer for the **IEEE/CVF WACV 2027 Data4VFM Workshop**."
 
 - date: "2026-10"
+  type: Paper
+  text: "A study I supervised on hallucination measurement for retrieval-augmented generation was submitted to **WWW 2027** as a long paper in the **Research Track**."
+
+- date: "2026-10"
   type: Milestone
   text: "Crossed **1,200 citations** on Google Scholar! Grateful to my collaborators, students, and mentors."
 
@@ -92,7 +96,7 @@
 
 - date: "2026-06"
   type: Service
-  text: "Invited to serve as a reviewer for the 3rd Human-inspired Computer Vision (**HCV 2026**) Workshop."
+  text: "Invited to serve as a reviewer for the 3rd Human-inspired Computer Vision (**HCV 2026**) Workshop at **ECCV 2026**.
 
 - date: "2026-04"
   type: Demo
