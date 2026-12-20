@@ -4,27 +4,8 @@
 {% include fetch_google_scholar_stats.html %}
 
 <script>
-/* Date in the sidebar */
+/* Page behaviours */
 document.addEventListener("DOMContentLoaded", function () {
-
-  var dateEl = document.getElementById("dclock-date");
-
-  function tick() {
-    if (!dateEl) { return; }
-    var now = new Date();
-
-    if (dateEl) {
-      dateEl.textContent = new Intl.DateTimeFormat("en-US", {
-        timeZone: "America/New_York",
-        month: "short",
-        day: "numeric"
-      }).format(now);
-    }
-
-  }
-
-  tick();
-  setInterval(tick, 10000);
 
   /* Back to top ---------------------------------------------------------- */
 
@@ -166,11 +147,20 @@ document.addEventListener("DOMContentLoaded", function () {
 document.addEventListener("DOMContentLoaded", function () {
   var box = document.getElementById("news-inline");
   var btn = document.getElementById("news-more");
+  var scroller = document.getElementById("news-scroll");
+  function markEnd() {
+    if (!scroller) { return; }
+    var atEnd = scroller.scrollTop + scroller.clientHeight >= scroller.scrollHeight - 4;
+    scroller.classList.toggle("is-end", atEnd);
+  }
+  if (scroller) { scroller.addEventListener("scroll", markEnd, { passive: true }); markEnd(); }
   if (!box || !btn) { return; }
   if (!box.querySelector(".news-item--more")) { btn.style.display = "none"; return; }
   btn.addEventListener("click", function () {
     var on = box.classList.toggle("is-expanded");
     btn.setAttribute("aria-expanded", on ? "true" : "false");
+    if (!on && scroller) { scroller.scrollTop = 0; }
+    markEnd();
   });
 });
 </script>
@@ -199,7 +189,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   function update() {
     var mast = document.querySelector(".masthead");
-    var line = (mast ? mast.offsetHeight : 60) + 70;
+    var line = (mast ? mast.offsetHeight : 60) + 110;
     var current = targets[0].id;
     for (var i = 0; i < targets.length; i++) {
       if (targets[i].el.getBoundingClientRect().top <= line) { current = targets[i].id; }
@@ -238,10 +228,19 @@ document.addEventListener("DOMContentLoaded", function () {
 <script>
 /* Poster / slides / paper buttons only appear once the file exists in /files */
 document.addEventListener("DOMContentLoaded", function () {
+  function exists(url) {
+    return fetch(url, { method: "HEAD" }).then(function (r) { return r.ok; }).catch(function () { return false; });
+  }
   document.querySelectorAll("a[data-optional]").forEach(function (a) {
-    fetch(a.getAttribute("href"), { method: "HEAD" }).then(function (r) {
-      if (r.ok) { a.hidden = false; }
-    }).catch(function () {});
+    var alt = a.getAttribute("data-alt");
+    exists(a.getAttribute("href")).then(function (ok) {
+      if (ok) { a.hidden = false; return; }
+      if (alt) {
+        exists(alt).then(function (ok2) {
+          if (ok2) { a.setAttribute("href", alt); a.hidden = false; }
+        });
+      }
+    });
   });
 });
 </script>

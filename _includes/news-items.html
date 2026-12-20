@@ -1,8 +1,9 @@
 {%- comment -%}
   Renders news from _data/news.yml as one timeline.
   Items with "older: true" get the class news-item--more and stay hidden until
-  the "See all news" button is clicked.
+  the "See all news" button is clicked. The list sits in a scroll box (.news-scroll).
 {%- endcomment -%}
+<div class="news-scroll" id="news-scroll">
 <ul class="news-list">
 {%- for item in site.data.news -%}
   {%- assign is_older = item.older | default: false -%}
@@ -16,3 +17,4 @@
   </li>
 {%- endfor -%}
 </ul>
+</div>
