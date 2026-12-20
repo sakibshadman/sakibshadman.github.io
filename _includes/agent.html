@@ -41,7 +41,7 @@
   };
   var SECS = [
     [/collaborat/, "Open to Research Collaboration"],
-    [/education|degree|master|bachelor|studied|graduat|gpa|dissertation|thesis|alma|where did he (study|go)|college/, "Education"],
+    [/education|degree|master|bachelor|\bstud(y|ied|ies)\b|graduat|gpa|dissertation|thesis|alma|college/, "Education"],
     [/award|honou?r|scholarship|fellowship|prize|grant/, "Honors and Awards"],
     [/teach|lectur|taught|courses?\b/, "Teaching"],
     [/experience|career|previous|worked|work history|employ/, "Research Experience"],
@@ -61,6 +61,61 @@
   function unprot(t) { return t.replace(/\u2024/g, "."); }
   function sents(t) { return (prot(t).match(/[^.!?]+(?:[.!?]+(?=\s|$)|$)/g) || [t]).map(function (x) { return clean(unprot(x)); }); }
   function firstSents(t, n) { return sents(t).slice(0, n).join(" "); }
+  var PAST = { was: 1, were: 1, led: 1, built: 1, ran: 1, won: 1, began: 1, wrote: 1, taught: 1, did: 1, got: 1, made: 1, took: 1, gave: 1, held: 1, found: 1, had: 1 };
+  var BASEV = "serve|supervise|develop|lead|work|mentor|teach|design|build|study|research|collaborate|conduct|publish|review|organize|focus|bring|aim|welcome|contribute|prepare";
+  function conj(v) {
+    var l = v.toLowerCase(); if (l === "have") return "has"; if (l === "do") return "does"; if (l === "go") return "goes"; if (l === "am") return "is";
+    if (/(s|sh|ch|x|z)$/.test(l)) return v + "es"; if (/[^aeiou]y$/.test(l)) return v.slice(0, -1) + "ies"; return v + "s";
+  }
+  function third(t) {
+    var first = /^I\s/.test(t);
+    t = prot(t);
+    t = t.replace(new RegExp("(\\bam\\b[^.!?]*?,\\s*(?:and\\s+)?)(" + BASEV + ")\\b", "g"), function (m, a, v) { return a + conj(v); });
+    t = t.replace(/\bI'm\b/g, "he is")
+      .replace(/\bI (would|will|can|could|should|may|might|must|shall)\b/g, "he $1")
+      .replace(/\bI ((?:also|actively|previously|currently|now|then|have also|have|am) ?)?([a-z]+)\b/g, function (m, adv, v) {
+        adv = (adv || "").trim();
+        if (adv === "have" || adv === "have also") return "he has" + (adv === "have also" ? " also " : " ") + v;
+        if (adv === "am") return "he is " + v;
+        var verb = (PAST[v] || /ed$/.test(v) || /^(was|were)$/.test(v)) ? v : conj(v);
+        return "he " + (adv ? adv + " " : "") + verb;
+      })
+      .replace(/\bI\b(?![-\w])/g, "he")
+      .replace(/\bam\b/g, "is")
+      .replace(/\bmyself\b/gi, "himself").replace(/\bmine\b/gi, "his")
+      .replace(/\bMy\b/g, "His").replace(/\bmy\b/g, "his").replace(/\bme\b/g, "him");
+    t = t.replace(/\s*Email him\.?\s*$/, "").replace(/(^|[.!?:]\s+)(he|his)\b/g, function (m, p, w) { return p + w.charAt(0).toUpperCase() + w.slice(1); });
+    if (first && /^He\s/.test(t)) t = "Shadman " + t.slice(3);
+    return unprot(t);
+  }
+  function brief(t, max) {
+    var ss = sents(t), out = ss[0] || t, i = 1;
+    while (ss[i] && (out + " " + ss[i]).length <= (max || 430)) { out += " " + ss[i]; i++; }
+    return out;
+  }
+  function lev(a, b) {
+    var m = a.length, n = b.length, d = [], i, j; for (i = 0; i <= m; i++) { d[i] = [i]; } for (j = 1; j <= n; j++) d[0][j] = j;
+    for (i = 1; i <= m; i++) for (j = 1; j <= n; j++) { d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1); }
+    return d[m][n];
+  }
+  var KEYS = ["publications", "publication", "papers", "internship", "internships", "contact", "education", "teaching", "awards", "supervise", "supervision", "advisor", "collaboration", "collaborate", "upcoming", "conference", "research", "experience", "reviewer", "scholarship", "fellowship", "certification", "workshops", "journals", "university", "citations", "projects", "study", "studied", "degree", "masters", "bachelor", "graduate", "thesis", "dissertation", "reviewing", "talks", "presentation", "email"];
+  function autocorrect(text) {
+    return text.replace(/[A-Za-z]{6,}/g, function (w) {
+      var l = w.toLowerCase(), max = l.length >= 8 ? 2 : 1, best = null, bd = max + 1;
+      if (KEYS.indexOf(l) > -1) return w;
+      KEYS.forEach(function (k) { if (Math.abs(k.length - l.length) > max) return; var d = lev(l, k); if (d < bd) { bd = d; best = k; } });
+      return best || w;
+    });
+  }
+  function qtoks(text) {
+    var t = toks(text); if (!units || !units.df) return t; var vocab = Object.keys(units.df);
+    return t.map(function (w) {
+      if (units.df[w] || SYN[w] || w.length < 5 || /\d/.test(w)) return w;
+      var max = w.length >= 8 ? 2 : 1, best = w, bd = max + 1, bf = 0;
+      vocab.forEach(function (v) { if (Math.abs(v.length - w.length) > max) return; var d = lev(w, v); if (d <= max && (d < bd || (d === bd && units.df[v] > bf))) { bd = d; best = v; bf = units.df[v]; } });
+      return best;
+    });
+  }
   function linksOf(el) {
     var out = [];
     el.querySelectorAll("a[href]").forEach(function (a) {
@@ -136,7 +191,7 @@
     return s;
   }
   function search(qtext, n, boostSec) {
-    var own = toks(qtext), q = expand(own); if (!q.length) return { res: [], cover: 0 };
+    var own = qtoks(qtext), q = expand(own); if (!q.length) return { res: [], cover: 0 };
     var seen = {}, res = units.map(function (u) { return { u: u, s: score(u, q, boostSec), q: q }; })
       .filter(function (x) { return x.s > 0; }).sort(function (a, b) { return b.s - a.s; })
       .filter(function (x) { var k = x.u.text.slice(0, 60); if (seen[k]) return false; seen[k] = 1; return true; }).slice(0, n);
@@ -154,6 +209,8 @@
   /* ---------- answers ---------- */
   function byKind(k) { return units.filter(function (u) { return u.kind === k; }); }
   function starts(p) { return units.filter(function (u) { return u.text.indexOf(p) === 0; })[0]; }
+  var last = null, asked = {};
+  function pack(all, n, extra) { var a = { lead: "", hits: all.slice(0, n), rest: all.slice(n) }; for (var k in extra) a[k] = extra[k]; return a; }
   function hit(u, text) { return { u: u, text: text || snippet(u, []) }; }
   function emailOf() {
     var a = document.querySelector('a[href^="mailto:"]'); if (a) return a.getAttribute("href").replace(/^mailto:/, "").split("?")[0];
@@ -170,18 +227,23 @@
     }
     var sn = toks(name), q = expand(toks(rankText || "").filter(function (w) { return sn.indexOf(w) < 0; })), pos = [], rest = [];
     us.forEach(function (u) { (q.length && score(u, q, "") > 0 ? pos : rest).push(u); });
-    var ordered = pos.sort(function (a, b) { return score(b, q, "") - score(a, q, ""); }).concat(rest);
-    return { lead: "", hits: ordered.slice(0, n).map(function (u) { return hit(u, snippet(u, q, u.kind === "row" ? 700 : 400)); }), moreSec: us.length > n ? name : "" };
+    function lab(u) { var l = toks(u.text.split(":")[0]); return q.some(function (w) { return l.indexOf(w) > -1; }) ? 1.5 : 0; }
+    var ordered = pos.sort(function (a, b) { return (score(b, q, "") + lab(b)) - (score(a, q, "") + lab(a)); }).concat(rest);
+    return pack(ordered.map(function (u) { return hit(u, snippet(u, q, u.kind === "row" ? 700 : 400)); }), n, { moreSec: us.length > n ? name : "" });
   }
   function answer(text) {
-    build();
-    var l = text.toLowerCase(), own = toks(text);
+    build(); text = autocorrect(text);
+    var l = text.toLowerCase(), own = qtoks(text);
+    if (/^\s*(more|tell me more|go on|continue|what else|anything else|others?|next|show more)\b/.test(l) && own.length < 3) {
+      if (last && last.rest && last.rest.length) return pack(last.rest, 4, { lead: "More:", moreSec: last.moreSec || "" });
+      return { lead: "That is everything I have on that. You can try one of the suggestions below.", hits: [] };
+    }
     if (/^\s*(hi|hello|hey|good (morning|afternoon|evening)|thanks|thank you)\b/.test(l) && own.length < 2)
       return { lead: /thank/.test(l) ? "You are welcome! Ask me anything else about Shadman's work." : "Hi! I can answer questions about Shadman's research, papers, news, travel and collaboration, using the text of this page.", hits: [] };
     if (/intern|hiring|hire|\bjob|position|opportunit|open to work|available/.test(l)) {
-      var a = byKind("avail")[0]; if (a) return { lead: "Yes, from his homepage:", hits: [{ u: a, text: a.text, notag: true }], email: true };
+      var a = byKind("avail")[0]; if (a) return { lead: "Yes! From his homepage:", hits: [{ u: a, text: a.text, notag: true }], email: true };
     }
-    if (/contact|e-?mail|reach (him|out)|get in touch|linkedin|github|scholar|orcid|hugging ?face/.test(l)) {
+    if (/contact|e-?mail|reach (him|out)|get in touch|linkedin|github|\\bscholar\\b|orcid|hugging ?face/.test(l)) {
       var em = emailOf(), ls = [], seen = {};
       document.querySelectorAll("a[href]").forEach(function (a) {
         var m = a.href.match(/scholar\.google|linkedin\.com\/in|orcid\.org|github\.com\/sakibshadman|huggingface\.co\/shadman/); if (!m) return;
@@ -191,35 +253,35 @@
       return { lead: em ? "You can email Shadman at " + em + ", or find him here:" : "You can find Shadman here:", hits: [], links: ls, mail: true };
     }
     if (/upcoming|next (conference|talk|event|trip)|travel|conference|presentation|\btalks?\b|presenting/.test(l) && !/review/.test(l)) {
-      var up = byKind("upcoming"); if (up.length) return { lead: "His recent and upcoming presentations:", hits: up.slice(0, 4).map(function (u) { return hit(u, (u.next ? "Next up, " : "") + u.text); }) };
+      var up = byKind("upcoming"); if (up.length) return pack(up.map(function (u) { return hit(u, (u.next ? "Next up, " : "") + u.text); }), 4, { lead: "His recent and upcoming presentations:" });
     }
     if (/\b(news|latest|recent|updates?|lately)\b/.test(l)) {
-      var nw = units.filter(function (u) { return u.kind === "news"; }).slice(0, 4);
-      if (nw.length) return { lead: "The latest news from the page:", hits: nw.map(function (u) { return hit(u, u.text); }), moreSec: "News" };
+      var nw = units.filter(function (u) { return u.kind === "news"; });
+      if (nw.length) return pack(nw.map(function (u) { return hit(u, u.text); }), 4, { lead: "The latest news from the page:", moreSec: "News" });
     }
     if (/advis|who (does|is) he work (with|under)|supervisor/.test(l) && !/student/.test(l)) {
       var ad = units.filter(function (u) { return /advised by/i.test(u.text); })[0];
       if (ad) { var sn = sents(ad.text).filter(function (x) { return /advised by/i.test(x); })[0]; return { lead: "", hits: [hit(ad, sn)] }; }
     }
     if (/^(who (is|are)|introduce|tell me about (him|shadman)|about (him|shadman))/.test(l.trim())) {
-      var i1 = starts("I am a Ph.D."); if (i1) return { lead: "", hits: [hit(i1, firstSents(i1.text, 2))] };
+      var i1 = starts("I am a Ph.D."); if (i1) return { lead: "", hits: [hit(i1, brief(i1.text, 360))] };
     }
     if (/research (about|interest|focus|area|topic)|what (does|do) he (do|research|study|work on)|work on|researches|his research/.test(l) && own.length < 5) {
       var r1 = starts("My research"), r2 = starts("I am a Ph.D."), arr = [];
-      if (r2) arr.push(hit(r2, firstSents(r2.text, 2))); if (r1) arr.push(hit(r1, firstSents(r1.text, 2)));
-      if (arr.length) return { lead: "", hits: arr };
+      if (r2) arr.push(hit(r2, brief(r2.text, 260))); if (r1) arr.push(hit(r1, brief(r1.text, 330)));
+      if (arr.length) return { lead: "Shadman's research, in brief:", hits: arr, rest: [] };
     }
     var boostSec = "", secWords = "";
     for (var i = 0; i < SECS.length; i++) { var m = l.match(SECS[i][0]); if (m) { boostSec = SECS[i][1]; secWords = m[0]; break; } }
     var rest = toks(text.replace(new RegExp(secWords ? secWords.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") : "$^", "i"), " ").replace(/publications?|papers?|featured|list|experience|has|have/gi, " "));
-    if (boostSec && rest.length <= 1) { var sa = sectionAnswer(boostSec, boostSec === "Honors and Awards" ? 6 : 4, (rest.length ? rest.join(" ") : secWords)); if (sa) return sa; }
+    if (boostSec && rest.length <= 1) { var sa = sectionAnswer(boostSec, boostSec === "Honors and Awards" ? 6 : 4, (rest.length ? rest.join(" ") : (/^(experience|career|previous|worked|work history|employ\w*|education|degree|teach\w*|lectur\w*|taught|review|service|award|honou?r|study|studied|studies|graduat\w*)$/i.test(secWords) ? "" : secWords))); if (sa) return sa; }
     if (/publication|paper|publish/.test(l) && !rest.length) {
-      var pp = byKind("paper"); if (pp.length) return { lead: "Featured papers:", hits: pp.slice(0, 5).map(function (u) { return hit(u, firstSents(u.text.replace(/\.\s+/g, ". "), 99).split(". ").slice(0, 3).join(". ").replace(/\.?$/, ".")); }), moreSec: "Publications" };
+      var pp = byKind("paper"); if (pp.length) return pack(pp.map(function (u) { return hit(u, u.text.split(". ").slice(0, 3).join(". ").replace(/\.?$/, ".")); }), 4, { lead: "Featured papers:", moreSec: "Publications" });
     }
-    var r = search(text, 3, boostSec), res = r.res;
+    var r = search(text, 9, boostSec), res = r.res;
     if (!res.length || res[0].s < 1.4 || r.cover < 0.34) return { lead: "I could not find that on this page. You can ask about his research, papers, news, upcoming talks, education, teaching, reviewing or collaboration" + (emailOf() ? ", or email " + emailOf() + "." : "."), hits: [] };
     var top = res[0].s;
-    return { lead: "From the page:", hits: res.filter(function (x) { return x.s > top * 0.55; }).map(function (x) { return hit(x.u, snippet(x.u, x.q)); }) };
+    return pack(res.filter(function (x) { return x.s > top * 0.4; }).map(function (x) { return hit(x.u, snippet(x.u, x.q)); }), 3, { lead: "From the page:" });
   }
 
   /* ---------- UI ---------- */
@@ -233,8 +295,8 @@
   function renderAnswer(box, a) {
     if (a.lead) box.appendChild(node("p", "", a.lead));
     a.hits.forEach(function (h) {
-      var d = node("div", "ask__hit"); if (!h.notag && h.u.kind !== "about") d.appendChild(node("span", "ask__tag", h.u.sec));
-      d.appendChild(node("p", "", h.text));
+      var d = node("div", "ask__hit"); if (!h.notag && h.u.kind !== "about") d.appendChild(node("span", "ask__tag", h.u.sec === "Introduction" ? "About Shadman" : h.u.sec));
+      d.appendChild(node("p", "", third(h.text)));
       var row = node("div", "ask__links");
       if (!h.nolinks) h.u.links.forEach(function (l) { row.appendChild(mklink(l)); });
       if (h.u.el && h.u.el.offsetParent !== null && h.u.kind !== "about" && !h.nolinks) { var b = node("button", "ask__show", "Show on page"); b.type = "button"; b.addEventListener("click", function () { show(h.u.el); }); row.appendChild(b); }
@@ -247,13 +309,22 @@
     if (a.moreSec && heads[a.moreSec]) { var mb = node("button", "ask__show", "More in " + a.moreSec); mb.type = "button"; mb.addEventListener("click", function () { show(heads[a.moreSec]); }); extra.appendChild(mb); }
     if (extra.children.length) box.appendChild(extra);
   }
+  var POOL = ["Is he open to internships?", "What are his upcoming talks?", "Show his featured papers", "What awards has he won?", "Where did he study?", "How can I contact him?", "What is his latest news?", "Which workshops did he review for?", "What is his research about?", "Who is his advisor?"];
+  function suggest(box, a) {
+    var old = log.querySelector(".ask__sug"); if (old) old.remove();
+    var list = [], extra = (a && a.rest && a.rest.length) ? ["Tell me more"] : [];
+    POOL.forEach(function (p) { if (!asked[p.toLowerCase()] && list.length < 3 - extra.length) list.push(p); });
+    list = extra.concat(list); if (!list.length) return;
+    var row = node("div", "ask__sug"); list.forEach(function (t) { var b = node("button", "", t); b.type = "button"; b.addEventListener("click", function () { ask(t); }); row.appendChild(b); });
+    box.appendChild(row);
+  }
   function ask(q) {
     q = clean(q); if (!q) return;
-    chips.hidden = true; input.value = ""; msg("user").textContent = q;
+    chips.hidden = true; input.value = ""; msg("user").textContent = q; asked[q.toLowerCase()] = 1;
     var b = msg("bot"); var dots = node("p", "ask__dots"); dots.innerHTML = "<span></span><span></span><span></span>"; b.appendChild(dots);
     log.scrollTop = log.scrollHeight;
     setTimeout(function () {
-      b.innerHTML = ""; try { renderAnswer(b, answer(q)); } catch (e) { b.appendChild(node("p", "", "Sorry, something went wrong. Please try another question.")); }
+      b.innerHTML = ""; try { var a = answer(q); if (a.hits.length || a.rest) last = a; renderAnswer(b, a); suggest(b, a); } catch (e) { b.appendChild(node("p", "", "Sorry, something went wrong. Please try another question.")); }
       log.scrollTop = log.scrollHeight;
     }, 250);
   }
