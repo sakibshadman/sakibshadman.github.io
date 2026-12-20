@@ -805,7 +805,7 @@ details > ol {
    appears with $news-rail-from.
    ========================================================================== */
 
-$news-rail-from : 1440px;   // screens at least this wide get the right-hand panel
+$news-rail-from : 1200px;   // screens at least this wide get the right-hand panel
 
 /* Shared item style (panel and inline) */
 .news-list { margin: 0; padding: 0; list-style: none; }
@@ -881,7 +881,7 @@ $news-rail-from : 1440px;   // screens at least this wide get the right-hand pan
 
   #main {
     display: grid;
-    grid-template-columns: 230px minmax(0, 1fr) 300px;
+    grid-template-columns: 280px minmax(0, 1120px);
     column-gap: 3rem;
     align-items: start;
     max-width: 1680px;
@@ -1769,7 +1769,7 @@ $upcoming-light  : #dbeafe;
 
 .upcoming-rail { display: none; }
 
-@media (min-width: 1440px) {
+@media (min-width: 1200px) {
   .upcoming-inline { display: none; }
 
   .upcoming-rail {
@@ -3857,3 +3857,12 @@ html[data-theme="dark"] #{$d-x3} .pubbox details.pubyear > summary { background:
 html[data-theme="dark"] #{$d-x3} .course__code { background: rgba(91,156,240,.16) !important; color: $d-link !important; }
 html[data-theme="dark"] #{$d-x3} details.pubyear > summary,
 html[data-theme="dark"] #{$d-x3} details.pubyear[open] > summary { border-color: $d-border !important; border-bottom-color: $d-border !important; }
+
+
+/* ROUND 15: Upcoming now sits in the left column under the profile card */
+.news-rail { display: none !important; }
+@media (min-width: 1200px) {
+  #main { margin-left: auto; margin-right: auto; }
+  .sidebar .upcoming-rail { margin-top: 18px; }
+  .sidebar .upcoming-rail .upcoming { width: 100%; box-sizing: border-box; }
+}
