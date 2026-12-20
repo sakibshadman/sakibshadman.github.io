@@ -30,8 +30,8 @@
 
 <div class="pbtns">
 <a class="pdf-btn" href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Project Page</a>
-<a class="pdf-btn" href="#" target="_blank" rel="noopener" data-todo hidden><i class="fas fa-database"></i> Dataset</a>
-<a class="pdf-btn" href="/files/papers/pixels-to-phase.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="https://huggingface.co/datasets/shadman-sakib/MPSC-RespView" target="_blank" rel="noopener"><i class="fas fa-database"></i> Dataset</a>
+<a class="pdf-btn" href="/files/papers/pixels-to-phase.pdf" data-alt="/files/papers/pixels-to-phas.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
 <a class="pdf-btn" href="/files/posters/pixels-to-phase.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
 </div>
 </div>
@@ -359,7 +359,7 @@
 </div>
 
 
-<h1 id="publications">Selected Publications <a class="scholar-link" href="https://scholar.google.com/citations?user=RlxTPrkAAAAJ"><i class="fas fa-graduation-cap"></i> Google Scholar</a></h1>
+<h1 id="publications">Publications <a class="scholar-link" href="https://scholar.google.com/citations?user=RlxTPrkAAAAJ"><i class="fas fa-graduation-cap"></i> Google Scholar</a></h1>
 
 <!-- Citation metrics are entered by hand. Refresh them from Google Scholar
      every few months and update the "as of" month alongside the numbers. -->
@@ -400,7 +400,7 @@ Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <stro
 
 </details>
 
-<details class="pubyear">
+<details class="pubyear" open>
 <summary><span class="pubyear__label">2027</span><span class="pubyear__count">1 paper</span></summary>
 
 <ul class="pub-list">
@@ -413,7 +413,7 @@ Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <stro
 
 </details>
 
-<details class="pubyear">
+<details class="pubyear" open>
 <summary><span class="pubyear__label">2026</span><span class="pubyear__count">15 papers</span></summary>
 
 <ul class="pub-list">

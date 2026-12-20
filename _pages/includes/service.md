@@ -4,7 +4,7 @@
 
   <div class="svc__row">
     <div class="svc__label">Journal Reviewer</div>
-    <div class="svc__body"><em>Applied Soft Computing</em> · <em>Array</em> · <em>Biomedical Signal Processing and Control</em> · <em>Computational Biology and Chemistry</em> · <em>Computers in Biology and Medicine</em> · <em>Data in Brief</em> · <em>Frontiers in Computer Science</em> · <em>Healthcare Analytics</em> · <em>Informatics in Medicine Unlocked</em> · <em>Intelligence-Based Medicine</em> · <em>Medical Engineering &amp; Physics</em> · <em>Multimedia Tools and Applications</em></div>
+    <div class="svc__body"><span class="nw">Applied Soft Computing</span> · <span class="nw">Array</span> · <span class="nw">Biomedical Signal Processing and Control</span> · <span class="nw">Computational Biology and Chemistry</span> · <span class="nw">Computers in Biology and Medicine</span> · <span class="nw">Data in Brief</span> · <span class="nw">Frontiers in Computer Science</span> · <span class="nw">Healthcare Analytics</span> · <span class="nw">Informatics in Medicine Unlocked</span> · <span class="nw">Intelligence-Based Medicine</span> · <span class="nw">Medical Engineering &amp; Physics</span> · <span class="nw">Multimedia Tools and Applications</span></div>
   </div>
 
   <div class="svc__row">
