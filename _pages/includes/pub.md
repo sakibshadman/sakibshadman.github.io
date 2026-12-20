@@ -28,7 +28,12 @@
 
 <span class="pdesc">A reliability-gated latent state-space model that estimates respiratory phase from video and flags its own low-confidence predictions.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://sakibshadman.github.io/pixels-to-phase/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> Project Page</a>
+<a class="pdf-btn" href="#" target="_blank" rel="noopener" data-todo hidden><i class="fas fa-database"></i> Dataset</a>
+<a class="pdf-btn" href="/files/papers/pixels-to-phase.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/pixels-to-phase.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -48,7 +53,10 @@
 
 <span class="pdesc">An agent that actively decides which physiological evidence to acquire before committing to an answer.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/measure-what-matters.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -68,7 +76,10 @@
 
 <span class="pdesc">A benchmark exposing where vision-language models fail at quantitative temporal reasoning over physiological video.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1QVT9kdUWBEAnXftCWekVjMSfdgzAL9dI/view" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/can-vlms-keep-time.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -88,7 +99,10 @@
 
 <span class="pdesc">Counterfactual tests that check whether a health agent's decision actually follows the evidence it was given.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_R9zvNgJY-CpGD4OrJHa_sM9w1-LJZDa/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/counterfactual-auditing.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -108,7 +122,11 @@
 
 <span class="pdesc">Evidence-calibrated reasoning that aligns a model's confidence with the quality of the physiological signal.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_P-2eoTz9MTqR7LD4BKQ_IjTuAri1R4m/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/evical-rr.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+<a class="pdf-btn" href="/files/posters/evical-rr.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -128,7 +146,10 @@
 
 <span class="pdesc">Separates perception from reasoning, pairing vision-language and small language models for contactless respiratory rate.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1oF4TUfFocZsIw6tBQSWbLIsMjxOxfgXX/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/decoupling-perception-reasoning.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -148,7 +169,10 @@
 
 <span class="pdesc">A calibration-aware multi-agent verification loop for trustworthy contactless physiological monitoring.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://openaccess.thecvf.com/CVPR2026_workshops/GRAIL-V" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/calibra.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -168,7 +192,10 @@
 
 <span class="pdesc">Reliability-guided token selection that keeps only the informative video regions for vital-sign estimation.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1_wHP_3e1s5KN2ztvJkb66XsY8whUs0L6/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/reliability-guided-tokens.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -188,7 +215,10 @@
 
 <span class="pdesc">A video-token latent diffusion model that reconstructs respiratory waveforms with uncertainty-aware inference.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1CyoQrBMLuhcM0W3E8yvdeQWxWzC29GCk/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/posters/vital-diff.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-image"></i> Poster</a>
+</div>
 </div>
 </div>
 
@@ -208,7 +238,10 @@
 
 <span class="pdesc">A motion-guided temporal-frequency transformer that fuses multimodal cues for contactless respiration.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/respformer.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -228,7 +261,10 @@
 
 <span class="pdesc">An attention-enhanced U-Net that reconstructs the respiratory signal and predicts rate end-to-end on edge hardware.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://drive.google.com/file/d/1Uj1cqX2En70U0-jYV-REJU3qre2rQDnV/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/e2respunet.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -248,7 +284,10 @@
 
 <span class="pdesc">A 1,200-case benchmark testing whether LLM agents respect therapeutic boundaries in cross-system drug substitution.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://ojs.aaai.org/index.php/AAAI-SS/article/view/43554" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/therapeutic-boundaries.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -267,6 +306,10 @@
 <span class="pauth">Iftekhar Ahmed, Aftar Ahmad Sami, Shakib Absar, **Shadman Sakib**, et al.</span>
 
 <span class="pdesc">Spatially-aware differentiable graph pruning that preserves vascular topology in artery-vein segmentation.</span>
+<div class="pbtns">
+<a class="pdf-btn" href="/files/papers/retinal-av-bmvc.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/retinal-av-bmvc.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -286,7 +329,10 @@
 
 <span class="pdesc">Topology-aware feature fusion via latent graph reasoning for more connected retinal vessel segmentation.</span>
 
+<div class="pbtns">
 <a class="pdf-btn" href="https://arxiv.org/abs/2601.19136" target="_blank" rel="noopener"><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/tffm.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -305,6 +351,10 @@
 <span class="pauth">Shakib Absar, Iftekhar Ahmed, **Shadman Sakib**, et al.</span>
 
 <span class="pdesc">A multi-strategy optimization pipeline benchmarking U-Net variants for panoramic dental radiograph segmentation.</span>
+<div class="pbtns">
+<a class="pdf-btn" href="/files/papers/dental-opg.pdf" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-pdf"></i> PDF</a>
+<a class="pdf-btn" href="/files/slides/dental-opg.pptx" target="_blank" rel="noopener" data-optional hidden><i class="fas fa-file-powerpoint"></i> PPT</a>
+</div>
 </div>
 </div>
 
@@ -322,37 +372,36 @@
 
 <!-- Each entry starts with <span class="pub-tag TYPE">LABEL</span>, where TYPE is
      journal, conference, workshop, review or preprint. The colour for each type
-     is set once in assets/css/main.scss under PUBLICATION TAGS. -->
+     is set once in assets/css/main.scss under PUBLICATION TAGS.
+     Entries are grouped by year. To add a paper, put its <li> at the top of the
+     matching year (or start a new year block above the others). -->
 
-### Journal Articles
+<div class="pubyears">
+
+<details class="pubyear">
+<summary><span class="pubyear__label">Under Review</span><span class="pubyear__count">3 papers</span></summary>
 
 <ul class="pub-list">
-<li><span class="pub-tag journal">WIREs 2025</span>
-<a href="https://doi.org/10.1002/widm.70039"><strong>A State-Of-The-Art Survey of Remote Photoplethysmography for Contactless Health Parameters Sensing</strong></a><br>
-<strong>Shadman Sakib</strong>, Zahid Hasan, Nirmalya Roy<br>
-<em>WIREs Data Mining and Knowledge Discovery, Volume 15, Issue 3, 2025</em>
+<li><span class="pub-tag review">UNDER REVIEW</span>
+<strong>PhyResp: Robust Contactless Respiratory Sensing with Physics-Constrained Predictive State Modeling</strong><br>
+<strong>Shadman Sakib</strong>, Nirmalya Roy
 </li>
 
-<li><span class="pub-tag journal">WIREs 2025</span>
-<a href="https://doi.org/10.1002/widm.70036"><strong>A Survey on Efficient Vision–Language Models</strong></a><br>
-Gaurav Shinde, Anuradha Ravi, Emon Dey, <strong>Shadman Sakib</strong>, Milind Rampure, Nirmalya Roy<br>
-<em>WIREs Data Mining and Knowledge Discovery, 2025</em> · <a href="https://arxiv.org/abs/2504.09724">arXiv</a> · <a href="https://github.com/MPSC-UMBC/Efficient-Vision-Language-Models-A-Survey">GitHub</a>
+<li><span class="pub-tag review">UNDER REVIEW</span>
+<strong>SAGE-RR: Selective Auditing with Grounded Evidence for Robust Contactless Respiratory Rate Estimation</strong><br>
+<strong>Shadman Sakib</strong>, Nirmalya Roy
 </li>
 
-<li><span class="pub-tag journal">IEEE Access 2024</span>
-<a href="https://ieeexplore.ieee.org/document/10772229/"><strong>Multi-Model Attentional Fusion Ensemble for Accurate Skin Cancer Classification</strong></a><br>
-Iftekhar Ahmed, Biggo Bushon Routh, Md. Saidur Rahman Kohinoor, <strong>Shadman Sakib</strong>, Md. Mahfuzur Rahman, Farag Azzedin<br>
-<em>IEEE Access, Volume 12, pp. 181009–181024, 2024</em>
-</li>
-
-<li><span class="pub-tag journal">IEEE TCSS 2023</span>
-<a href="https://ieeexplore.ieee.org/document/10108975/"><strong>Depression Detection From Social Networks Data Based on Machine Learning and Deep Learning Techniques: An Interrogative Survey</strong></a><br>
-Khan Md Hasib, Md Rafiqul Islam, <strong>Shadman Sakib</strong>, Md Ali Akbar, Mohammad Shafiul Alam, Imran Razzak<br>
-<em>IEEE Transactions on Computational Social Systems, Volume 10, Issue 4, pp. 1568–1586, 2023</em>
+<li><span class="pub-tag review">UNDER REVIEW</span>
+<strong>Vision-Language Models in Healthcare: A Comprehensive Review from Data to Diagnosis</strong><br>
+Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <strong>Shadman Sakib</strong>, Md Rafiqul Islam, Sami Azam, Nirmalya Roy
 </li>
 </ul>
 
-### Conference and Workshop Papers
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2027</span><span class="pubyear__count">1 paper</span></summary>
 
 <ul class="pub-list">
 <li><span class="pub-tag conference">WACV 2027</span>
@@ -360,7 +409,14 @@ Khan Md Hasib, Md Rafiqul Islam, <strong>Shadman Sakib</strong>, Md Ali Akbar, M
 <strong>Shadman Sakib</strong>, Nirmalya Roy<br>
 <em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV 2027), Buena Vista, Florida</em>
 </li>
+</ul>
 
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2026</span><span class="pubyear__count">15 papers</span></summary>
+
+<ul class="pub-list">
 <li><span class="pub-tag workshop">NeurIPS 2026</span>
 <a href="https://drive.google.com/file/d/1B4r10UoS3IYqClQ0eTsBuIxxql9tt090/view"><strong>Measure What Matters: Active Evidence Acquisition for Reliable Physiological Reasoning</strong></a><br>
 <strong>Shadman Sakib</strong>, Nirmalya Roy<br>
@@ -428,6 +484,49 @@ Milind Rampure*, <strong>Shadman Sakib</strong>*, Haley Patel, Zahid Hasan, Nirm
 <em>CVPR 2026 Workshop on Grounded Retrieval and Agentic Intelligence for Vision-Language (GRAIL-V)</em>
 </li>
 
+<li><span class="pub-tag workshop">BMVC 2026</span>
+<strong>Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning</strong><br>
+Iftekhar Ahmed, Aftar Ahmad Sami, Shakib Absar, <strong>Shadman Sakib</strong>, Rashedur Rahman, Siam Tahsin Bhuiyan, Ashraful Islam, Saadia Binte Alam<br>
+<em>BMVC 2026 BD-MedVis Workshop, Lancaster, UK</em>
+</li>
+
+<li><span class="pub-tag conference">WoWMoM 2026</span>
+<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=RlxTPrkAAAAJ&amp;citation_for_view=RlxTPrkAAAAJ:geHnlv5EZngC"><strong>CAViAR: Quality-Aware Vision-and-Radio Fusion for Relative Range Estimation Among Collaborative Autonomous Agents</strong></a><br>
+Gaurav Shinde, Anuradha Ravi, Jared Lewis, Andre Harrison, Henry Gardiner, Mohammad Saeid Anwar, <strong>Shadman Sakib</strong>, Jade Freeman, Nirmalya Roy<br>
+<em>27th IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2026)</em>
+</li>
+
+<li><span class="pub-tag workshop">ICML 2026</span>
+<a href="https://openreview.net/forum?id=Ax5nIzhpt5"><strong>Reliable Dental Radiograph Diagnosis via Calibrated Hybrid Representation Learning</strong></a><br>
+Sayem Ahmed Shayeed, Md. Jalal Uddin Chowdhury, <strong>Shadman Sakib</strong><br>
+<em>ICML 2026 Workshop (MusIML)</em>
+</li>
+
+<li><span class="pub-tag workshop">WACV 2026</span>
+<a href="https://arxiv.org/abs/2601.19136"><strong>TFFM: Topology-Aware Feature Fusion Module via Latent Graph Reasoning for Retinal Vessel Segmentation</strong></a><br>
+Iftekhar Ahmed, Shakib Absar, Aftar Ahmad Sami, <strong>Shadman Sakib</strong>, Debojyoti Biswas, Seraj Al Mahmud Mostafa<br>
+<em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops, 2026</em>
+</li>
+</ul>
+
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2025</span><span class="pubyear__count">7 papers</span></summary>
+
+<ul class="pub-list">
+<li><span class="pub-tag journal">WIREs 2025</span>
+<a href="https://doi.org/10.1002/widm.70039"><strong>A State-Of-The-Art Survey of Remote Photoplethysmography for Contactless Health Parameters Sensing</strong></a><br>
+<strong>Shadman Sakib</strong>, Zahid Hasan, Nirmalya Roy<br>
+<em>WIREs Data Mining and Knowledge Discovery, Volume 15, Issue 3, 2025</em>
+</li>
+
+<li><span class="pub-tag journal">WIREs 2025</span>
+<a href="https://doi.org/10.1002/widm.70036"><strong>A Survey on Efficient Vision–Language Models</strong></a><br>
+Gaurav Shinde, Anuradha Ravi, Emon Dey, <strong>Shadman Sakib</strong>, Milind Rampure, Nirmalya Roy<br>
+<em>WIREs Data Mining and Knowledge Discovery, 2025</em> · <a href="https://arxiv.org/abs/2504.09724">arXiv</a> · <a href="https://github.com/MPSC-UMBC/Efficient-Vision-Language-Models-A-Survey">GitHub</a>
+</li>
+
 <li><span class="pub-tag conference">ICMLA 2025</span>
 <a href="https://drive.google.com/file/d/1bMdFk0pYLXdmMfyMulAUOtvW7Fl1rwci/view?usp=sharing"><strong>RespFormer: A Motion-Guided Temporal-Frequency Multimodal Fusion Transformer for Contactless Respiratory Monitoring</strong></a><br>
 <strong>Shadman Sakib</strong>, Gaurav Shinde, Snehalraj Chugh, Mohammad Saeid Anwar, Nirmalya Roy<br>
@@ -452,72 +551,23 @@ Zahid Hasan, Masud Ahmed, <strong>Shadman Sakib</strong>, Snehalraj Chugh, Md Az
 <em>IEEE 4th International Conference on Computing and Machine Intelligence (ICMI 2025)</em>
 </li>
 
-<li><span class="pub-tag conference">IEMCON 2021</span>
-<a href="https://doi.org/10.1109/IEMCON53756.2021.9623080"><strong>A Data-Driven Hybrid Optimization Based Deep Network Model for Short-Term Residential Load Forecasting</strong></a><br>
-<strong>Shadman Sakib</strong>, Khan Md Hasib, Ihtyaz Kader Tasawar, Abyaz Kader Tanzeem, Md Fahim Arefin, Saharul Islam, Mohammad Shafiul Alam<br>
-<em>12th IEEE Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON 2021), Vancouver, Canada</em><br>
-<span class="pub-award">Best Paper Award, Signal Processing Track</span>
-</li>
-
-<li><span class="pub-tag conference">R10 HTC 2021</span>
-<a href="https://doi.org/10.1109/R10-HTC53172.2021.9641737"><strong>Performance Analysis of Machine Learning Approaches in Diabetes Prediction</strong></a><br>
-<strong>Shadman Sakib</strong>, Nowrin Yasmin, Ihtyaz Kader Tasawar, Anas Aziz, Md. Abu Bakr Siddique, Mohammad Mahmudur Rahman Khan<br>
-<em>IEEE 9th Region 10 Humanitarian Technology Conference (R10-HTC 2021), Bangalore, India</em><br>
-<span class="pub-award">Best Paper Award, Biomedical Engineering Track</span>
-</li>
-</ul>
-
-### Under Review
-
-<ul class="pub-list">
-<li><span class="pub-tag review">UNDER REVIEW</span>
-<strong>PhyResp: Robust Contactless Respiratory Sensing with Physics-Constrained Predictive State Modeling</strong><br>
-<strong>Shadman Sakib</strong>, Nirmalya Roy
-</li>
-
-<li><span class="pub-tag review">UNDER REVIEW</span>
-<strong>SAGE-RR: Selective Auditing with Grounded Evidence for Robust Contactless Respiratory Rate Estimation</strong><br>
-<strong>Shadman Sakib</strong>, Nirmalya Roy
-</li>
-
-<li><span class="pub-tag review">UNDER REVIEW</span>
-<strong>Vision-Language Models in Healthcare: A Comprehensive Review from Data to Diagnosis</strong><br>
-Aftar Ahmad Sami, Md. Jalal Uddin Chowdhury, Shakib Absar, Iftekhar Ahmed, <strong>Shadman Sakib</strong>, Md Rafiqul Islam, Sami Azam, Nirmalya Roy
-</li>
-</ul>
-
-<details>
-<summary><strong>More Publications</strong></summary>
-
-<ul class="pub-list">
-<li><span class="pub-tag workshop">BMVC 2026</span>
-<strong>Topology-Reliable Retinal Artery–Vein Segmentation via Spatially-Aware Differentiable Graph Pruning</strong><br>
-Iftekhar Ahmed, Aftar Ahmad Sami, Shakib Absar, <strong>Shadman Sakib</strong>, Rashedur Rahman, Siam Tahsin Bhuiyan, Ashraful Islam, Saadia Binte Alam<br>
-<em>BMVC 2026 BD-MedVis Workshop, Lancaster, UK (Oral)</em>
-</li>
-
-<li><span class="pub-tag conference">WoWMoM 2026</span>
-<a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=RlxTPrkAAAAJ&amp;citation_for_view=RlxTPrkAAAAJ:geHnlv5EZngC"><strong>CAViAR: Quality-Aware Vision-and-Radio Fusion for Relative Range Estimation Among Collaborative Autonomous Agents</strong></a><br>
-Gaurav Shinde, Anuradha Ravi, Jared Lewis, Andre Harrison, Henry Gardiner, Mohammad Saeid Anwar, <strong>Shadman Sakib</strong>, Jade Freeman, Nirmalya Roy<br>
-<em>27th IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM 2026)</em>
-</li>
-
-<li><span class="pub-tag workshop">ICML 2026</span>
-<a href="https://openreview.net/forum?id=Ax5nIzhpt5"><strong>Reliable Dental Radiograph Diagnosis via Calibrated Hybrid Representation Learning</strong></a><br>
-Sayem Ahmed Shayeed, Md. Jalal Uddin Chowdhury, <strong>Shadman Sakib</strong><br>
-<em>ICML 2026 Workshop (MusIML)</em>
-</li>
-
-<li><span class="pub-tag workshop">WACV 2026</span>
-<a href="https://arxiv.org/abs/2601.19136"><strong>TFFM: Topology-Aware Feature Fusion Module via Latent Graph Reasoning for Retinal Vessel Segmentation</strong></a><br>
-Iftekhar Ahmed, Shakib Absar, Aftar Ahmad Sami, <strong>Shadman Sakib</strong>, Debojyoti Biswas, Seraj Al Mahmud Mostafa<br>
-<em>IEEE/CVF Winter Conference on Applications of Computer Vision (WACV) Workshops, 2026</em>
-</li>
-
 <li><span class="pub-tag conference">BECITHCON 2025</span>
 <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=RlxTPrkAAAAJ&amp;citation_for_view=RlxTPrkAAAAJ:WbkHhVStYXYC"><strong>Multi-Strategy Optimization of U-Net Variants for Orthopantomogram Segmentation</strong></a><br>
 <!-- authors: add from Google Scholar -->
 <em>2025 IEEE International Conference on Biomedical Engineering, Computer and Information Technology for Health (BECITHCON)</em>
+</li>
+</ul>
+
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2024</span><span class="pubyear__count">4 papers</span></summary>
+
+<ul class="pub-list">
+<li><span class="pub-tag journal">IEEE Access 2024</span>
+<a href="https://ieeexplore.ieee.org/document/10772229/"><strong>Multi-Model Attentional Fusion Ensemble for Accurate Skin Cancer Classification</strong></a><br>
+Iftekhar Ahmed, Biggo Bushon Routh, Md. Saidur Rahman Kohinoor, <strong>Shadman Sakib</strong>, Md. Mahfuzur Rahman, Farag Azzedin<br>
+<em>IEEE Access, Volume 12, pp. 181009–181024, 2024</em>
 </li>
 
 <li><span class="pub-tag preprint">arXiv 2024</span>
@@ -537,7 +587,27 @@ Md. Saidur Rahman Kohinoor, Ayesha Loylus Miah, Shah Fayez Ali, Md. Sabir Hossai
 <strong>Shadman Sakib</strong>, Md. Nurul Absar Siddiky, Md. Arifuzzaman, Md. Jalal Uddin Chowdhury<br>
 <em>2024 IEEE International Conference on Data Science and Its Applications (ICoDSA)</em>
 </li>
+</ul>
 
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2023</span><span class="pubyear__count">1 paper</span></summary>
+
+<ul class="pub-list">
+<li><span class="pub-tag journal">IEEE TCSS 2023</span>
+<a href="https://ieeexplore.ieee.org/document/10108975/"><strong>Depression Detection From Social Networks Data Based on Machine Learning and Deep Learning Techniques: An Interrogative Survey</strong></a><br>
+Khan Md Hasib, Md Rafiqul Islam, <strong>Shadman Sakib</strong>, Md Ali Akbar, Mohammad Shafiul Alam, Imran Razzak<br>
+<em>IEEE Transactions on Computational Social Systems, Volume 10, Issue 4, pp. 1568–1586, 2023</em>
+</li>
+</ul>
+
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2022</span><span class="pubyear__count">3 papers</span></summary>
+
+<ul class="pub-list">
 <li><span class="pub-tag conference">AIIoT 2022</span>
 <a href="https://doi.org/10.1109/AIIoT54504.2022.9817160"><strong>COVID-19 Prediction based on Infected Cases and Deaths of Bangladesh using Deep Transfer Learning</strong></a><br>
 Khan Md Hasib, <strong>Shadman Sakib</strong>, Jubayer Al Mahmud, Kamruzzaman Mithu, Md. Saifur Rahman<br>
@@ -554,6 +624,27 @@ Khan Md Hasib, <strong>Shadman Sakib</strong>, Jubayer Al Mahmud, Kamruzzaman Mi
 <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=RlxTPrkAAAAJ&amp;citation_for_view=RlxTPrkAAAAJ:k_IJM867U9cC"><strong>Performance Analysis of Machine Learning Algorithms in Chronic Kidney Disease Prediction</strong></a><br>
 Iftekhar Ahmed, Nafisa Tasmiya, Tanzil Ebad Chowdhury, <strong>Shadman Sakib</strong>, Biggo Bushon Routh, Adil Ahmed Chowdhury<br>
 <em>2022 IEEE 13th Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON)</em>
+</li>
+</ul>
+
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2021</span><span class="pubyear__count">7 papers</span></summary>
+
+<ul class="pub-list">
+<li><span class="pub-tag conference">IEMCON 2021</span>
+<a href="https://doi.org/10.1109/IEMCON53756.2021.9623080"><strong>A Data-Driven Hybrid Optimization Based Deep Network Model for Short-Term Residential Load Forecasting</strong></a><br>
+<strong>Shadman Sakib</strong>, Khan Md Hasib, Ihtyaz Kader Tasawar, Abyaz Kader Tanzeem, Md Fahim Arefin, Saharul Islam, Mohammad Shafiul Alam<br>
+<em>12th IEEE Annual Information Technology, Electronics and Mobile Communication Conference (IEMCON 2021), Vancouver, Canada</em><br>
+<span class="pub-award">Best Paper Award, Signal Processing Track</span>
+</li>
+
+<li><span class="pub-tag conference">R10 HTC 2021</span>
+<a href="https://doi.org/10.1109/R10-HTC53172.2021.9641737"><strong>Performance Analysis of Machine Learning Approaches in Diabetes Prediction</strong></a><br>
+<strong>Shadman Sakib</strong>, Nowrin Yasmin, Ihtyaz Kader Tasawar, Anas Aziz, Md. Abu Bakr Siddique, Mohammad Mahmudur Rahman Khan<br>
+<em>IEEE 9th Region 10 Humanitarian Technology Conference (R10-HTC 2021), Bangalore, India</em><br>
+<span class="pub-award">Best Paper Award, Biomedical Engineering Track</span>
 </li>
 
 <li><span class="pub-tag conference">IEMCON 2021</span>
@@ -585,7 +676,14 @@ Fairuz Shadmani Shishir, Khan Md Hasib, <strong>Shadman Sakib</strong>, Shithi M
 <!-- authors: add from Google Scholar -->
 <em>IEEE 9th Region 10 Humanitarian Technology Conference (R10-HTC 2021)</em>
 </li>
+</ul>
 
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2020</span><span class="pubyear__count">7 papers</span></summary>
+
+<ul class="pub-list">
 <li><span class="pub-tag conference">SCIS–ISIS 2020</span>
 <a href="https://doi.org/10.1109/SCISISIS50064.2020.9322759"><strong>Hand Frame Extraction in Surgical Video Images Using Convolutional Neural Network</strong></a><br>
 <strong>Shadman Sakib</strong>, Belayat Hossain, Takafumi Hiranaka, Syoji Kobashi<br>
@@ -627,7 +725,14 @@ Mohammad Mahmudur Rahman Khan, <strong>Shadman Sakib</strong>, Md. Abu Bakr Sidd
 <!-- authors: add from Google Scholar -->
 <em>medRxiv preprint 2020.11.08.20227819, 2020</em>
 </li>
+</ul>
 
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2019</span><span class="pubyear__count">7 papers</span></summary>
+
+<ul class="pub-list">
 <li><span class="pub-tag conference">ICIET 2019</span>
 <a href="https://doi.org/10.1109/ICIET48527.2019.9290722"><strong>Performance Analysis of Deep Autoencoder and NCA Dimensionality Reduction Techniques with KNN, ENN and SVM Classifiers</strong></a><br>
 Md. Abu Bakr Siddique, <strong>Shadman Sakib</strong>, Md. Abdur Rahman<br>
@@ -669,7 +774,14 @@ Fathma Siddique, <strong>Shadman Sakib</strong>, Md. Abu Bakr Siddique<br>
 <!-- authors: add from Google Scholar -->
 <em>International University of Business Agriculture and Technology (IUBAT), 2019</em>
 </li>
+</ul>
 
+</details>
+
+<details class="pubyear">
+<summary><span class="pubyear__label">2018</span><span class="pubyear__count">5 papers</span></summary>
+
+<ul class="pub-list">
 <li><span class="pub-tag journal">IJNC 2018</span>
 <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=RlxTPrkAAAAJ&amp;citation_for_view=RlxTPrkAAAAJ:_kc_bZDykSQC"><strong>A Review of Communications Satellite by Focusing on ‘Bangabandhu Satellite-1’, the First GEO Communications Satellite of Bangladesh</strong></a><br>
 <!-- authors: add from Google Scholar -->
@@ -702,3 +814,5 @@ Mohammad Mahmudur Rahman Khan, <strong>Shadman Sakib</strong>, Rezoana Bente Ari
 </ul>
 
 </details>
+
+</div>
