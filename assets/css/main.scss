@@ -3343,3 +3343,67 @@ a.rv-tag:hover { border-color: $teal; box-shadow: 0 1px 6px rgba(37, 96, 177, 0.
 .avail__badge{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:$teal;color:#fff;box-shadow:0 1px 3px rgba(37,96,177,.35)}
 .avail__badge svg{display:block}
 @media (max-width:600px){.avail__badge{width:32px;height:32px}.avail__badge svg{width:17px;height:17px}}
+
+
+/* ROUND 8: news "See all news" button (replaces the Older news dropdown) */
+.news-inline{max-height:none!important;overflow:visible!important;padding-right:0!important}
+.news-inline:not(.is-expanded) .news-item--more{display:none}
+.news-more{margin:14px 0 0 30px;padding:6px 16px;background:#fff;color:$teal;border:1.5px solid $teal;border-radius:8px;font-family:$sans-ui;font-size:.8rem;font-weight:600;line-height:1.4;cursor:pointer;transition:background .15s ease,color .15s ease}
+.news-more:hover,.news-more:focus-visible{background:$teal;color:#fff;outline:none}
+.news-more__close{display:none}
+.news-inline.is-expanded .news-more__open{display:none}
+.news-inline.is-expanded .news-more__close{display:inline}
+
+
+/* ROUND 8: year-wise Selected Publications */
+.pubyears{margin:1.1em 0 1.6em;border-top:1px solid $border-color}
+details.pubyear{margin:0;padding:0;background:transparent;border:0;border-bottom:1px solid $border-color;border-radius:0;overflow:visible}
+details.pubyear > summary{display:flex;align-items:center;gap:14px;width:auto;margin:0;padding:.85em .15em;background:transparent;border:0;font-weight:inherit;cursor:pointer;list-style:none}
+details.pubyear > summary::-webkit-details-marker{display:none}
+details.pubyear > summary::marker{content:""}
+details.pubyear[open] > summary{border-bottom:0;background:transparent}
+details.pubyear > summary:hover{background:transparent}
+details.pubyear > summary::after{content:"";margin-left:auto;width:8px;height:8px;border-right:2px solid $gray;border-bottom:2px solid $gray;transform:rotate(-45deg);transition:transform .2s ease,border-color .2s ease}
+details.pubyear[open] > summary::after{transform:rotate(45deg);border-color:$teal}
+.pubyear__label{font-family:$serif-ui;font-size:1.12rem;font-weight:600;color:$navy;transition:color .15s ease}
+.pubyear__count{font-family:$sans-ui;font-size:.78rem;font-weight:500;color:$gray}
+details.pubyear > summary:hover .pubyear__label,details.pubyear[open] > summary .pubyear__label{color:$teal}
+details.pubyear > ul.pub-list{margin:.1em 0 1.3em;padding-left:1.2em}
+
+/* ROUND 8: top bar. Links sit at the right, logo at the left; current section is blue */
+@media (min-width:768px){
+  .greedy-nav{padding-left:138px;padding-right:14px}
+  .greedy-nav .visible-links a{margin-left:.55rem;margin-right:.55rem}
+  .greedy-nav .visible-links{margin-left:auto}
+  .greedy-nav .visible-links .masthead__menu-home-item{position:absolute;left:0;top:50%;transform:translateY(-50%);display:block!important}
+}
+.greedy-nav .visible-links a{border-bottom:2px solid transparent;padding-bottom:.2em}
+.greedy-nav .visible-links a.is-active,
+.greedy-nav .hidden-links a.is-active,
+.greedy-nav .visible-links a.is-active:hover,
+.greedy-nav .visible-links a.is-active:focus,
+.greedy-nav .visible-links a.is-active:active{color:$teal!important;border-bottom-color:$teal}
+
+/* ROUND 8: sidebar role and keywords in the site serif */
+.sidebar .author__bio{max-width:215px!important;margin:0 auto 1.1em!important;font-family:$serif-ui!important;text-align:center!important}
+.sidebar .author__bio .author__role{display:block;font-family:$serif-ui!important;font-size:1rem;font-weight:600;color:$navy!important;line-height:1.35}
+.sidebar .author__bio .author__kw{display:block;margin-top:3px;font-family:$serif-ui!important;font-size:.9rem;font-weight:400;color:#4b5563!important;line-height:1.4;text-wrap:balance}
+
+/* ROUND 8: internship callout badge, a quiet outlined bell */
+.avail__badge{background:$teal-light;color:$teal;box-shadow:none;border:1px solid #c6d6ec}
+
+/* ROUND 8: resource buttons on Featured cards */
+.paper-box-text .pbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:10px}
+.paper-box-text .pbtns a.pdf-btn,.paper-box-text .pbtns a.pdf-btn:last-child{margin:0!important}
+.paper-box-text .pbtns p{display:contents;margin:0}
+.paper-box-text a.pdf-btn[hidden]{display:none!important}
+
+
+/* ROUND 8: left panel as its own floating card */
+.sidebar .profile_box{
+  background:#fff !important;
+  border:1px solid $border-color !important;
+  border-radius:14px !important;
+  box-shadow:0 8px 24px rgba(23,50,77,.10),0 1px 3px rgba(23,50,77,.06) !important;
+  padding:18px 12px 12px !important;
+}
