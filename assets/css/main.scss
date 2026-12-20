@@ -2916,18 +2916,7 @@ body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; 
 html[data-theme="dark"] .theme-toggle__sun  { display: block; }
 html[data-theme="dark"] .theme-toggle__moon { display: none; }
 
-/* Dark theme: the whole page is inverted once, and pictures are inverted back
-   so photos, figures and logos keep their true colours. */
-html[data-theme="dark"] {
-  background: #ffffff;
-  filter: invert(0.9) hue-rotate(180deg);
-}
-html[data-theme="dark"] img,
-html[data-theme="dark"] video,
-html[data-theme="dark"] iframe {
-  filter: invert(1) hue-rotate(180deg) brightness(1.08) contrast(1.05);
-}
-html[data-theme="dark"] .masthead__logo img { filter: none; }
+/* Dark theme: see "DARK THEME" at the end of this file. */
 
 
 /* =========================================================================
@@ -3653,3 +3642,218 @@ details.pubyear > ul.pub-list{margin:.1em 0 1.3em;padding-left:1.2em}
 @media (max-width: 720px) { .ri2__grid { gap: 1em; } }
 .ri2 .ri2__name { margin-top: 0 !important; margin-bottom: .2em !important; }
 .ri2__title { margin-bottom: .7em !important; }
+
+
+/* ==========================================================================
+   DARK THEME: real colours (no page inversion), so text and links stay crisp
+   ========================================================================== */
+$d-bg:      #0d1219;
+$d-surface: #141b25;
+$d-raise:   #1a2330;
+$d-border:  #263140;
+$d-text:    #dfe5ec;
+$d-strong:  #f4f7fb;
+$d-muted:   #9fadbf;
+$d-link:    #82b4f6;
+$d-accent:  #5b9cf0;
+
+html[data-theme="dark"] { color-scheme: dark; background: $d-bg; }
+html[data-theme="dark"] body,
+html[data-theme="dark"] .page,
+html[data-theme="dark"] #main,
+html[data-theme="dark"] .page__content { background: $d-bg !important; color: $d-text; }
+
+/* text */
+html[data-theme="dark"] p,
+html[data-theme="dark"] li,
+html[data-theme="dark"] td,
+html[data-theme="dark"] .gs-stat,
+html[data-theme="dark"] .hl-sub,
+html[data-theme="dark"] .hl-hint,
+html[data-theme="dark"] .engage-lede,
+html[data-theme="dark"] .ri2__desc,
+html[data-theme="dark"] .news-text,
+html[data-theme="dark"] .author__kw,
+html[data-theme="dark"] .author__role { color: $d-text !important; }
+html[data-theme="dark"] h1, html[data-theme="dark"] h2, html[data-theme="dark"] h3,
+html[data-theme="dark"] h4, html[data-theme="dark"] h5,
+html[data-theme="dark"] strong, html[data-theme="dark"] b,
+html[data-theme="dark"] .author__name,
+html[data-theme="dark"] .ri2__title, html[data-theme="dark"] .ri2__name,
+html[data-theme="dark"] .news-text strong,
+html[data-theme="dark"] .pubyear__label,
+html[data-theme="dark"] .upcoming__title { color: $d-strong !important; }
+html[data-theme="dark"] .author__kw { color: $d-muted !important; }
+html[data-theme="dark"] time, html[data-theme="dark"] .pauth, html[data-theme="dark"] .pdesc,
+html[data-theme="dark"] .hy, html[data-theme="dark"] .sep,
+html[data-theme="dark"] .xp__date, html[data-theme="dark"] .xp__loc,
+html[data-theme="dark"] .course__term, html[data-theme="dark"] .gs-stats__asof,
+html[data-theme="dark"] .pubbox__note, html[data-theme="dark"] .site-foot,
+html[data-theme="dark"] .site-foot__sep, html[data-theme="dark"] .upnext__where,
+html[data-theme="dark"] .upnext__mon, html[data-theme="dark"] .upnext__yr,
+html[data-theme="dark"] .pubyear__count { color: $d-muted !important; }
+
+/* links */
+html[data-theme="dark"] a { color: $d-link !important; }
+html[data-theme="dark"] a:hover { color: #b4d3fb !important; }
+html[data-theme="dark"] .course__code { color: $d-link !important; }
+
+/* rules and borders */
+html[data-theme="dark"] hr,
+html[data-theme="dark"] .intro-rule,
+html[data-theme="dark"] .page__content h1,
+html[data-theme="dark"] .ri2__item,
+html[data-theme="dark"] .news-inline h1 { border-color: $d-border !important; }
+html[data-theme="dark"] .news-list::before { background: $d-border !important; }
+html[data-theme="dark"] .news-list .news-item::before,
+html[data-theme="dark"] .news-inline .news-item::before,
+html[data-theme="dark"] .news-rail .news-item::before { background: $d-accent !important; box-shadow: 0 0 0 4px $d-bg; }
+html[data-theme="dark"] .upnext + .upnext, html[data-theme="dark"] .upcoming__head { border-color: $d-border !important; }
+
+/* top bar */
+html[data-theme="dark"] .masthead { background: rgba(13,18,25,.94) !important; border-bottom-color: $d-border !important; box-shadow: 0 1px 0 rgba(0,0,0,.4); }
+html[data-theme="dark"] .greedy-nav,
+html[data-theme="dark"] .greedy-nav .hidden-links { background: transparent !important; }
+html[data-theme="dark"] .greedy-nav .hidden-links { background: $d-surface !important; border-color: $d-border !important; }
+html[data-theme="dark"] .greedy-nav .visible-links a,
+html[data-theme="dark"] .greedy-nav .hidden-links a { color: $d-text !important; }
+html[data-theme="dark"] .greedy-nav .visible-links a.is-active,
+html[data-theme="dark"] .greedy-nav .hidden-links a.is-active { color: $d-accent !important; border-bottom-color: $d-accent; }
+html[data-theme="dark"] .greedy-nav button { background: $d-surface !important; }
+html[data-theme="dark"] .greedy-nav .navicon,
+html[data-theme="dark"] .greedy-nav .navicon::before,
+html[data-theme="dark"] .greedy-nav .navicon::after { background: $d-text !important; }
+html[data-theme="dark"] .theme-toggle { color: $d-text; border-color: $d-border; background: transparent; }
+html[data-theme="dark"] .theme-toggle:hover { background: $d-raise; color: $d-accent; border-color: $d-border; }
+html[data-theme="dark"] .masthead .masthead__social a { color: $d-text !important; }
+html[data-theme="dark"] .masthead .masthead__social a:hover { color: $d-accent !important; background: $d-raise; }
+html[data-theme="dark"] .masthead__emoji { filter: grayscale(1) brightness(1.5); opacity: .9; }
+
+/* profile card */
+html[data-theme="dark"] .profile_box,
+html[data-theme="dark"] .upcoming {
+  background: $d-surface !important; border-color: $d-border !important;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45) !important;
+}
+html[data-theme="dark"] .author__urls a, html[data-theme="dark"] .prof-facts a { color: $d-text !important; }
+html[data-theme="dark"] .prof-facts i { color: $d-accent !important; }
+html[data-theme="dark"] .sidebar .cv-button {
+  background: transparent !important; color: $d-link !important; border-color: $d-accent !important; box-shadow: none !important;
+}
+html[data-theme="dark"] .sidebar .cv-button:hover { background: $d-accent !important; color: #ffffff !important; }
+
+/* upcoming panel */
+html[data-theme="dark"] .upcoming__label { background: rgba(91,156,240,.16) !important; color: $d-link !important; }
+html[data-theme="dark"] .upnext { background: transparent !important; border-color: transparent !important; box-shadow: none !important; }
+html[data-theme="dark"] .upnext--next { background: rgba(91,156,240,.12) !important; border-left-color: $d-accent !important; }
+html[data-theme="dark"] .upnext--past { border-color: $d-border !important; }
+html[data-theme="dark"] .upnext__when { background: $d-raise !important; }
+html[data-theme="dark"] .upnext__flag { background: $d-accent !important; color: #ffffff !important; }
+html[data-theme="dark"] .upnext__flag--done { background: $d-raise !important; color: $d-muted !important; border-color: $d-border !important; }
+html[data-theme="dark"] .upnext__name, html[data-theme="dark"] .upnext__title { color: $d-strong !important; }
+html[data-theme="dark"] .upnext--next .upnext__name { color: $d-link !important; }
+html[data-theme="dark"] .upcoming__dot { background: $d-accent; }
+
+/* internship callout */
+html[data-theme="dark"] .avail {
+  background: rgba(91,156,240,.09) !important; border-color: $d-border !important; border-left-color: $d-accent !important;
+}
+html[data-theme="dark"] .avail__badge { background: $d-raise !important; border-color: $d-border !important; color: $d-link !important; }
+html[data-theme="dark"] .avail p, html[data-theme="dark"] .avail { color: $d-text; }
+
+/* buttons */
+html[data-theme="dark"] .news-more,
+html[data-theme="dark"] .pubbox__toggle,
+html[data-theme="dark"] a.pdf-btn,
+html[data-theme="dark"] a.scholar-link,
+html[data-theme="dark"] .page__content h1 .scholar-link,
+html[data-theme="dark"] button.hl-tab {
+  background: transparent !important; color: $d-link !important; border-color: $d-border !important; box-shadow: none !important;
+}
+html[data-theme="dark"] .news-more { border-color: $d-accent !important; }
+html[data-theme="dark"] .news-more:hover,
+html[data-theme="dark"] .pubbox__toggle:hover,
+html[data-theme="dark"] a.pdf-btn:hover,
+html[data-theme="dark"] a.scholar-link:hover,
+html[data-theme="dark"] .page__content h1 .scholar-link:hover,
+html[data-theme="dark"] button.hl-tab:hover { background: $d-raise !important; color: #ffffff !important; border-color: $d-accent !important; }
+html[data-theme="dark"] button.hl-tab.is-active { background: $d-accent !important; color: #ffffff !important; border-color: $d-accent !important; }
+html[data-theme="dark"] .hl-tab__n { color: inherit !important; }
+
+/* featured cards: the figure stays on a white panel so diagrams remain legible */
+html[data-theme="dark"] .paper-box {
+  background: $d-surface !important; border-color: $d-border !important; box-shadow: 0 6px 22px rgba(0,0,0,.4) !important;
+}
+html[data-theme="dark"] .paper-box img { background: #ffffff; border-radius: 8px; box-shadow: none !important; }
+html[data-theme="dark"] .paper-box-text, html[data-theme="dark"] .papertitle { color: $d-strong; }
+html[data-theme="dark"] .papertitle a, html[data-theme="dark"] .paper-box-text > a:first-child { color: $d-strong !important; }
+html[data-theme="dark"] .paper-box::before { color: $d-border; }
+
+/* publications box */
+html[data-theme="dark"] .pubbox { background: $d-surface !important; border-color: $d-border !important; box-shadow: none !important; }
+html[data-theme="dark"] .pubbox__bar { background: $d-raise !important; border-color: $d-border !important; }
+html[data-theme="dark"] details.pubyear { border-color: $d-border !important; }
+html[data-theme="dark"] details.pubyear > summary { background: $d-surface !important; }
+html[data-theme="dark"] details.pubyear > summary::after { border-color: $d-muted !important; }
+html[data-theme="dark"] details.pubyear[open] > summary::after { border-color: $d-accent !important; }
+html[data-theme="dark"] details.pubyear > summary:hover .pubyear__label,
+html[data-theme="dark"] details.pubyear[open] > summary .pubyear__label { color: $d-link !important; }
+html[data-theme="dark"] .pub-award { background: rgba(245,170,40,.16) !important; color: #f4c46a !important; border-color: rgba(245,170,40,.4) !important; }
+
+/* venue tags: tinted dark chips with light text */
+html[data-theme="dark"] .pvenue, html[data-theme="dark"] .rv, html[data-theme="dark"] .rvt,
+html[data-theme="dark"] .pub-tag { background: rgba(159,173,191,.12); color: #c3cdd9; border-color: rgba(159,173,191,.32); }
+@each $name, $c in $venues {
+  html[data-theme="dark"] .pvenue.v-#{$name}, html[data-theme="dark"] .rv.v-#{$name},
+  html[data-theme="dark"] .rvt.v-#{$name}, html[data-theme="dark"] .pub-tag.v-#{$name} {
+    background: rgba(nth($c, 2), .2);
+    color: lighten(nth($c, 2), 38%);
+    border-color: rgba(lighten(nth($c, 2), 20%), .45);
+  }
+}
+html[data-theme="dark"] .pvenue.v-review, html[data-theme="dark"] .rv.v-review,
+html[data-theme="dark"] .pub-tag.v-review { background: transparent; color: $d-muted; border-color: rgba(159,173,191,.45); }
+html[data-theme="dark"] .pvenue.v-preprint, html[data-theme="dark"] .rv.v-preprint,
+html[data-theme="dark"] .pub-tag.v-preprint { background: rgba(159,173,191,.12); color: $d-muted; border-color: rgba(159,173,191,.3); }
+
+/* contact logos are dark-on-transparent, so they sit on small white tiles */
+html[data-theme="dark"] .contact__logos img { background: #ffffff; padding: 6px 10px; border-radius: 8px; }
+html[data-theme="dark"] .contact__logos a { background: transparent !important; border-color: transparent !important; }
+
+/* misc */
+html[data-theme="dark"] ::selection { background: rgba(91,156,240,.4); color: #ffffff; }
+html[data-theme="dark"] * { scrollbar-color: #3a475a transparent; }
+html[data-theme="dark"] .gs-stats, html[data-theme="dark"] .gs-stat { color: $d-text; }
+html[data-theme="dark"] code, html[data-theme="dark"] kbd { background: $d-raise; color: $d-text; }
+
+/* dark theme: raise specificity for the text classes that earlier rules colour dark */
+$d-x3: ".page__content.page__content.page__content";
+html[data-theme="dark"] #{$d-x3} .ptitle,
+html[data-theme="dark"] #{$d-x3} .xp__role,
+html[data-theme="dark"] #{$d-x3} .course__title,
+html[data-theme="dark"] #{$d-x3} .svc__label,
+html[data-theme="dark"] #{$d-x3} .ri2__title,
+html[data-theme="dark"] #{$d-x3} .ri2__name { color: $d-strong !important; }
+html[data-theme="dark"] #{$d-x3} .xp__org,
+html[data-theme="dark"] #{$d-x3} .xp__org span,
+html[data-theme="dark"] #{$d-x3} .course__desc,
+html[data-theme="dark"] #{$d-x3} .svc__body,
+html[data-theme="dark"] #{$d-x3} .svc__item,
+html[data-theme="dark"] #{$d-x3} .nw,
+html[data-theme="dark"] #{$d-x3} .sup span,
+html[data-theme="dark"] #{$d-x3} .sup__list li { color: $d-text !important; }
+html[data-theme="dark"] .sidebar.sidebar.sidebar .author__role { color: $d-strong !important; }
+html[data-theme="dark"] .sidebar.sidebar.sidebar .author__kw { color: $d-muted !important; }
+html[data-theme="dark"] .upcoming.upcoming .upnext__what { color: $d-text !important; }
+html[data-theme="dark"] .upcoming.upcoming .upnext__venue { color: $d-strong !important; }
+html[data-theme="dark"] .upcoming.upcoming .upnext--next .upnext__venue { color: $d-link !important; }
+html[data-theme="dark"] .upcoming.upcoming .upnext__flag { background: #3a7bd5 !important; color: #ffffff !important; }
+html[data-theme="dark"] .upcoming.upcoming .upnext__flag--done { background: $d-raise !important; color: $d-muted !important; }
+html[data-theme="dark"] #{$d-x3} button.hl-tab.is-active,
+html[data-theme="dark"] #{$d-x3} button.hl-tab.is-active .hl-tab__n { background: #3a7bd5 !important; color: #ffffff !important; border-color: #3a7bd5 !important; }
+html[data-theme="dark"] #{$d-x3} button.hl-tab.is-active .hl-tab__n { background: transparent !important; }
+html[data-theme="dark"] #{$d-x3} details.pubyear > summary,
+html[data-theme="dark"] #{$d-x3} .pubbox details.pubyear > summary { background: $d-surface !important; }
+html[data-theme="dark"] #{$d-x3} .course__code { background: rgba(91,156,240,.16) !important; color: $d-link !important; }
+html[data-theme="dark"] #{$d-x3} details.pubyear > summary,
+html[data-theme="dark"] #{$d-x3} details.pubyear[open] > summary { border-color: $d-border !important; border-bottom-color: $d-border !important; }
