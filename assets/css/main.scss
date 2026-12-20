@@ -3471,3 +3471,12 @@ details.pubyear > ul.pub-list{margin:.1em 0 1.3em;padding-left:1.2em}
           mask-image: linear-gradient(to bottom, #000 calc(100% - 36px), transparent);
 }
 .news-inline.is-expanded .news-scroll { max-height: none; overflow: visible; padding-right: 0; }
+
+
+/* ==========================================================================
+   ROUND 10: larger figures on the Featured cards
+   ========================================================================== */
+@media (min-width: 800px) {
+  .paper-box { grid-template-columns: minmax(320px, 45%) minmax(0, 1fr) !important; }
+  .paper-box-image img { max-height: 300px !important; }
+}
