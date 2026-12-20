@@ -11,7 +11,6 @@
   <li class="news-item{% if is_older %} news-item--more{% endif %}">
     <div class="news-meta">
       <time datetime="{{ d }}">{% if d.size == 4 %}{{ d }}{% else %}{{ d | append: '-01' | date: '%b %Y' }}{% endif %}</time>
-      {%- if item.type %}<span class="news-type" data-type="{{ item.type }}">{{ item.type }}</span>{% endif %}
     </div>
     <div class="news-text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
   </li>
